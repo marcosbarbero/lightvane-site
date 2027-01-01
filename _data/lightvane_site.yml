@@ -14,6 +14,17 @@ photos:
   nl: Foto’s van Marcos Barbero.
   pt-BR: Fotos de Marcos Barbero.
   zh-Hans: 照片由 Marcos Barbero 拍摄。
+# What the language menu in the header is called, for screen readers.
+language:
+  en: Language
+  de: Sprache
+  es: Idioma
+  fr: Langue
+  it: Lingua
+  nl: Taal
+  pt-BR: Idioma
+  ja: 言語
+  zh-Hans: 语言
 # The link to the how-to page.
 how:
   en: How it works

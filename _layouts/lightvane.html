@@ -20,6 +20,8 @@
 <link rel="canonical" href="{{ canonical }}">{% endif %}
 {%- comment -%} The same page in every language it exists in, for search engines. {%- endcomment -%}
 {%- assign versions = site.pages | where: "key", page.key | sort: "url" -%}
+{%- comment -%} The language menus always have the same order, on every page. {%- endcomment -%}
+{%- assign order = "en,de,es,fr,it,ja,nl,pt-BR,zh-Hans" | split: "," -%}
 {%- if page.key and versions.size > 1 -%}
 {%- for v in versions %}
 <link rel="alternate" hreflang="{{ v.lang | default: "en" }}" href="{{ v.url | absolute_url }}">
@@ -53,8 +55,17 @@
   <nav>
     <a class="wide" href="{{ site.baseurl }}{{ t.path }}how-it-works/">{{ s.how[lang] }}</a>
     <a href="{{ site.baseurl }}{{ t.path }}support/">{{ t.nav.support }}</a>
-    <a href="{{ site.baseurl }}{{ t.path }}privacy-policy/">{{ t.nav.privacy }}</a>
+    <a class="wide" href="{{ site.baseurl }}{{ t.path }}privacy-policy/">{{ t.nav.privacy }}</a>
+    {%- if page.key and versions.size > 1 %}
+    {%- comment -%} The browser's own popover: it closes on a tap outside and on Escape, without JavaScript. {%- endcomment %}
+    <button type="button" popovertarget="languages" aria-label="{{ s.language[lang] }}: {{ t.name }}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><span class="full">{{ t.name }}</span><span class="short">{{ lang | split: "-" | first | upcase }}</span></button>
+    {%- endif %}
   </nav>
+  {%- if page.key and versions.size > 1 %}
+  <ul id="languages" popover aria-label="{{ s.language[lang] }}">{% for vl in order %}{% assign v = versions | where: "lang", vl | first %}
+    <li><a href="{{ site.baseurl }}{{ v.url }}" lang="{{ vl }}" hreflang="{{ vl }}"{% if vl == lang %} aria-current="page"{% endif %}>{{ site.data.lightvane[vl].name }}</a></li>{% endfor %}
+  </ul>
+  {%- endif %}
 </header>
 <main{% unless page.landing %} class="doc"{% endunless %}>
 {%- if page.photo %}
@@ -75,7 +86,7 @@
     <li><a href="mailto:{{ s.email }}">{{ s.email }}</a></li>
   </ul>
   {%- if page.key and versions.size > 1 %}
-  <ul class="languages">{% for v in versions %}{% assign vl = v.lang | default: "en" %}
+  <ul class="languages">{% for vl in order %}{% assign v = versions | where: "lang", vl | first %}
     <li><a href="{{ site.baseurl }}{{ v.url }}" lang="{{ vl }}" hreflang="{{ vl }}"{% if vl == lang %} aria-current="page"{% endif %}>{{ site.data.lightvane[vl].name }}</a></li>{% endfor %}
   </ul>
   {%- endif %}

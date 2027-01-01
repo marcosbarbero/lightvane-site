@@ -6,4 +6,4 @@ exclude: [README.md, Gemfile, Gemfile.lock]
 # changes, give that page its own `updated:` in its front matter.
 defaults:
   - scope: {path: ""}
-    values: {first_published: "2027-01-01T14:00:00+00:00", updated: "2027-01-01T14:00:00+00:00"}
+    values: {lang: en, first_published: "2027-01-01T14:00:00+00:00", updated: "2027-01-01T14:00:00+00:00"}
