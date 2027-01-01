@@ -5,12 +5,16 @@ title: "Cómo usar Lightvane: lugares, probabilidades y alarmas"
 description: "Añade tus lugares, elige qué buscas en cada uno, lee las probabilidades y deja que Lightvane te despierte. Lo que hace hoy y lo que aún está en desarrollo."
 permalink: /es/how-it-works/
 key: how
-updated: "2027-01-01T15:30:00+00:00"
+updated: "2027-01-01T17:15:00+00:00"
 ---
 
 # Cómo funciona Lightvane
 
 Lightvane todavía no está en las tiendas. Esta página describe lo que hace hoy. Al final puedes leer lo que aún está en desarrollo.
+
+## Primero, echa un vistazo
+
+Cuando Lightvane llegue a las tiendas, se abrirá con lugares de ejemplo. Su tiempo es inventado y está marcado como ejemplo. Para añadir un lugar propio, empiezas la prueba gratuita de 7 días.
 
 ## 1. Añade tus lugares
 
@@ -61,6 +65,14 @@ En el iPhone, las alarmas necesitan iOS 26 o posterior. En versiones anteriores 
 Los widgets muestran la próxima oportunidad y los días siguientes en tus lugares, en iPhone y en Android. En el iPhone también los hay para la pantalla de bloqueo. Siguen el reloj aunque no haya conexión. Si el pronóstico tiene más de seis horas, muestran su antigüedad.
 
 {% include lightvane/screens.html a="widget-iphone" b="widget-android" %}
+
+## Cuánto costará
+
+Los primeros 7 días son gratis. Después, Lightvane cuesta **24,99 € al año** o **2,99 € al mes** en los países del euro. En otros sitios el precio es distinto, y la aplicación lo muestra antes de confirmar. En ambos casos lo tienes todo.
+
+Después de la prueba no hay versión gratuita. Lightvane no tiene publicidad ni vende tus datos, así que las suscripciones pagan los pronósticos, el servidor y el trabajo en la aplicación.
+
+Cancelas en el App Store o en Google Play. Si no quieres pagar, hazlo al menos un día antes de que termine la prueba. Los detalles están en las [condiciones de uso]({{ site.baseurl }}/es/terms/).
 
 ## Qué necesitas
 

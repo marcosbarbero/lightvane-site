@@ -5,12 +5,16 @@ title: "So benutzt du Lightvane: Orte, Chancen und Wecker"
 description: "Orte hinzufügen, auswählen, wofür du hinfährst, Chancen lesen und dich wecken lassen. Was Lightvane heute kann und woran noch gebaut wird."
 permalink: /de/how-it-works/
 key: how
-updated: "2027-01-01T15:30:00+00:00"
+updated: "2027-01-01T17:15:00+00:00"
 ---
 
 # So funktioniert Lightvane
 
 Lightvane gibt es noch nicht in den Stores. Diese Seite beschreibt, was die App heute kann. Am Ende steht, woran noch gebaut wird.
+
+## Sieh dich erst um
+
+Wenn Lightvane in die Stores kommt, öffnet es mit Beispielorten. Ihr Wetter ist erfunden und als Beispiel gekennzeichnet. Um einen eigenen Ort hinzuzufügen, startest du die kostenlose Testphase von 7 Tagen.
 
 ## 1. Füge deine Orte hinzu
 
@@ -61,6 +65,14 @@ Auf dem iPhone braucht der Wecker iOS 26 oder neuer. Davor heißt die Taste **Sa
 Widgets zeigen die nächste Chance und die kommenden Tage an deinen Orten, auf dem iPhone und unter Android. Auf dem iPhone gibt es auch welche für den Sperrbildschirm. Sie gehen auch ohne Verbindung mit der Uhr mit. Ist die Vorhersage älter als sechs Stunden, steht ihr Alter dabei.
 
 {% include lightvane/screens.html a="widget-iphone" b="widget-android" %}
+
+## Was es kosten wird
+
+Die ersten 7 Tage sind kostenlos. Danach kostet Lightvane in Euroländern **24,99 € im Jahr** oder **2,99 € im Monat**. Anderswo ist der Preis ein anderer, und die App zeigt ihn, bevor du bestätigst. Du bekommst in beiden Fällen alles.
+
+Nach der Testphase gibt es keine kostenlose Version. Lightvane hat keine Werbung und verkauft deine Daten nicht. Die Abos bezahlen also die Vorhersagen, den Server und die Arbeit an der App.
+
+Du kündigst im App Store oder bei Google Play. Wenn du nicht zahlen willst, kündige mindestens einen Tag vor dem Ende der Testphase. Einzelheiten stehen in den [Nutzungsbedingungen]({{ site.baseurl }}/de/terms/).
 
 ## Was du brauchst
 

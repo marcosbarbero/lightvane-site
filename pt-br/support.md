@@ -5,6 +5,7 @@ title: "Ajuda do Lightvane: alarmes, chances e notificações"
 description: "Ajuda com o Lightvane: por que um alarme tocou ou ficou em silêncio, o que as chances significam, notificações que não chegam e como falar com o desenvolvedor."
 permalink: /pt-br/support/
 key: support
+updated: "2027-01-01T17:15:00+00:00"
 ---
 
 # Ajuda do Lightvane
@@ -72,6 +73,36 @@ Não. Ele só consulta a sua localização aproximada quando você toca em **Usa
 ### Por que não recebo nenhuma?
 
 Na maioria dos dias não chega nenhuma, porque não há nada para contar. Se você acha que perdeu alguma, confira se o celular permite notificações do Lightvane e se o sino daquele lugar está ligado.
+
+## Teste e assinatura
+
+### Posso usar o Lightvane de graça?
+
+Você pode explorar com lugares de exemplo, que têm um tempo inventado. Para os seus próprios lugares, há um teste grátis de 7 dias. Depois disso, é preciso uma assinatura.
+
+### Quanto custa?
+
+Depois do teste grátis, € 24,99 por ano ou € 2,99 por mês nos países do euro. Em outros lugares o preço é diferente, e o app mostra antes de você confirmar.
+
+### Como cancelo?
+
+Na loja que faz a cobrança: [instruções da Apple](https://support.apple.com/118428) ou [instruções do Google Play](https://support.google.com/googleplay/answer/7018481). Se cancelar pelo menos um dia antes do fim do teste, você não paga nada. Apagar o app não cancela a assinatura.
+
+### O que acontece com os meus lugares quando termina?
+
+Eles ficam no seu celular. O Lightvane para de acompanhar esses lugares, então não há previsões, alarmes nem notificações. Se você assinar de novo, ele continua.
+
+### Eu paguei. Por que o app diz que não?
+
+Toque em **Restaurar compra** na tela dos preços e use a mesma Conta Apple ou conta do Google com que você pagou. Uma assinatura feita no iPhone não vale no Android, nem o contrário.
+
+### Como recebo o meu dinheiro de volta?
+
+Peça à loja que fez a cobrança: [Apple](https://reportaproblem.apple.com) ou [Google Play](https://support.google.com/googleplay/answer/2479637). Eu não posso devolver o dinheiro.
+
+### O Lightvane faz parte da minha assinatura do Viewpoint?
+
+Não. São dois apps, cada um com a sua assinatura.
 
 ## Privacidade
 

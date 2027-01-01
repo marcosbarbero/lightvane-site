@@ -5,6 +5,7 @@ title: "Lightvane 帮助：闹钟、可能性与通知"
 description: "Lightvane 使用帮助：闹钟为什么响或没响，可能性是什么意思，收不到通知怎么办，以及如何通过邮件联系开发者。"
 permalink: /zh-hans/support/
 key: support
+updated: "2027-01-01T17:15:00+00:00"
 ---
 
 # Lightvane 帮助
@@ -72,6 +73,36 @@ Lightvane 只提供当地可能出现的现象。离磁极太远的地方，等�
 ### 为什么一条通知都没有？
 
 大多数日子都不会有，因为没什么值得说的。如果觉得漏掉了，请确认手机允许 Lightvane 发送通知，并且该地点的铃铛已打开。
+
+## 试用与订阅
+
+### 可以免费使用 Lightvane 吗？
+
+可以用示例地点看看，那里的天气是虚构的。自己的地点有 7 天免费试用，之后需要订阅。
+
+### 多少钱？
+
+免费试用之后，在欧元区每年 24.99 欧元，或每月 2.99 欧元。其他国家和地区的价格不同，App 会在确认前显示。
+
+### 怎样取消？
+
+在扣款的商店里取消：[Apple 的说明](https://support.apple.com/118428)或 [Google Play 的说明](https://support.google.com/googleplay/answer/7018481)。至少在试用结束前一天取消，就不会扣款。删除 App 并不会取消订阅。
+
+### 结束之后，我的地点会怎样？
+
+地点会留在手机上。Lightvane 不再守望它们，所以没有预报、闹钟和通知。再次订阅后就会继续。
+
+### 已经付款了，为什么 App 显示没有订阅？
+
+在价格页面轻点**恢复购买**，并使用付款时的同一个 Apple 账户或 Google 账号。在 iPhone 上购买的订阅不能用于 Android，反过来也一样。
+
+### 怎样退款？
+
+请联系扣款的商店：[Apple](https://reportaproblem.apple.com) 或 [Google Play](https://support.google.com/googleplay/answer/2479637)。我自己无法退款。
+
+### Viewpoint 的订阅包含 Lightvane 吗？
+
+不包含。这是两款 App，各有各的订阅。
 
 ## 隐私
 

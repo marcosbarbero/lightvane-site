@@ -4,6 +4,7 @@ title: "Lightvane support: alarms, odds and notifications"
 description: Get help with Lightvane. Why an alarm rang or stayed silent, what the odds mean, missing notifications, and how to reach the developer by email.
 permalink: /support/
 key: support
+updated: "2027-01-01T17:15:00+00:00"
 ---
 
 # Lightvane support
@@ -71,6 +72,36 @@ No. It looks up your approximate location only when you tap **Use my location**.
 ### Why don't I get any?
 
 Most days bring none, because nothing is worth telling. If you think you missed one, check that your phone allows notifications for Lightvane and that the bell is on for that place.
+
+## Trial and subscription
+
+### Can I use Lightvane for free?
+
+You can look around with example places, whose weather is made up. For your own places there is a free trial of 7 days. After that you need a subscription.
+
+### What does it cost?
+
+After the free trial, €24.99 a year or €2.99 a month in euro countries. Elsewhere the price differs, and the app shows it before you confirm.
+
+### How do I cancel?
+
+In the store that charges you: [Apple's instructions](https://support.apple.com/118428) or [Google Play's instructions](https://support.google.com/googleplay/answer/7018481). Cancel at least a day before the trial ends and you pay nothing. Deleting the app does not cancel the subscription.
+
+### What happens to my places when it ends?
+
+They stay on your phone. Lightvane stops watching them, so there are no forecasts, alarms or notifications. Subscribe again and it carries on.
+
+### I have paid. Why does the app say I haven't?
+
+Tap **Restore purchase** on the screen with the prices, and use the same Apple Account or Google account you paid with. A subscription from iPhone doesn't work on Android, or the other way round.
+
+### How do I get my money back?
+
+Ask the store that charged you: [Apple](https://reportaproblem.apple.com) or [Google Play](https://support.google.com/googleplay/answer/2479637). I can't pay it back myself.
+
+### Is Lightvane part of my Viewpoint subscription?
+
+No. They are separate apps, each with its own subscription.
 
 ## Privacy
 

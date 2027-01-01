@@ -5,6 +5,7 @@ title: "Assistenza Lightvane: sveglie, probabilità e notifiche"
 description: "Assistenza per Lightvane: perché una sveglia ha suonato o no, che cosa significano le probabilità, notifiche che mancano e dove scriverci."
 permalink: /it/support/
 key: support
+updated: "2027-01-01T17:15:00+00:00"
 ---
 
 # Assistenza Lightvane
@@ -72,6 +73,36 @@ No. Legge la tua posizione approssimativa solo quando tocchi **Usa la mia posizi
 ### Perché non ne ricevo?
 
 Quasi tutti i giorni non ne arriva nessuna, perché non c’è niente da segnalare. Se pensi di averne persa una, controlla che il telefono consenta le notifiche di Lightvane e che la campanella di quel luogo sia attiva.
+
+## Prova e abbonamento
+
+### Posso usare Lightvane gratis?
+
+Puoi dare un’occhiata con luoghi di esempio, che hanno un meteo inventato. Per i tuoi luoghi c’è una prova gratuita di 7 giorni. Dopo serve un abbonamento.
+
+### Quanto costa?
+
+Dopo la prova gratuita, 24,99 € all’anno o 2,99 € al mese nei paesi dell’euro. Altrove il prezzo è diverso, e l’app lo mostra prima che tu confermi.
+
+### Come disdico?
+
+Nello store che ti addebita il costo: [istruzioni di Apple](https://support.apple.com/118428) o [istruzioni di Google Play](https://support.google.com/googleplay/answer/7018481). Se disdici almeno un giorno prima della fine della prova, non paghi niente. Eliminare l’app non disdice l’abbonamento.
+
+### Che cosa succede ai miei luoghi quando finisce?
+
+Restano sul telefono. Lightvane non li tiene più d’occhio, quindi niente previsioni, sveglie o notifiche. Se ti abboni di nuovo, riprende.
+
+### Ho pagato. Perché l’app dice di no?
+
+Tocca **Ripristina acquisto** nella schermata dei prezzi e usa lo stesso Account Apple o account Google con cui hai pagato. Un abbonamento fatto su iPhone non vale su Android, e viceversa.
+
+### Come riavere i miei soldi?
+
+Chiedi allo store che ti ha addebitato il costo: [Apple](https://reportaproblem.apple.com) o [Google Play](https://support.google.com/googleplay/answer/2479637). Io non posso restituirteli.
+
+### Lightvane è compresa nel mio abbonamento a Viewpoint?
+
+No. Sono due app distinte, ognuna con il suo abbonamento.
 
 ## Privacy
 

@@ -47,3 +47,25 @@ about:
   pt-BR: Sobre
   ja: Lightvaneについて
   zh-Hans: 关于 Lightvane
+# The link to the terms of use.
+terms:
+  en: Terms of use
+  de: Nutzungsbedingungen
+  es: Condiciones de uso
+  fr: Conditions d’utilisation
+  it: Condizioni d’uso
+  ja: 利用規約
+  nl: Gebruiksvoorwaarden
+  pt-BR: Termos de uso
+  zh-Hans: 使用条款
+# The price, under the introduction of the home page. It also stands in how-it-works and support.
+price:
+  en: "Free for 7 days. Then €24.99 a year or €2.99 a month in euro countries."
+  de: "7 Tage kostenlos. Danach in Euroländern 24,99 € im Jahr oder 2,99 € im Monat."
+  es: "7 días gratis. Después, 24,99 € al año o 2,99 € al mes en los países del euro."
+  fr: "7 jours gratuits. Ensuite, 24,99 € par an ou 2,99 € par mois dans les pays de la zone euro."
+  it: "7 giorni gratis. Poi 24,99 € all’anno o 2,99 € al mese nei paesi dell’euro."
+  ja: "最初の7日間は無料。その後、ユーロ圏では年額24.99ユーロまたは月額2.99ユーロ。"
+  nl: "7 dagen gratis. Daarna in eurolanden € 24,99 per jaar of € 2,99 per maand."
+  pt-BR: "7 dias grátis. Depois, € 24,99 por ano ou € 2,99 por mês nos países do euro."
+  zh-Hans: "免费试用 7 天，之后在欧元区每年 24.99 欧元，或每月 2.99 欧元。"

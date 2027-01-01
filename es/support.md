@@ -5,6 +5,7 @@ title: "Ayuda de Lightvane: alarmas, probabilidades y notificaciones"
 description: "Ayuda con Lightvane: por qué sonó o no sonó una alarma, qué significan las probabilidades, notificaciones que no llegan y dónde escribirnos."
 permalink: /es/support/
 key: support
+updated: "2027-01-01T17:15:00+00:00"
 ---
 
 # Ayuda de Lightvane
@@ -72,6 +73,36 @@ No. Solo consulta tu ubicación aproximada cuando tocas **Usar mi ubicación**.
 ### ¿Por qué no recibo ninguna?
 
 La mayoría de los días no llega ninguna, porque no hay nada que contar. Si crees que te has perdido una, comprueba que tu teléfono permite las notificaciones de Lightvane y que la campana de ese lugar está activada.
+
+## Prueba y suscripción
+
+### ¿Puedo usar Lightvane gratis?
+
+Puedes mirar con lugares de ejemplo, cuyo tiempo es inventado. Para tus propios lugares hay una prueba gratuita de 7 días. Después necesitas una suscripción.
+
+### ¿Cuánto cuesta?
+
+Después de la prueba gratuita, 24,99 € al año o 2,99 € al mes en los países del euro. En otros sitios el precio es distinto, y la aplicación lo muestra antes de confirmar.
+
+### ¿Cómo cancelo?
+
+En la tienda que te cobra: [instrucciones de Apple](https://support.apple.com/118428) o [instrucciones de Google Play](https://support.google.com/googleplay/answer/7018481). Si cancelas al menos un día antes de que termine la prueba, no pagas nada. Eliminar la aplicación no cancela la suscripción.
+
+### ¿Qué pasa con mis lugares cuando termina?
+
+Siguen en tu teléfono. Lightvane deja de vigilarlos, así que no hay pronósticos, alarmas ni notificaciones. Si vuelves a suscribirte, continúa.
+
+### He pagado. ¿Por qué la aplicación dice que no?
+
+Toca **Restaurar compra** en la pantalla de los precios y usa la misma cuenta de Apple o de Google con la que pagaste. Una suscripción de iPhone no vale en Android, ni al revés.
+
+### ¿Cómo recupero mi dinero?
+
+Pídelo a la tienda que te cobró: [Apple](https://reportaproblem.apple.com) o [Google Play](https://support.google.com/googleplay/answer/2479637). Yo no puedo devolvértelo.
+
+### ¿Lightvane está incluida en mi suscripción a Viewpoint?
+
+No. Son dos aplicaciones distintas, cada una con su suscripción.
 
 ## Privacidad
 

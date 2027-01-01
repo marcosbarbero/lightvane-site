@@ -5,6 +5,7 @@ title: "Hulp bij Lightvane: wekkers, kansen en meldingen"
 description: "Hulp bij Lightvane: waarom een wekker ging of stil bleef, wat de kansen betekenen, meldingen die niet komen, en hoe je de ontwikkelaar bereikt."
 permalink: /nl/support/
 key: support
+updated: "2027-01-01T17:15:00+00:00"
 ---
 
 # Hulp bij Lightvane
@@ -72,6 +73,36 @@ Nee. Het vraagt je globale locatie alleen op als je op **Mijn locatie gebruiken*
 ### Waarom krijg ik er geen?
 
 De meeste dagen komt er geen, omdat er niets te melden is. Denk je dat je er een gemist hebt, kijk dan of je telefoon meldingen van Lightvane toestaat en of de bel bij die plek aanstaat.
+
+## Proefperiode en abonnement
+
+### Kan ik Lightvane gratis gebruiken?
+
+Je kunt rondkijken met voorbeeldplekken, waarvan het weer verzonnen is. Voor je eigen plekken is er een gratis proefperiode van 7 dagen. Daarna heb je een abonnement nodig.
+
+### Wat kost het?
+
+Na de gratis proefperiode in eurolanden € 24,99 per jaar of € 2,99 per maand. Elders is de prijs anders, en de app toont die voordat je bevestigt.
+
+### Hoe zeg ik op?
+
+In de store die afschrijft: [uitleg van Apple](https://support.apple.com/118428) of [uitleg van Google Play](https://support.google.com/googleplay/answer/7018481). Zeg je minstens een dag voor het einde van de proefperiode op, dan betaal je niets. Als je de app verwijdert, is het abonnement niet opgezegd.
+
+### Wat gebeurt er daarna met mijn plekken?
+
+Die blijven op je telefoon. Lightvane let er niet meer op, dus er zijn geen verwachtingen, wekkers of meldingen. Neem je weer een abonnement, dan gaat het verder.
+
+### Ik heb betaald. Waarom zegt de app van niet?
+
+Tik op het scherm met de prijzen op **Aankoop herstellen** en gebruik hetzelfde Apple Account of Google-account als bij het betalen. Een abonnement van de iPhone werkt niet op Android, en andersom ook niet.
+
+### Hoe krijg ik mijn geld terug?
+
+Vraag het aan de store die heeft afgeschreven: [Apple](https://reportaproblem.apple.com) of [Google Play](https://support.google.com/googleplay/answer/2479637). Ik kan het zelf niet terugbetalen.
+
+### Zit Lightvane bij mijn abonnement op Viewpoint?
+
+Nee. Het zijn twee apps, elk met een eigen abonnement.
 
 ## Privacy
 

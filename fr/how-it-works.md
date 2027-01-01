@@ -5,12 +5,16 @@ title: "Utiliser Lightvane : lieux, chances et alarmes"
 description: "Ajoutez vos lieux, choisissez ce que vous y cherchez, lisez les chances et laissez Lightvane vous réveiller. Ce qu’elle fait aujourd’hui, et la suite."
 permalink: /fr/how-it-works/
 key: how
-updated: "2027-01-01T15:30:00+00:00"
+updated: "2027-01-01T17:15:00+00:00"
 ---
 
 # Comment fonctionne Lightvane
 
 Lightvane n’est pas encore dans les stores. Cette page décrit ce que l’app fait aujourd’hui. À la fin, vous lirez ce qui est encore en chantier.
+
+## Regardez d’abord
+
+Quand Lightvane arrivera dans les stores, elle s’ouvrira avec des lieux d’exemple. Leur météo est inventée et signalée comme exemple. Pour ajouter votre propre lieu, vous commencerez l’essai gratuit de 7 jours.
 
 ## 1. Ajoutez vos lieux
 
@@ -61,6 +65,14 @@ Sur iPhone, les alarmes demandent iOS 26 ou plus récent. Avant cela, le bouton 
 Les widgets montrent la prochaine chance et les jours à venir pour vos lieux, sur iPhone et sur Android. Sur iPhone, il y en a aussi pour l’écran verrouillé. Ils suivent l’heure même sans connexion. Si la prévision a plus de six heures, ils affichent son âge.
 
 {% include lightvane/screens.html a="widget-iphone" b="widget-android" %}
+
+## Ce que l’app coûtera
+
+Les 7 premiers jours sont gratuits. Ensuite, Lightvane coûte **24,99 € par an** ou **2,99 € par mois** dans les pays de la zone euro. Ailleurs, le prix est différent, et l’app l’affiche avant que vous confirmiez. Dans les deux cas, tout est compris.
+
+Il n’y a pas de version gratuite après l’essai. Lightvane n’a pas de publicité et ne vend pas vos données : les abonnements paient donc les prévisions, le serveur et le travail sur l’app.
+
+Vous résiliez dans l’App Store ou sur Google Play. Si vous ne voulez pas payer, faites-le au moins un jour avant la fin de l’essai. Les détails sont dans les [conditions d’utilisation]({{ site.baseurl }}/fr/terms/).
 
 ## Ce qu’il vous faut
 

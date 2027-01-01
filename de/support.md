@@ -5,6 +5,7 @@ title: "Hilfe zu Lightvane: Wecker, Chancen und Mitteilungen"
 description: "Hilfe zu Lightvane: warum ein Wecker klingelte oder still blieb, was die Chancen bedeuten, fehlende Mitteilungen, und wohin du schreiben kannst."
 permalink: /de/support/
 key: support
+updated: "2027-01-01T17:15:00+00:00"
 ---
 
 # Hilfe zu Lightvane
@@ -72,6 +73,36 @@ Nein. Es fragt deinen ungefähren Standort nur ab, wenn du auf **Meinen Standort
 ### Warum bekomme ich keine?
 
 An den meisten Tagen kommt keine, weil es nichts zu melden gibt. Wenn du glaubst, eine verpasst zu haben, prüfe, ob dein Telefon Mitteilungen von Lightvane erlaubt und ob die Glocke bei diesem Ort an ist.
+
+## Testphase und Abo
+
+### Kann ich Lightvane kostenlos benutzen?
+
+Du kannst dich mit Beispielorten umsehen, deren Wetter erfunden ist. Für deine eigenen Orte gibt es eine kostenlose Testphase von 7 Tagen. Danach brauchst du ein Abo.
+
+### Was kostet es?
+
+Nach der kostenlosen Testphase in Euroländern 24,99 € im Jahr oder 2,99 € im Monat. Anderswo ist der Preis ein anderer, und die App zeigt ihn, bevor du bestätigst.
+
+### Wie kündige ich?
+
+In dem Store, der abbucht: [Anleitung von Apple](https://support.apple.com/118428) oder [Anleitung von Google Play](https://support.google.com/googleplay/answer/7018481). Wenn du mindestens einen Tag vor dem Ende der Testphase kündigst, zahlst du nichts. Wenn du die App löschst, ist das Abo damit nicht gekündigt.
+
+### Was passiert danach mit meinen Orten?
+
+Sie bleiben auf deinem Telefon. Lightvane behält sie nicht mehr im Auge, es gibt also keine Vorhersagen, Wecker oder Mitteilungen. Mit einem neuen Abo geht es weiter.
+
+### Ich habe bezahlt. Warum sagt die App, dass ich kein Abo habe?
+
+Tippe auf dem Bildschirm mit den Preisen auf **Kauf wiederherstellen** und benutze denselben Apple Account oder dasselbe Google-Konto wie beim Bezahlen. Ein Abo vom iPhone gilt nicht unter Android und umgekehrt.
+
+### Wie bekomme ich mein Geld zurück?
+
+Frag den Store, der abgebucht hat: [Apple](https://reportaproblem.apple.com) oder [Google Play](https://support.google.com/googleplay/answer/2479637). Ich kann es dir nicht selbst zurückzahlen.
+
+### Gehört Lightvane zu meinem Viewpoint-Abo?
+
+Nein. Es sind zwei Apps, jede mit eigenem Abo.
 
 ## Datenschutz
 

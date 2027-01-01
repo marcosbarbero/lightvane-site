@@ -5,12 +5,16 @@ title: "Lightvane 使用方法：地点、可能性与闹钟"
 description: "添加地点，选择想拍什么，看懂可能性，再让 Lightvane 叫醒你。这里介绍它现在能做什么，以及哪些功能还在开发中。"
 permalink: /zh-hans/how-it-works/
 key: how
-updated: "2027-01-01T15:30:00+00:00"
+updated: "2027-01-01T17:15:00+00:00"
 ---
 
 # Lightvane 使用方法
 
 Lightvane 还没有在应用商店上架。本页介绍它现在能做什么。还在开发的功能列在最后。
+
+## 先看一看
+
+Lightvane 上架后，打开时会显示示例地点。那里的天气是虚构的，并标明是示例。要添加自己的地点，就开始 7 天免费试用。
 
 ## 1. 添加地点
 
@@ -61,6 +65,14 @@ Lightvane 还没有在应用商店上架。本页介绍它现在能做什么。�
 小组件会显示各地点的下一次机会和接下来几天的情况，iPhone 和 Android 都有。iPhone 还有锁定屏幕小组件。没有网络时，它们也会随时间更新。预报超过六小时，就会显示它是多久之前的。
 
 {% include lightvane/screens.html a="widget-iphone" b="widget-android" %}
+
+## 价格
+
+前 7 天免费。之后在欧元区，Lightvane **每年 24.99 欧元**，或**每月 2.99 欧元**。其他国家和地区的价格不同，App 会在确认前显示。两种方式都包含全部功能。
+
+试用结束后没有免费版。Lightvane 没有广告，也不出售数据，所以预报、服务器和 App 的开发都靠订阅支持。
+
+在 App Store 或 Google Play 取消订阅。如果不想付费，请至少在试用结束前一天取消。详情见[使用条款]({{ site.baseurl }}/zh-hans/terms/)。
 
 ## 需要什么
 
