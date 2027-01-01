@@ -15,3 +15,14 @@ drawing:
   nl: Een ontwerptekening. De app kan er straks anders uitzien.
   pt-BR: Um desenho do projeto. O app final pode ser diferente.
   zh-Hans: 这是设计图，最终的 App 可能有所不同。
+# Credit for the photos on the home page.
+photos:
+  en: Photos by Marcos Barbero.
+  de: Fotos von Marcos Barbero.
+  es: Fotos de Marcos Barbero.
+  fr: Photos de Marcos Barbero.
+  it: Foto di Marcos Barbero.
+  ja: 写真：Marcos Barbero。
+  nl: Foto’s van Marcos Barbero.
+  pt-BR: Fotos de Marcos Barbero.
+  zh-Hans: 照片由 Marcos Barbero 拍摄。

@@ -23,7 +23,7 @@
 {%- endunless -%}
 {%- endfor %}
 {% endif -%}
-<meta name="theme-color" content="#24468F">
+<meta name="theme-color" content="#26323B">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Lightvane">
 <meta property="og:locale" content="{{ t.og_locale }}">
@@ -37,7 +37,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" sizes="48x48" href="{{ img }}/icon-48.png">
 <link rel="apple-touch-icon" href="{{ img }}/icon-180.png">
-<link rel="preload" href="{{ site.baseurl }}/assets/lightvane/fonts/nunito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ site.baseurl }}/assets/lightvane/fonts/archivo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ site.baseurl }}/assets/lightvane/lightvane.css">
 {% include lightvane/structured-data.html %}
 </head>
@@ -64,7 +64,7 @@
     <li><a href="{{ site.baseurl }}{{ v.url }}" lang="{{ vl }}" hreflang="{{ vl }}"{% if vl == lang %} aria-current="page"{% endif %}>{{ site.data.lightvane[vl].name }}</a></li>{% endfor %}
   </ul>
   {%- endif %}
-  <p>{{ t.legal }}</p>
+  <p>{{ t.legal }}{% if page.landing %} {{ s.photos[lang] }}{% endif %}</p>
 </footer>
 </body>
 </html>
