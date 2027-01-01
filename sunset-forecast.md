@@ -2,6 +2,7 @@
 layout: lightvane
 title: "Will tonight's sunset have colour? How to tell"
 description: "A colourful sunset needs cloud high up and a clear gap low down. How to read the cloud forecast in the afternoon, when to be there, and why to stay after sunset."
+updated: "2027-01-01T22:00:00+00:00"
 permalink: /sunset-forecast/
 key: sunset
 guide: true
@@ -31,6 +32,12 @@ Then look towards the sun. The light comes from far beyond your horizon, so a ba
 **Afterglow** comes when the sun has gone. It now lights the clouds from below, and the reds are deepest. Many people have packed up by then. Stay for at least 20 minutes after sunset.
 
 An evening can have one without the other, so a dull sunset isn't the end of it.
+
+<!-- pages -->
+
+Each has its own page: [golden clouds]({{ site.baseurl }}/golden-clouds-forecast/) and [afterglow]({{ site.baseurl }}/afterglow-forecast/).
+
+<!-- /pages -->
 
 ## What Lightvane does
 

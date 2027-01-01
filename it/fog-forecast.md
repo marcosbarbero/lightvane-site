@@ -3,9 +3,11 @@ layout: lightvane
 lang: it
 title: "Domani mattina ci sarà nebbia? Come capirlo"
 description: "Nebbia domani mattina? Controlla quattro cose la sera prima: notte serena, quasi niente vento, aria umida, terreno basso. E quanto fidarti della previsione."
+updated: "2027-01-01T22:00:00+00:00"
 permalink: /it/fog-forecast/
 key: fog
 guide: true
+condition: fog
 photo: fog
 ---
 
@@ -35,6 +37,14 @@ Le previsioni lavorano con medie su quadrati di territorio larghi spesso diversi
 ## Che cosa fa Lightvane
 
 Lightvane guarda le ore intorno all’alba e al tramonto in ciascuno dei tuoi luoghi, perché la nebbia nel cuore della notte non dà nessuna foto. Conta un’ora quando la previsione stessa dice nebbia, oppure quando la visibilità scende sotto i 3 chilometri in aria calma e satura, senza pioggia. Poi ti dice le probabilità su dieci, e può svegliarti in tempo per arrivare. Prima della sveglia controlla la previsione più recente, e resta in silenzio se l’occasione è sfumata.
+
+<!-- screens -->
+
+{% include lightvane/condition-screens.html key="fog" %}
+
+Se la campana di un luogo è attiva, Lightvane ti avvisa anche la sera prima. Per la nebbia lo fa anche quando è solo possibile, perché è abbastanza rara da meritare un tentativo.
+
+<!-- /screens -->
 
 {% include lightvane/get.html %}
 

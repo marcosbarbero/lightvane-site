@@ -17,35 +17,59 @@ conditions:
   h2: O que ele acompanha
   lead: Cada lugar recebe a própria resposta. Desative o que você não vai buscar ali. O que não pode acontecer ali nunca aparece.
   items:
-  - name: Neblina
+  - key: fog
+    url: fog-forecast/
+    photo: fog
+    name: Neblina
     color: '#9FC3E6'
     body: Névoa sobre a água e no fundo dos vales, com a chance em dez.
     icon: M7 11a5 5 0 0 1 9.7-1.5A3.7 3.7 0 1 1 17.5 14H7.5M3 14h1M6 17.5h13M3 21h11
-  - name: Nuvens douradas
+  - key: golden
+    url: golden-clouds-forecast/
+    photo: golden
+    name: Nuvens douradas
     color: '#F2B65A'
     body: Nuvens que pegam o sol baixo, com poucas nuvens baixas no caminho.
     icon: M7 13a4.5 4.5 0 0 1 8.8-1.3A3.4 3.4 0 1 1 16.6 18.3H7A2.7 2.7 0 0 1 7 13M12 2v2.5M4.5 5l1.7 1.7M19.5 5l-1.7 1.7
-  - name: Céu avermelhado
+  - key: afterglow
+    url: afterglow-forecast/
+    photo: afterglow
+    name: Céu avermelhado
     color: '#F08A7E'
     body: A cor que vem quando o sol já se foi.
     icon: M3 17h18M6 21h12M6 13a6 6 0 0 1 12 0M12 3v2M3.5 9l1.7 1M20.5 9l-1.7 1
-  - name: Noite limpa
+  - key: clear
+    url: clear-night-forecast/
+    photo: night
+    name: Noite limpa
     color: '#B3A8F0'
     body: Horas escuras sem nuvens, e se a lua atrapalha.
     icon: M20 14.5A8.5 8.5 0 1 1 9.5 4a6.6 6.6 0 0 0 10.5 10.5M17 3v4M15 5h4
-  - name: Aurora
+  - key: aurora
+    url: aurora-forecast/
+    photo: aurora
+    name: Aurora
     color: '#7FD9A8'
     body: Atividade suficiente para a sua latitude, num céu escuro e limpo o bastante para ver. Com até três dias de antecedência.
     icon: M4 16c2-6 3-9 5-9s1 6 3 6 2-8 4-8 2 5 4 9M5 20c2-2 3-2 5-1s4 1 6-1 2-1 3 0
-  - name: Neve
+  - key: snow
+    url: snow-forecast/
+    photo: snow
+    name: Neve
     color: '#DDEBF7'
     body: Nevascas, de alguns flocos a neve constante.
     icon: M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9M9.5 4.5 12 7l2.5-2.5M9.5 19.5 12 17l2.5 2.5
-  - name: Luz de tempestade
+  - key: storm
+    url: storm-light-forecast/
+    photo: storm
+    name: Luz de tempestade
     color: '#E8D25A'
     body: Aberturas no tempo instável que deixam o sol passar. Não diz nada sobre segurança.
     icon: M7 13a4.5 4.5 0 0 1 8.8-3.3A3.4 3.4 0 1 1 17 15M12.5 11l-3 5h4l-2.5 5
-  - name: Maré e ondas
+  - key: tide
+    url: tide-and-waves/
+    photo: waves
+    name: Maré e ondas
     color: '#8FD0D6'
     body: Preamar, baixa-mar e altura das ondas, para lugares no litoral. Não serve para navegação.
     icon: M2.5 10c3 0 3-2.500 6-2.500S11.500 10 14.500 10s3-2.500 6-2.500M2.500 15c3 0 3-2.500 6-2.500s3 2.500 6 2.500 3-2.500 6-2.500M2.500 20c3 0 3-2.500 6-2.500s3 2.500 6 2.500 3-2.500 6-2.500

@@ -1,0 +1,56 @@
+# The pages of the conditions: what the pictures of the app show, for people who can't see them, and the heading of the links.
+places:
+  fog: Murnauer Moos
+  golden: Hallstatt
+  afterglow: Eibsee
+  clear: La Palma
+  aurora: Reine
+  snow: Seiser Alm
+  storm: Lago di Braies
+  tide: Praia da Ursa
+words:
+  en:
+    home: 'Lightvane’s home screen with {name} at {place}: the day, the hours and how sure it is, above the list of places'
+    page: 'The page of {place} in Lightvane with {name}: from when to when, how sure it is and why'
+    tide: 'The page of Praia da Ursa in Lightvane with tide and waves: four times of high and low water, and waves of 2.0 m'
+    more: Lightvane also watches
+  de:
+    home: 'Startbildschirm von Lightvane mit {name} an diesem Ort: {place}. Darauf der Tag, die Uhrzeit und wie sicher es ist, darunter die Liste der Orte'
+    page: 'Die Seite des Ortes {place} in Lightvane mit {name}: von wann bis wann, wie sicher es ist und warum'
+    tide: 'Die Seite des Ortes Praia da Ursa in Lightvane mit Gezeiten und Wellen: vier Zeiten für Hoch- und Niedrigwasser und 2,0 m hohe Wellen'
+    more: Darauf achtet Lightvane auch
+  es:
+    home: 'Pantalla de inicio de Lightvane en {place}, {name}: el día, las horas y la seguridad del pronóstico, sobre la lista de lugares'
+    page: 'La página de {place} en Lightvane, {name}: de qué hora a qué hora, con qué seguridad y por qué'
+    tide: 'La página de Praia da Ursa en Lightvane con la marea y las olas: cuatro horas de pleamar y bajamar, y olas de 2,0 m'
+    more: Lightvane también vigila
+  fr:
+    home: 'Écran d’accueil de Lightvane pour {place}, {name} : le jour, les heures et le degré de certitude, au-dessus de la liste des lieux'
+    page: 'La page de {place} dans Lightvane, {name} : de quelle heure à quelle heure, avec quelle certitude et pourquoi'
+    tide: 'La page de Praia da Ursa dans Lightvane avec la marée et les vagues : quatre heures de pleine et de basse mer, et des vagues de 2,0 m'
+    more: Lightvane surveille aussi
+  it:
+    home: 'Schermata iniziale di Lightvane per {place}, {name}: il giorno, le ore e quanto è sicuro, sopra l’elenco dei luoghi'
+    page: 'La pagina di {place} in Lightvane, {name}: da che ora a che ora, quanto è sicuro e perché'
+    tide: 'La pagina di Praia da Ursa in Lightvane con marea e onde: quattro orari di alta e bassa marea e onde di 2,0 m'
+    more: Lightvane tiene d’occhio anche
+  ja:
+    home: Lightvaneのホーム画面。{place}に「{name}」の日付、時間帯、確かさが表示され、その下に場所の一覧が並ぶ
+    page: Lightvaneの{place}のページ。「{name}」の時間帯、確かさ、その理由が表示されている
+    tide: LightvaneのPraia da Ursaのページ。「潮と波」に満潮と干潮の4つの時刻と、2.0 mの波の高さが表示されている
+    more: Lightvaneが見守るほかの空
+  nl:
+    home: 'Het beginscherm van Lightvane met {name} bij {place}: de dag, de uren en hoe zeker het is, boven de lijst met plekken'
+    page: 'De pagina van {place} in Lightvane met {name}: van wanneer tot wanneer, hoe zeker het is en waarom'
+    tide: 'De pagina van Praia da Ursa in Lightvane met getij en golven: vier tijden voor hoog- en laagwater, en golven van 2,0 m'
+    more: Hier let Lightvane ook op
+  pt-BR:
+    home: 'Tela inicial do Lightvane em {place}, {name}: o dia, as horas e o grau de certeza, acima da lista de lugares'
+    page: 'A página de {place} no Lightvane, {name}: de que horas a que horas, com que certeza e por quê'
+    tide: 'A página de Praia da Ursa no Lightvane com maré e ondas: quatro horários de preamar e baixa-mar, e ondas de 2,0 m'
+    more: O Lightvane também acompanha
+  zh-Hans:
+    home: Lightvane 主屏幕，{place}，{name}：显示日期、时段和把握大小，下方是地点列表
+    page: Lightvane 中 {place} 的页面，{name}：从几点到几点、有多大把握、为什么
+    tide: Lightvane 中 Praia da Ursa 的页面，潮汐与海浪：四个高潮和低潮时间，浪高 2.0 米
+    more: Lightvane 还会守望

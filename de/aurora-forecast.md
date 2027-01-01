@@ -3,9 +3,11 @@ layout: lightvane
 lang: de
 title: "Sehe ich heute Nacht Polarlicht? Kp, Wolken, Dunkelheit"
 description: "Polarlicht heute Nacht? Es braucht genug Aktivität für deinen Breitengrad, Dunkelheit und wenig Wolken. Welchen Kp-Wert Tromsø, Skye oder Amsterdam brauchen."
+updated: "2027-01-01T22:00:00+00:00"
 permalink: /de/aurora-forecast/
 key: aurora
 guide: true
+condition: aurora
 photo: aurora
 ---
 
@@ -45,6 +47,14 @@ Ungefähr drei Tage, und nur grob. So lange reicht die Kp-Vorhersage der NOAA. W
 ## Was Lightvane macht
 
 Lightvane fügt die drei für jeden deiner Orte zusammen: die Kp-Vorhersage der NOAA, die magnetische Breite des Ortes und die dunklen Stunden mit höchstens 40 % Wolken in jeder Schicht. Es sagt „möglich“, wenn die Aktivität dich gerade erreicht, und „wahrscheinlich“, wenn sie darüber hinausgeht. Wo kein Polarlicht zu erwarten ist, bietet es nie eines an.
+
+<!-- screens -->
+
+{% include lightvane/condition-screens.html key="aurora" %}
+
+Ist die Glocke eines Ortes an, sagt dir Lightvane auch am Abend vorher Bescheid, selbst wenn Polarlicht nur möglich ist. Die Erinnerung sagt dazu, wie stark die Böen werden und ob ein leichtes Stativ reicht.
+
+<!-- /screens -->
 
 {% include lightvane/get.html %}
 

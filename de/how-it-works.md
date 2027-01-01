@@ -3,9 +3,9 @@ layout: lightvane
 lang: de
 title: "So benutzt du Lightvane: Orte, Chancen und Wecker"
 description: "Orte hinzufügen, auswählen, wofür du hinfährst, Chancen lesen und dich wecken lassen. Was Lightvane heute kann und woran noch gebaut wird."
+updated: "2027-01-01T22:00:00+00:00"
 permalink: /de/how-it-works/
 key: how
-updated: "2027-01-01T19:00:00+00:00"
 ---
 
 # So funktioniert Lightvane
@@ -32,7 +32,7 @@ Oben auf dem Startbildschirm steht die beste Chance: wo, wann und wie sicher sie
 
 {% include lightvane/screens.html a="home-iphone" b="home-android" %}
 
-Tippe auf **Details** oder auf den Namen eines Ortes, um seine Seite zu öffnen. Sie zeigt immer einen Tag: was möglich ist, von wann bis wann, wie sicher es ist und warum. Dazu siehst du, wann die Sonne auf- und untergeht, und an der Küste auch Gezeiten und Wellen. Tippe oben auf einen anderen Tag, um durch die Woche zu gehen.
+Tippe auf den Namen eines Ortes, um seine Seite zu öffnen. Sie zeigt immer einen Tag: was möglich ist, von wann bis wann, wie sicher es ist und warum. Dazu siehst du, wann die Sonne auf- und untergeht, und an der Küste auch Gezeiten und Wellen. Tippe oben auf einen anderen Tag, um durch die Woche zu gehen.
 
 {% include lightvane/screens.html a="place-iphone" b="place-android" %}
 
@@ -60,6 +60,8 @@ Bei einer klaren Nacht oder Polarlicht sagt es auch, wie stark die Böen werden 
 
 Auf dem iPhone braucht der Wecker iOS 26 oder neuer. Davor heißt die Taste **Sag Bescheid**, und du bekommst eine Mitteilung, die dich vielleicht nicht weckt.
 
+Kein Wecker gestellt? Ist die Glocke neben dem Namen eines Ortes an, sagt dir Lightvane am Abend vorher Bescheid, wenn dort etwas kommt. Unter **Hinweise** wählst du die Orte, die Uhrzeit und die Ruhezeiten.
+
 ## 6. Leg es auf deinen Home-Bildschirm
 
 Widgets zeigen die nächste Chance und die kommenden Tage an deinen Orten, auf dem iPhone und unter Android. Auf dem iPhone gibt es auch welche für den Sperrbildschirm. Sie gehen auch ohne Verbindung mit der Uhr mit. Ist die Vorhersage älter als sechs Stunden, steht ihr Alter dabei.
@@ -80,7 +82,6 @@ Ein iPhone mit iOS 18 oder neuer oder ein Telefon mit Android 13 oder neuer. Kei
 
 ## Daran wird noch gebaut
 
-- **Mitteilungen**, wenn sich an einem deiner Orte eine Chance ergibt, auch ohne gestellten Wecker
 - **Eine Karte**, auf der du auch ein Gebiet zum Beobachten einzeichnen kannst
 - **Eine Frage, wenn du an einem neuen Ort ankommst**: Soll Lightvane auch hier aufpassen?
 

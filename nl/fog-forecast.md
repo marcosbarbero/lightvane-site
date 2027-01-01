@@ -3,9 +3,11 @@ layout: lightvane
 lang: nl
 title: "Is er morgenochtend mist? Zo zie je het aankomen"
 description: "Morgenochtend mist? Check de avond ervoor: een heldere nacht, amper wind, vochtige lucht en laag terrein. En hoe betrouwbaar de verwachting is."
+updated: "2027-01-01T22:00:00+00:00"
 permalink: /nl/fog-forecast/
 key: fog
 guide: true
+condition: fog
 photo: fog
 ---
 
@@ -35,6 +37,14 @@ Verwachtingen werken met gemiddelden over vakken die vaak enkele kilometers bree
 ## Wat Lightvane doet
 
 Lightvane bekijkt bij elk van je plekken de uren rond zonsopkomst en zonsondergang, want mist midden in de nacht levert geen foto op. Een uur telt als de verwachting zelf mist geeft, of als het zicht onder 3 kilometer zakt in rustige, verzadigde lucht zonder regen. Daarna zegt het de kans op tien, en kan het je op tijd wekken om er te komen. Voor de wekker gaat, bekijkt het de nieuwste verwachting, en blijft het stil als de kans verkeken is.
+
+<!-- screens -->
+
+{% include lightvane/condition-screens.html key="fog" %}
+
+Staat de bel van een plek aan, dan laat Lightvane het je ook de avond ervoor weten. Bij mist al als die alleen mogelijk is, want mist is zeldzaam genoeg om het te proberen.
+
+<!-- /screens -->
 
 {% include lightvane/get.html %}
 

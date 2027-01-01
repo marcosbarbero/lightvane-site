@@ -14,15 +14,12 @@
 <section class="conditions">
   <div class="intro"><h2>{{ t.conditions.h2 }}</h2><p>{{ t.conditions.lead }}</p></div>
   <ul>{% for c in t.conditions.items %}
-    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="{{ c.icon }}"/></svg><div><h3>{{ c.name }}</h3><p>{{ c.body }}</p></div></li>{% endfor %}
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="{{ c.icon }}"/></svg><div><h3><a href="{{ site.baseurl }}{{ t.path }}{{ c.url }}">{{ c.name }}</a></h3><p>{{ c.body }}</p></div></li>{% endfor %}
   </ul>
 </section>
 
-<section class="photos">
-  <figure>{% include lightvane/photo.html key="aurora" sizes="(max-width:44rem) 100vw, 50vw" %}<figcaption><b>{{ t.conditions.items[4].name }}</b> {{ site.data.photos.items.aurora.place[lang] }}</figcaption></figure>
-  <figure>{% include lightvane/photo.html key="golden" sizes="(max-width:44rem) 100vw, 50vw" %}<figcaption><b>{{ t.conditions.items[1].name }}</b> {{ site.data.photos.items.golden.place[lang] }}</figcaption></figure>
-  <figure>{% include lightvane/photo.html key="afterglow" sizes="(max-width:44rem) 100vw, 50vw" %}<figcaption><b>{{ t.conditions.items[2].name }}</b> {{ site.data.photos.items.afterglow.place[lang] }}</figcaption></figure>
-  <figure>{% include lightvane/photo.html key="night" sizes="(max-width:44rem) 100vw, 50vw" %}<figcaption><b>{{ t.conditions.items[3].name }}</b> {{ site.data.photos.items.night.place[lang] }}</figcaption></figure>
+<section class="photos">{% assign cards = "aurora,golden,afterglow,clear" | split: "," %}{% for k in cards %}{% assign c = t.conditions.items | where: "key", k | first %}
+  <a href="{{ site.baseurl }}{{ t.path }}{{ c.url }}">{% include lightvane/photo.html key=c.photo sizes="(max-width:60rem) 50vw, 25vw" %}<b>{{ c.name }}</b><span>{{ site.data.photos.items[c.photo].place[lang] }}</span></a>{% endfor %}
 </section>
 
 <section class="places">

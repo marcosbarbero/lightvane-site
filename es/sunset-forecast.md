@@ -3,6 +3,7 @@ layout: lightvane
 lang: es
 title: "¿Tendrá color el atardecer de hoy? Cómo saberlo"
 description: "Un atardecer con color necesita nubes altas y pocas nubes bajas. Cómo leer el pronóstico de nubes por la tarde, cuándo estar allí y por qué quedarse después."
+updated: "2027-01-01T22:00:00+00:00"
 permalink: /es/sunset-forecast/
 key: sunset
 guide: true
@@ -32,6 +33,12 @@ Las **nubes doradas** aparecen mientras el sol sigue sobre el horizonte, pero ba
 El **arrebol** llega cuando el sol se ha ido. Ahora ilumina las nubes desde abajo, y los rojos son más profundos. Mucha gente ya ha recogido para entonces. Quédate al menos 20 minutos después de la puesta de sol.
 
 Una tarde puede tener una cosa sin la otra, así que una puesta de sol apagada no es el final.
+
+<!-- pages -->
+
+Cada uno tiene su página: [nubes doradas]({{ site.baseurl }}/es/golden-clouds-forecast/) y [arrebol]({{ site.baseurl }}/es/afterglow-forecast/).
+
+<!-- /pages -->
 
 ## Qué hace Lightvane
 

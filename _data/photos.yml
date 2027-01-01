@@ -1,6 +1,5 @@
-# Every photo on the site, its owner and its text. A photo by someone else also needs its source and licence here,
-# and that owner in _includes/lightvane/image-object.html and on the credits page.
-# All of these are Marcos Barbero's own, credited so on getviewpoint.app. All rights reserved.
+# Every photo on the site, its owner and its text. They are Marcos Barbero's own, credited so on getviewpoint.app, all rights reserved.
+# A photo by someone else has a source, and with it its own credit, licence and "by". "nowhere" means that the place isn't named.
 credit:
   en: 'Photo: Marcos Barbero'
   de: 'Foto: Marcos Barbero'
@@ -132,3 +131,91 @@ items:
       pt-BR: Grécia
       ja: ギリシャ
       zh-Hans: 希腊
+  snow:
+    file: snow-forest-stream
+    w: 1600
+    h: 1067
+    alt:
+      en: Snowy trees beside a stream in the woods
+      de: Verschneite Bäume an einem Bach im Wald
+      es: Árboles nevados junto a un arroyo en el bosque
+      fr: Des arbres enneigés au bord d’un ruisseau en forêt
+      it: Alberi innevati lungo un ruscello nel bosco
+      ja: 森の小川のほとりで雪をかぶった木々
+      nl: Besneeuwde bomen langs een beek in het bos
+      pt-BR: Árvores cobertas de neve à beira de um riacho na mata
+      zh-Hans: 林中小溪旁披着白雪的树木
+    place:
+      en: Winter woods by a stream
+      de: Winterwald an einem Bach
+      es: Bosque de invierno junto a un arroyo
+      fr: Forêt d’hiver au bord d’un ruisseau
+      it: Bosco d’inverno lungo un ruscello
+      ja: 小川の流れる冬の森
+      nl: Winterbos langs een beek
+      pt-BR: Mata no inverno, à beira de um riacho
+      zh-Hans: 小溪边的冬日树林
+    nowhere: true
+  storm:
+    file: storm-light-denali-alaska
+    w: 1600
+    h: 1067
+    alt:
+      en: A rainbow and a strip of sunlight on a green mountain under dark storm cloud
+      de: Ein Regenbogen und ein Streifen Sonnenlicht auf einem grünen Berg unter dunklen Gewitterwolken
+      es: Un arcoíris y una franja de sol sobre una montaña verde bajo nubes oscuras de tormenta
+      fr: Un arc-en-ciel et une bande de soleil sur une montagne verte, sous de sombres nuages d’orage
+      it: Un arcobaleno e una striscia di sole su una montagna verde sotto scure nubi di temporale
+      ja: 暗い嵐の雲の下、緑の山に差す一筋の日の光と虹
+      nl: Een regenboog en een strook zonlicht op een groene berg onder donkere onweerswolken
+      pt-BR: Um arco-íris e uma faixa de sol sobre uma montanha verde, sob nuvens escuras de tempestade
+      zh-Hans: 深色的风暴云下，一道彩虹和一片阳光落在绿色的山上
+    place:
+      en: Denali, Alaska
+      de: Denali, Alaska
+      es: Denali, Alaska
+      fr: Denali, Alaska
+      it: Denali, Alaska
+      ja: デナリ（アラスカ）
+      nl: Denali, Alaska
+      pt-BR: Denali, Alasca
+      zh-Hans: 阿拉斯加德纳里
+    credit:
+      en: 'Photo: Mary Lewandowski, National Park Service'
+      de: 'Foto: Mary Lewandowski, National Park Service'
+      es: 'Foto: Mary Lewandowski, National Park Service'
+      fr: 'Photo : Mary Lewandowski, National Park Service'
+      it: 'Foto: Mary Lewandowski, National Park Service'
+      ja: 写真：Mary Lewandowski, National Park Service
+      nl: 'Foto: Mary Lewandowski, National Park Service'
+      pt-BR: 'Foto: Mary Lewandowski, National Park Service'
+      zh-Hans: 照片：Mary Lewandowski, National Park Service
+    by: Mary Lewandowski
+    credit_text: Mary Lewandowski, National Park Service
+    notice: Public domain
+    licence: https://creativecommons.org/publicdomain/mark/1.0/
+    source: https://npgallery.nps.gov/AssetDetail/55ad31a7-0c21-4dfd-8134-0f941f2bd06c
+  waves:
+    file: waves-reynisdrangar-iceland
+    w: 1600
+    h: 1067
+    alt:
+      en: Waves breaking in front of the sea stacks of Reynisdrangar, under dark cloud with a yellow gap
+      de: Wellen brechen vor den Felsnadeln von Reynisdrangar, unter dunklen Wolken mit einer gelben Lücke
+      es: Olas que rompen ante los farallones de Reynisdrangar, bajo nubes oscuras con un claro amarillo
+      fr: Des vagues se brisent devant les aiguilles de Reynisdrangar, sous des nuages sombres percés de jaune
+      it: Onde che si infrangono davanti ai faraglioni di Reynisdrangar, sotto nubi scure con uno squarcio giallo
+      ja: 黄色い切れ間のある暗い雲の下、レイニスドランガルの奇岩の前で砕ける波
+      nl: Golven breken voor de rotspunten van Reynisdrangar, onder donkere wolken met een gele opening
+      pt-BR: Ondas quebrando diante dos rochedos de Reynisdrangar, sob nuvens escuras com uma abertura amarela
+      zh-Hans: 透出一道黄光的乌云下，海浪在雷尼斯德兰加海蚀柱前碎开
+    place:
+      en: Reynisdrangar, Iceland
+      de: Reynisdrangar, Island
+      es: Reynisdrangar, Islandia
+      fr: Reynisdrangar, Islande
+      it: Reynisdrangar, Islanda
+      ja: レイニスドランガル（アイスランド）
+      nl: Reynisdrangar, IJsland
+      pt-BR: Reynisdrangar, Islândia
+      zh-Hans: 冰岛雷尼斯德兰加

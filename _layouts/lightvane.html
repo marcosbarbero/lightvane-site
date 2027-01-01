@@ -70,11 +70,12 @@
 <main{% unless page.landing %} class="doc"{% endunless %}>
 {%- if page.photo %}
 {%- capture figure %}</h1>
-<figure class="photo">{% include lightvane/photo.html key=page.photo sizes="(max-width:52rem) 100vw, 44rem" hero=true %}<figcaption>{{ site.data.photos.items[page.photo].place[lang] }}. <a href="{{ site.baseurl }}{{ t.path }}photo-credits/">{{ site.data.photos.credit[lang] }}</a></figcaption></figure>{% endcapture %}
+<figure class="photo">{% include lightvane/photo.html key=page.photo sizes="(max-width:52rem) 100vw, 44rem" hero=true %}<figcaption>{{ site.data.photos.items[page.photo].place[lang] }}{% if lang == "ja" or lang == "zh-Hans" %}。{% else %}. {% endif %}<a href="{{ site.baseurl }}{{ t.path }}photo-credits/">{{ site.data.photos.items[page.photo].credit[lang] | default: site.data.photos.credit[lang] }}</a></figcaption></figure>{% endcapture %}
 {{ content | replace_first: "</h1>", figure }}
 {%- else %}
 {{ content }}
 {%- endif %}
+{%- if page.condition %}{% include lightvane/more.html %}{% endif %}
 </main>
 <footer>
   <ul>

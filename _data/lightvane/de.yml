@@ -17,35 +17,59 @@ conditions:
   h2: Worauf es achtet
   lead: Jeder Ort bekommt seine eigene Antwort. Schalte ab, wofür du nicht hinfährst. Was es dort nicht geben kann, taucht gar nicht erst auf.
   items:
-  - name: Nebel
+  - key: fog
+    url: fog-forecast/
+    photo: fog
+    name: Nebel
     color: '#9FC3E6'
     body: Dunst über Wasser und Talböden, und in wie vielen von zehn Fällen er kommt.
     icon: M7 11a5 5 0 0 1 9.7-1.5A3.7 3.7 0 1 1 17.5 14H7.5M3 14h1M6 17.5h13M3 21h11
-  - name: Goldene Wolken
+  - key: golden
+    url: golden-clouds-forecast/
+    photo: golden
+    name: Goldene Wolken
     color: '#F2B65A'
     body: Wolken, die das Licht der tiefen Sonne fangen, mit wenig tiefer Bewölkung im Weg.
     icon: M7 13a4.5 4.5 0 0 1 8.8-1.3A3.4 3.4 0 1 1 16.6 18.3H7A2.7 2.7 0 0 1 7 13M12 2v2.5M4.5 5l1.7 1.7M19.5 5l-1.7 1.7
-  - name: Dämmerungsrot
+  - key: afterglow
+    url: afterglow-forecast/
+    photo: afterglow
+    name: Dämmerungsrot
     color: '#F08A7E'
     body: Farbe, die kommt, wenn die Sonne schon weg ist.
     icon: M3 17h18M6 21h12M6 13a6 6 0 0 1 12 0M12 3v2M3.5 9l1.7 1M20.5 9l-1.7 1
-  - name: Klare Nacht
+  - key: clear
+    url: clear-night-forecast/
+    photo: night
+    name: Klare Nacht
     color: '#B3A8F0'
     body: Dunkle Stunden ohne Wolken, und ob der Mond stört.
     icon: M20 14.5A8.5 8.5 0 1 1 9.5 4a6.6 6.6 0 0 0 10.5 10.5M17 3v4M15 5h4
-  - name: Polarlicht
+  - key: aurora
+    url: aurora-forecast/
+    photo: aurora
+    name: Polarlicht
     color: '#7FD9A8'
     body: Genug Aktivität für deinen Breitengrad, und ein Himmel, der dunkel und klar genug ist. Bis zu drei Tage vorher.
     icon: M4 16c2-6 3-9 5-9s1 6 3 6 2-8 4-8 2 5 4 9M5 20c2-2 3-2 5-1s4 1 6-1 2-1 3 0
-  - name: Schnee
+  - key: snow
+    url: snow-forecast/
+    photo: snow
+    name: Schnee
     color: '#DDEBF7'
     body: Schneefall, von ein paar Flocken bis zu stetigem Schnee.
     icon: M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9M9.5 4.5 12 7l2.5-2.5M9.5 19.5 12 17l2.5 2.5
-  - name: Gewitterlicht
+  - key: storm
+    url: storm-light-forecast/
+    photo: storm
+    name: Gewitterlicht
     color: '#E8D25A'
     body: Lücken im unruhigen Wetter, durch die die Sonne kommt. Über die Sicherheit sagt es nichts.
     icon: M7 13a4.5 4.5 0 0 1 8.8-3.3A3.4 3.4 0 1 1 17 15M12.5 11l-3 5h4l-2.5 5
-  - name: Gezeiten und Wellen
+  - key: tide
+    url: tide-and-waves/
+    photo: waves
+    name: Gezeiten und Wellen
     color: '#8FD0D6'
     body: Hoch- und Niedrigwasser und die Höhe der Wellen, für Orte an der Küste. Nicht für die Navigation.
     icon: M2.5 10c3 0 3-2.500 6-2.500S11.500 10 14.500 10s3-2.500 6-2.500M2.500 15c3 0 3-2.500 6-2.500s3 2.500 6 2.500 3-2.500 6-2.500M2.500 20c3 0 3-2.500 6-2.500s3 2.500 6 2.500 3-2.500 6-2.500

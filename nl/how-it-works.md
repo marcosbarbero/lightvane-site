@@ -3,9 +3,9 @@ layout: lightvane
 lang: nl
 title: "Lightvane gebruiken: plekken, kansen en wekkers"
 description: "Voeg je plekken toe, kies waarvoor je er komt, lees de kansen en laat je wekken door Lightvane. Wat het nu al doet en waar nog aan wordt gebouwd."
+updated: "2027-01-01T22:00:00+00:00"
 permalink: /nl/how-it-works/
 key: how
-updated: "2027-01-01T19:00:00+00:00"
 ---
 
 # Zo werkt Lightvane
@@ -32,7 +32,7 @@ Bovenaan het beginscherm staat de beste kans: waar, wanneer en hoe zeker. Sleep 
 
 {% include lightvane/screens.html a="home-iphone" b="home-android" %}
 
-Tik op **Details** of op de naam van een plek om de pagina ervan te openen. Die toont één dag tegelijk: wat er kan gebeuren, van hoe laat tot hoe laat, hoe zeker het is en waarom. Je ziet er ook hoe laat de zon opkomt en ondergaat en, aan de kust, het getij en de golven. Tik bovenaan op een andere dag om door de week te gaan.
+Tik op de naam van een plek om de pagina ervan te openen. Die toont één dag tegelijk: wat er kan gebeuren, van hoe laat tot hoe laat, hoe zeker het is en waarom. Je ziet er ook hoe laat de zon opkomt en ondergaat en, aan de kust, het getij en de golven. Tik bovenaan op een andere dag om door de week te gaan.
 
 {% include lightvane/screens.html a="place-iphone" b="place-android" %}
 
@@ -60,6 +60,8 @@ Bij een heldere nacht of poollicht zegt het ook hoe hard de windstoten worden en
 
 Op de iPhone werkt de wekker met iOS 26 of nieuwer. Op oudere versies staat er **Waarschuw me** en krijg je een melding, waar je misschien niet wakker van wordt.
 
+Geen wekker gezet? Staat de bel naast de naam van een plek aan, dan laat Lightvane je de avond ervoor weten dat er iets aankomt. Onder **Meldingen** kies je de plekken, het tijdstip en de stille uren.
+
 ## 6. Zet het op je beginscherm
 
 Widgets laten de volgende kans en de komende dagen op je plekken zien, op iPhone en Android. Op de iPhone zijn er ook voor het toegangsscherm. Ze lopen zonder verbinding gewoon met de klok mee. Is de verwachting ouder dan zes uur, dan staat erbij hoe oud.
@@ -80,7 +82,6 @@ Een iPhone met iOS 18 of nieuwer, of een telefoon met Android 13 of nieuwer. Gee
 
 ## Hier wordt nog aan gebouwd
 
-- **Meldingen** als er een kans is op een van je plekken, zonder dat je een wekker zet
 - **Een kaart**, waarop je ook een gebied kunt tekenen om in de gaten te houden
 - **Een vraag als je ergens voor het eerst komt**: moet Lightvane hier ook op letten?
 

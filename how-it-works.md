@@ -2,9 +2,9 @@
 layout: lightvane
 title: "How to use Lightvane: places, chances and alarms"
 description: "Add your places, choose what you go there for, read the chances and let Lightvane wake you. What it does today, and what is still being built."
+updated: "2027-01-01T22:00:00+00:00"
 permalink: /how-it-works/
 key: how
-updated: "2027-01-01T19:00:00+00:00"
 ---
 
 # How Lightvane works
@@ -31,7 +31,7 @@ The top of the home screen shows the best chance: where, when and how sure it is
 
 {% include lightvane/screens.html a="home-iphone" b="home-android" %}
 
-Tap **Details** or the name of a place to open its page. It shows one day at a time: what can happen, from when to when, how sure it is and why. You also see when the sun rises and sets, and the tide and waves on the coast. Tap another day at the top to go through the week.
+Tap the name of a place to open its page. It shows one day at a time: what can happen, from when to when, how sure it is and why. You also see when the sun rises and sets, and the tide and waves on the coast. Tap another day at the top to go through the week.
 
 {% include lightvane/screens.html a="place-iphone" b="place-android" %}
 
@@ -59,6 +59,8 @@ For a clear night or an aurora, it also says how strong the gusts get and whethe
 
 On iPhone, alarms need iOS 26 or later. Before that the button says **Alert me**, and you get a notification that may not wake you.
 
+No alarm set? If the bell beside the name of a place is on, Lightvane tells you the evening before when something is coming there. Under **Alerts** you choose the places, the time and the quiet hours.
+
 ## 6. Put it on your Home Screen
 
 Widgets show the next chance and the days ahead for your places, on iPhone and on Android. On iPhone there are also some for the Lock Screen. They keep following the clock without a connection. If the forecast is more than six hours old, they show its age.
@@ -79,7 +81,6 @@ An iPhone with iOS 18 or later, or a phone with Android 13 or later. No account.
 
 ## Still being built
 
-- **Notifications** when a chance comes up at one of your places, without setting an alarm
 - **A map**, on which you can also draw an area to watch
 - **A question when you arrive somewhere new**: should Lightvane watch this place too?
 

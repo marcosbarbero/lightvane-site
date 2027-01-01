@@ -3,6 +3,7 @@ layout: lightvane
 lang: de
 title: "Wird der Sonnenuntergang heute farbig?"
 description: "Für Abendrot braucht es Wolken weit oben und wenig tief unten. So liest du die Wolkenvorhersage am Nachmittag, und darum lohnt es sich, danach zu bleiben."
+updated: "2027-01-01T22:00:00+00:00"
 permalink: /de/sunset-forecast/
 key: sunset
 guide: true
@@ -32,6 +33,12 @@ Dann schau zur Sonne. Das Licht kommt von weit hinter deinem Horizont. Eine Wolk
 **Dämmerungsrot** kommt, wenn die Sonne weg ist. Sie beleuchtet die Wolken jetzt von unten, und das Rot ist am tiefsten. Viele haben dann schon eingepackt. Bleib nach Sonnenuntergang noch mindestens 20 Minuten.
 
 Ein Abend kann das eine ohne das andere haben. Ein blasser Sonnenuntergang ist also noch nicht das Ende.
+
+<!-- pages -->
+
+Beide haben eine eigene Seite: [goldene Wolken]({{ site.baseurl }}/de/golden-clouds-forecast/) und [Dämmerungsrot]({{ site.baseurl }}/de/afterglow-forecast/).
+
+<!-- /pages -->
 
 ## Was Lightvane macht
 

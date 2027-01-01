@@ -3,9 +3,11 @@ layout: lightvane
 lang: ja
 title: "今夜、オーロラは見える？Kp指数・雲・暗さの見方"
 description: "今夜オーロラは見えるのか。必要なのは、その緯度まで届く活動、暗い空、少ない雲です。トロムソ、スカイ島、シカゴなどで必要なKp指数も紹介します。"
+updated: "2027-01-01T22:00:00+00:00"
 permalink: /ja/aurora-forecast/
 key: aurora
 guide: true
+condition: aurora
 photo: aurora
 ---
 
@@ -45,6 +47,14 @@ Kp指数は、地球の磁場の乱れを0から9で表したものです。数�
 ## Lightvaneがすること
 
 Lightvaneは、登録した場所ごとに3つの条件を組み合わせます。NOAAのKp予報、その場所の磁気緯度、そして、どの層の雲量も40%以下の暗い時間です。活動がちょうど届く程度なら「可能性あり」、それを超えれば「可能性が高い」と表示します。オーロラを期待できない場所では、はじめから表示しません。
+
+<!-- screens -->
+
+{% include lightvane/condition-screens.html key="aurora" %}
+
+場所の名前の横にあるベルをオンにしておくと、前日の夜にもお知らせします。オーロラは「可能性あり」の段階でも知らせます。リマインドには、突風の強さと、軽い三脚で足りるかどうかも添えます。
+
+<!-- /screens -->
 
 {% include lightvane/get.html %}
 

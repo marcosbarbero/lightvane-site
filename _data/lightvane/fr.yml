@@ -17,35 +17,59 @@ conditions:
   h2: Ce que l’app surveille
   lead: Chaque lieu reçoit sa propre réponse. Désactivez ce que vous n’y cherchez pas. Ce qui ne peut pas s’y produire n’apparaît jamais.
   items:
-  - name: Brouillard
+  - key: fog
+    url: fog-forecast/
+    photo: fog
+    name: Brouillard
     color: '#9FC3E6'
     body: De la brume sur l’eau et au fond des vallées, avec vos chances sur dix.
     icon: M7 11a5 5 0 0 1 9.7-1.5A3.7 3.7 0 1 1 17.5 14H7.5M3 14h1M6 17.5h13M3 21h11
-  - name: Nuages dorés
+  - key: golden
+    url: golden-clouds-forecast/
+    photo: golden
+    name: Nuages dorés
     color: '#F2B65A'
     body: Des nuages qui captent le soleil bas, avec peu de nuages bas sur son chemin.
     icon: M7 13a4.5 4.5 0 0 1 8.8-1.3A3.4 3.4 0 1 1 16.6 18.3H7A2.7 2.7 0 0 1 7 13M12 2v2.5M4.5 5l1.7 1.7M19.5 5l-1.7 1.7
-  - name: Embrasement du ciel
+  - key: afterglow
+    url: afterglow-forecast/
+    photo: afterglow
+    name: Embrasement du ciel
     color: '#F08A7E'
     body: La couleur qui vient quand le soleil a déjà disparu.
     icon: M3 17h18M6 21h12M6 13a6 6 0 0 1 12 0M12 3v2M3.5 9l1.7 1M20.5 9l-1.7 1
-  - name: Nuit claire
+  - key: clear
+    url: clear-night-forecast/
+    photo: night
+    name: Nuit claire
     color: '#B3A8F0'
     body: Des heures sombres sans nuages, et la gêne éventuelle de la lune.
     icon: M20 14.5A8.5 8.5 0 1 1 9.5 4a6.6 6.6 0 0 0 10.5 10.5M17 3v4M15 5h4
-  - name: Aurore
+  - key: aurora
+    url: aurora-forecast/
+    photo: aurora
+    name: Aurore
     color: '#7FD9A8'
     body: Une activité suffisante pour votre latitude, dans un ciel assez sombre et dégagé pour la voir. Jusqu’à trois jours à l’avance.
     icon: M4 16c2-6 3-9 5-9s1 6 3 6 2-8 4-8 2 5 4 9M5 20c2-2 3-2 5-1s4 1 6-1 2-1 3 0
-  - name: Neige
+  - key: snow
+    url: snow-forecast/
+    photo: snow
+    name: Neige
     color: '#DDEBF7'
     body: Des chutes de neige, de quelques flocons à une neige continue.
     icon: M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9M9.5 4.5 12 7l2.5-2.5M9.5 19.5 12 17l2.5 2.5
-  - name: Lumière d’orage
+  - key: storm
+    url: storm-light-forecast/
+    photo: storm
+    name: Lumière d’orage
     color: '#E8D25A'
     body: Des trouées dans un temps agité, qui laissent passer le soleil. Elle ne dit rien de la sécurité.
     icon: M7 13a4.5 4.5 0 0 1 8.8-3.3A3.4 3.4 0 1 1 17 15M12.5 11l-3 5h4l-2.5 5
-  - name: Marée et vagues
+  - key: tide
+    url: tide-and-waves/
+    photo: waves
+    name: Marée et vagues
     color: '#8FD0D6'
     body: Pleine mer, basse mer et hauteur des vagues, pour les lieux du littoral. Pas pour la navigation.
     icon: M2.5 10c3 0 3-2.500 6-2.500S11.500 10 14.500 10s3-2.500 6-2.500M2.500 15c3 0 3-2.500 6-2.500s3 2.500 6 2.500 3-2.500 6-2.500M2.500 20c3 0 3-2.500 6-2.500s3 2.500 6 2.500 3-2.500 6-2.500

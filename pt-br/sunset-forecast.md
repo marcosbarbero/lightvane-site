@@ -3,6 +3,7 @@ layout: lightvane
 lang: pt-BR
 title: "O pôr do sol de hoje vai ter cor? Como saber"
 description: "Um pôr do sol colorido precisa de nuvens altas e poucas nuvens baixas. Como ler a previsão de nuvens à tarde, quando estar lá e por que ficar depois."
+updated: "2027-01-01T22:00:00+00:00"
 permalink: /pt-br/sunset-forecast/
 key: sunset
 guide: true
@@ -32,6 +33,12 @@ As **nuvens douradas** vêm enquanto o sol ainda está acima do horizonte, mas b
 O **céu avermelhado** vem quando o sol já se foi. Agora ele ilumina as nuvens por baixo, e os vermelhos são mais profundos. Muita gente já guardou tudo a essa altura. Fique pelo menos 20 minutos depois do pôr do sol.
 
 Um fim de tarde pode ter um sem o outro, então um pôr do sol sem graça ainda não é o fim.
+
+<!-- pages -->
+
+Cada um tem a sua página: [nuvens douradas]({{ site.baseurl }}/pt-br/golden-clouds-forecast/) e [céu avermelhado]({{ site.baseurl }}/pt-br/afterglow-forecast/).
+
+<!-- /pages -->
 
 ## O que o Lightvane faz
 

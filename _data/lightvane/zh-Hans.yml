@@ -17,35 +17,59 @@ conditions:
   h2: 它守望什么
   lead: 每个地点都有自己的答案。不打算在那里拍的，关掉就好。那里不可能出现的，从一开始就不会显示。
   items:
-  - name: 雾
+  - key: fog
+    url: fog-forecast/
+    photo: fog
+    name: 雾
     color: '#9FC3E6'
     body: 水面和谷底的雾，并给出十次中大约几次的可能性。
     icon: M7 11a5 5 0 0 1 9.7-1.5A3.7 3.7 0 1 1 17.5 14H7.5M3 14h1M6 17.5h13M3 21h11
-  - name: 金色的云
+  - key: golden
+    url: golden-clouds-forecast/
+    photo: golden
+    name: 金色的云
     color: '#F2B65A'
     body: 低角度阳光照亮的云，并且没有太多低云挡光。
     icon: M7 13a4.5 4.5 0 0 1 8.8-1.3A3.4 3.4 0 1 1 16.6 18.3H7A2.7 2.7 0 0 1 7 13M12 2v2.5M4.5 5l1.7 1.7M19.5 5l-1.7 1.7
-  - name: 霞光
+  - key: afterglow
+    url: afterglow-forecast/
+    photo: afterglow
+    name: 霞光
     color: '#F08A7E'
     body: 太阳在地平线以下时的色彩。
     icon: M3 17h18M6 21h12M6 13a6 6 0 0 1 12 0M12 3v2M3.5 9l1.7 1M20.5 9l-1.7 1
-  - name: 晴夜
+  - key: clear
+    url: clear-night-forecast/
+    photo: night
+    name: 晴夜
     color: '#B3A8F0'
     body: 无云的黑暗时段，以及月光是否碍事。
     icon: M20 14.5A8.5 8.5 0 1 1 9.5 4a6.6 6.6 0 0 0 10.5 10.5M17 3v4M15 5h4
-  - name: 极光
+  - key: aurora
+    url: aurora-forecast/
+    photo: aurora
+    name: 极光
     color: '#7FD9A8'
     body: 活动强度够得到当地纬度，天空也足够黑、足够晴。最多提前三天。
     icon: M4 16c2-6 3-9 5-9s1 6 3 6 2-8 4-8 2 5 4 9M5 20c2-2 3-2 5-1s4 1 6-1 2-1 3 0
-  - name: 雪
+  - key: snow
+    url: snow-forecast/
+    photo: snow
+    name: 雪
     color: '#DDEBF7'
     body: 从零星雪花到持续降雪。
     icon: M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9M9.5 4.5 12 7l2.5-2.5M9.5 19.5 12 17l2.5 2.5
-  - name: 风暴之光
+  - key: storm
+    url: storm-light-forecast/
+    photo: storm
+    name: 风暴之光
     color: '#E8D25A'
     body: 不稳定天气中透出阳光的空隙。不代表安全。
     icon: M7 13a4.5 4.5 0 0 1 8.8-3.3A3.4 3.4 0 1 1 17 15M12.5 11l-3 5h4l-2.5 5
-  - name: 潮汐与海浪
+  - key: tide
+    url: tide-and-waves/
+    photo: waves
+    name: 潮汐与海浪
     color: '#8FD0D6'
     body: 高潮、低潮和浪高，适用于海边地点。不可用于航海。
     icon: M2.5 10c3 0 3-2.500 6-2.500S11.500 10 14.500 10s3-2.500 6-2.500M2.500 15c3 0 3-2.500 6-2.500s3 2.500 6 2.500 3-2.500 6-2.500M2.500 20c3 0 3-2.500 6-2.500s3 2.500 6 2.500 3-2.500 6-2.500

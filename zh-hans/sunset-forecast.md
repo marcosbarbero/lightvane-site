@@ -3,6 +3,7 @@ layout: lightvane
 lang: zh-Hans
 title: "今天的日落会有霞光吗？看懂云的预报"
 description: "想要绚丽的日落，需要高处有云、低处少云。下午怎样看懂云的预报，什么时候到场，以及为什么日落后要多留一会儿。"
+updated: "2027-01-01T22:00:00+00:00"
 permalink: /zh-hans/sunset-forecast/
 key: sunset
 guide: true
@@ -32,6 +33,12 @@ photo: afterglow
 **霞光**出现在太阳落下之后。这时光从下方照亮云层，红色最深。很多人那时已经收拾好器材了。日落后至少再等 20 分钟。
 
 一个傍晚可能只有其中一种，所以日落平淡，并不等于结束。
+
+<!-- pages -->
+
+两者各有一页：[金色的云]({{ site.baseurl }}/zh-hans/golden-clouds-forecast/)和[霞光]({{ site.baseurl }}/zh-hans/afterglow-forecast/)。
+
+<!-- /pages -->
 
 ## Lightvane 怎么做
 

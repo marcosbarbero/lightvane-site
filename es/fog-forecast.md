@@ -3,9 +3,11 @@ layout: lightvane
 lang: es
 title: "¿Habrá niebla mañana por la mañana? Cómo saberlo"
 description: "¿Niebla mañana? Comprueba cuatro cosas la tarde anterior: noche despejada, casi sin viento, aire húmedo y terreno bajo. Y hasta dónde fiarte del pronóstico."
+updated: "2027-01-01T22:00:00+00:00"
 permalink: /es/fog-forecast/
 key: fog
 guide: true
+condition: fog
 photo: fog
 ---
 
@@ -35,6 +37,14 @@ Los pronósticos trabajan con promedios de cuadrículas que a menudo miden vario
 ## Qué hace Lightvane
 
 Lightvane mira las horas en torno al amanecer y al atardecer en cada uno de tus lugares, porque la niebla en plena noche no da ninguna foto. Cuenta una hora cuando el propio pronóstico dice niebla, o cuando la visibilidad baja de 3 kilómetros con aire en calma, saturado y sin lluvia. Después te dice la probabilidad sobre diez, y puede despertarte a tiempo para llegar. Antes de la alarma consulta el pronóstico más reciente, y no suena si la oportunidad ha desaparecido.
+
+<!-- screens -->
+
+{% include lightvane/condition-screens.html key="fog" %}
+
+Si la campana de un lugar está activada, Lightvane también te avisa la tarde anterior. Con la niebla lo hace aunque solo sea posible, porque es lo bastante rara como para intentarlo.
+
+<!-- /screens -->
 
 {% include lightvane/get.html %}
 

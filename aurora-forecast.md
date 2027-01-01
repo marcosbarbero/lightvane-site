@@ -2,9 +2,11 @@
 layout: lightvane
 title: "Can I see the aurora tonight? Kp, cloud and darkness"
 description: "Can you see the aurora tonight? It takes enough activity for your latitude, a dark sky and little cloud. Which Kp you need in Tromsø, Skye, Chicago or Hobart."
+updated: "2027-01-01T22:00:00+00:00"
 permalink: /aurora-forecast/
 key: aurora
 guide: true
+condition: aurora
 photo: aurora
 ---
 
@@ -44,6 +46,14 @@ About three days, and roughly. NOAA publishes a Kp forecast for that long. How s
 ## What Lightvane does
 
 Lightvane puts the three together for each of your places: NOAA's Kp forecast, the magnetic latitude of the place, and the hours that are dark with no more than 40% cloud in any layer. It says possible when the activity just reaches you, and likely when it goes beyond. Where no aurora can be expected, it never offers one.
+
+<!-- screens -->
+
+{% include lightvane/condition-screens.html key="aurora" %}
+
+If the bell of a place is on, Lightvane also tells you the evening before, even when an aurora is only possible. Its reminder adds how strong the gusts get, and whether a light tripod will do.
+
+<!-- /screens -->
 
 {% include lightvane/get.html %}
 

@@ -3,9 +3,11 @@ layout: lightvane
 lang: fr
 title: "Puis-je voir une aurore cette nuit ? Kp, nuages, nuit"
 description: "Une aurore cette nuit ? Il faut assez d’activité pour votre latitude, un ciel sombre et peu de nuages. Le Kp nécessaire à Tromsø, Skye, Chicago ou Amsterdam."
+updated: "2027-01-01T22:00:00+00:00"
 permalink: /fr/aurora-forecast/
 key: aurora
 guide: true
+condition: aurora
 photo: aurora
 ---
 
@@ -45,6 +47,14 @@ Environ trois jours, et de façon approximative. C’est la portée de la prévi
 ## Ce que fait Lightvane
 
 Lightvane réunit les trois pour chacun de vos lieux : la prévision de Kp de la NOAA, la latitude magnétique du lieu et les heures sombres avec au plus 40 % de nuages dans chaque couche. L’app dit « possible » quand l’activité vous atteint tout juste, et « probable » quand elle va au-delà. Là où aucune aurore n’est à attendre, elle n’en propose jamais.
+
+<!-- screens -->
+
+{% include lightvane/condition-screens.html key="aurora" %}
+
+Si la cloche d’un lieu est activée, Lightvane vous prévient aussi la veille au soir, même si l’aurore n’est que possible. Le rappel ajoute la force des rafales et dit si un trépied léger suffit.
+
+<!-- /screens -->
 
 {% include lightvane/get.html %}
 

@@ -17,35 +17,59 @@ conditions:
   h2: 見守る現象
   lead: 場所ごとに答えが出ます。そこでは狙わないものはオフに。その場所で起こりえないものは、はじめから表示されません。
   items:
-  - name: 霧
+  - key: fog
+    url: fog-forecast/
+    photo: fog
+    name: 霧
     color: '#9FC3E6'
     body: 水面や谷底に漂う霧。10回中およそ何回かで可能性を示します。
     icon: M7 11a5 5 0 0 1 9.7-1.5A3.7 3.7 0 1 1 17.5 14H7.5M3 14h1M6 17.5h13M3 21h11
-  - name: 金色の雲
+  - key: golden
+    url: golden-clouds-forecast/
+    photo: golden
+    name: 金色の雲
     color: '#F2B65A'
     body: 低い太陽の光を受ける雲。光をさえぎる低い雲が少ないとき。
     icon: M7 13a4.5 4.5 0 0 1 8.8-1.3A3.4 3.4 0 1 1 16.6 18.3H7A2.7 2.7 0 0 1 7 13M12 2v2.5M4.5 5l1.7 1.7M19.5 5l-1.7 1.7
-  - name: 朝焼け・夕焼け
+  - key: afterglow
+    url: afterglow-forecast/
+    photo: afterglow
+    name: 朝焼け・夕焼け
     color: '#F08A7E'
     body: 太陽が地平線の下にあるときに広がる色。
     icon: M3 17h18M6 21h12M6 13a6 6 0 0 1 12 0M12 3v2M3.5 9l1.7 1M20.5 9l-1.7 1
-  - name: 澄んだ夜空
+  - key: clear
+    url: clear-night-forecast/
+    photo: night
+    name: 澄んだ夜空
     color: '#B3A8F0'
     body: 雲のない暗い時間と、月明かりの影響。
     icon: M20 14.5A8.5 8.5 0 1 1 9.5 4a6.6 6.6 0 0 0 10.5 10.5M17 3v4M15 5h4
-  - name: オーロラ
+  - key: aurora
+    url: aurora-forecast/
+    photo: aurora
+    name: オーロラ
     color: '#7FD9A8'
     body: その緯度まで届く活動と、十分に暗く晴れた空。最大3日前から。
     icon: M4 16c2-6 3-9 5-9s1 6 3 6 2-8 4-8 2 5 4 9M5 20c2-2 3-2 5-1s4 1 6-1 2-1 3 0
-  - name: 雪
+  - key: snow
+    url: snow-forecast/
+    photo: snow
+    name: 雪
     color: '#DDEBF7'
     body: ちらつく雪から降り続く雪まで。
     icon: M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9M9.5 4.5 12 7l2.5-2.5M9.5 19.5 12 17l2.5 2.5
-  - name: 嵐の光
+  - key: storm
+    url: storm-light-forecast/
+    photo: storm
+    name: 嵐の光
     color: '#E8D25A'
     body: 荒れた天気の切れ間から差す日の光。安全については何も示しません。
     icon: M7 13a4.5 4.5 0 0 1 8.8-3.3A3.4 3.4 0 1 1 17 15M12.5 11l-3 5h4l-2.5 5
-  - name: 潮と波
+  - key: tide
+    url: tide-and-waves/
+    photo: waves
+    name: 潮と波
     color: '#8FD0D6'
     body: 満潮と干潮、波の高さ。海辺の場所向け。航海には使えません。
     icon: M2.5 10c3 0 3-2.500 6-2.500S11.500 10 14.500 10s3-2.500 6-2.500M2.500 15c3 0 3-2.500 6-2.500s3 2.500 6 2.500 3-2.500 6-2.500M2.500 20c3 0 3-2.500 6-2.500s3 2.500 6 2.500 3-2.500 6-2.500

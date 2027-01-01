@@ -3,6 +3,7 @@ layout: lightvane
 lang: nl
 title: "Krijgt de zonsondergang vanavond kleur?"
 description: "Voor een kleurrijke zonsondergang heb je hoge wolken nodig en weinig lage. Zo lees je de verwachting in de middag, en daarom blijf je nog even staan."
+updated: "2027-01-01T22:00:00+00:00"
 permalink: /nl/sunset-forecast/
 key: sunset
 guide: true
@@ -32,6 +33,12 @@ Kijk daarna richting de zon. Het licht komt van ver voorbij je horizon, dus een 
 **Avondrood** komt als de zon weg is. Hij verlicht de wolken nu van onderen, en het rood is op zijn diepst. Veel mensen hebben dan al ingepakt. Blijf na zonsondergang nog minstens 20 minuten staan.
 
 Een avond kan het een hebben zonder het ander. Een fletse zonsondergang is dus nog niet het einde.
+
+<!-- pages -->
+
+Ze hebben elk een eigen pagina: [gouden wolken]({{ site.baseurl }}/nl/golden-clouds-forecast/) en [avondrood]({{ site.baseurl }}/nl/afterglow-forecast/).
+
+<!-- /pages -->
 
 ## Wat Lightvane doet
 

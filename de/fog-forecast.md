@@ -3,9 +3,11 @@ layout: lightvane
 lang: de
 title: "Gibt es morgen früh Nebel? So erkennst du es"
 description: "Nebel morgen früh? Prüfe am Abend vorher vier Dinge: klare Nacht, kaum Wind, feuchte Luft und tiefes Gelände. Und wie weit du der Vorhersage trauen kannst."
+updated: "2027-01-01T22:00:00+00:00"
 permalink: /de/fog-forecast/
 key: fog
 guide: true
+condition: fog
 photo: fog
 ---
 
@@ -35,6 +37,14 @@ Vorhersagen rechnen mit Mittelwerten für Quadrate, die oft mehrere Kilometer br
 ## Was Lightvane macht
 
 Lightvane betrachtet an jedem deiner Orte die Stunden um Sonnenaufgang und Sonnenuntergang, denn Nebel mitten in der Nacht ergibt kein Bild. Eine Stunde zählt, wenn die Vorhersage selbst Nebel meldet oder wenn die Sicht in ruhiger, gesättigter Luft ohne Regen unter 3 Kilometer sinkt. Dann sagt es dir, in wie vielen von zehn Fällen er kommt, und kann dich so wecken, dass du rechtzeitig dort bist. Vor dem Wecken prüft es die neueste Vorhersage und bleibt still, wenn die Chance weg ist.
+
+<!-- screens -->
+
+{% include lightvane/condition-screens.html key="fog" %}
+
+Ist die Glocke eines Ortes an, sagt dir Lightvane auch am Abend vorher Bescheid. Bei Nebel schon dann, wenn er nur möglich ist, denn er ist selten genug für einen Versuch.
+
+<!-- /screens -->
 
 {% include lightvane/get.html %}
 

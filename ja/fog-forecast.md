@@ -3,9 +3,11 @@ layout: lightvane
 lang: ja
 title: "明日の朝、霧は出る？前の晩に見分ける方法"
 description: "明日の朝に霧は出るのか。前の晩に確かめたいのは、晴れた夜空、弱い風、湿った空気、低い土地の4つ。霧の予報をどこまで信じてよいかも解説します。"
+updated: "2027-01-01T22:00:00+00:00"
 permalink: /ja/fog-forecast/
 key: fog
 guide: true
+condition: fog
 photo: fog
 ---
 
@@ -35,6 +37,14 @@ photo: fog
 ## Lightvaneがすること
 
 Lightvaneは、登録した場所ごとに日の出と日の入りの前後の時間を見ます。真夜中の霧は写真にならないからです。予報そのものが霧を示しているとき、または雨がなく、風が弱く湿りきった空気の中で視程が3 kmを下回るときに、その時間を数えます。そのうえで10回中およそ何回かを示し、現地に間に合う時刻に起こすこともできます。アラームの前に最新の予報を確認し、可能性がなくなっていれば鳴りません。
+
+<!-- screens -->
+
+{% include lightvane/condition-screens.html key="fog" %}
+
+場所の名前の横にあるベルをオンにしておくと、前日の夜にもお知らせします。霧はめったに出ないので、「可能性あり」の段階でも知らせます。
+
+<!-- /screens -->
 
 {% include lightvane/get.html %}
 

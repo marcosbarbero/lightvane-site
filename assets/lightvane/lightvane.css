@@ -53,17 +53,23 @@ a{color:var(--link);text-underline-offset:.18em}
 .conditions li p{margin-top:.3rem;color:var(--quiet);font-size:1.0625rem;line-height:1.5}
 .conditions svg{flex:none;width:28px;height:28px;fill:none;stroke:var(--quiet);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 
-.photos{padding:var(--gap) var(--edge) 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem}
-.photos figure{margin:0}
-.photos img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.photos{padding:var(--gap) var(--edge) 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.25rem}
+.photos a{color:inherit;text-decoration:none}
+.photos img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.photos span{display:block;color:var(--quiet);font-size:1rem;line-height:1.4}
 figcaption{margin-top:.6rem;color:var(--quiet);font-size:1rem}
-.photos b{color:var(--ink);font-weight:600;margin-right:.5rem}
+.photos b{display:block;margin-top:.8rem;font:600 1.1875rem/1.3 Archivo,var(--round);color:var(--link);text-decoration:underline;text-underline-offset:.18em}
+.photos a:hover b,.conditions h3 a:hover{text-decoration-thickness:2px}
 
 .places{margin-top:var(--gap);background:#161f27;color:#fff;padding:var(--gap) var(--edge);display:grid;grid-template-columns:minmax(0,24rem) minmax(0,36rem);gap:clamp(2.5rem,8vw,8rem);align-items:center;justify-content:center}
 .phone{width:100%;border-radius:15.5%/7.2%;box-shadow:0 0 0 9px #05070f,0 0 0 11px #4a5864}
 .phone.android{border-radius:9%/4.1%}
 .widget{width:100%;border-radius:12px}
 .doc .screens{margin:2rem 0 2.5rem;display:grid;grid-template-columns:repeat(2,minmax(0,15rem));gap:1.5rem 2.75rem;align-items:start;justify-content:center;padding:0 11px}
+.doc .screens.one{grid-template-columns:minmax(0,15rem)}
+.doc .more ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(13rem,1fr));gap:.25rem 1.5rem}
+.more li a{display:flex;align-items:center;gap:.75rem;min-height:2.75rem}
+.more svg{flex:none;width:24px;height:24px;fill:none;stroke:var(--quiet);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 .screens figcaption{grid-column:1/-1;text-align:center}
 .places p{margin-top:1.25rem;color:#cfd8df}
 .places p+h2{margin-top:clamp(3rem,5vw,4.5rem)}
@@ -103,8 +109,8 @@ footer a{display:inline-block;padding:.35rem 0}
 .doc table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:1.0625rem;line-height:1.45}
 .doc th,.doc td{text-align:left;vertical-align:top;padding:.75rem 1.25rem .75rem 0;border-bottom:1px solid var(--line)}
 
-@media (max-width:60rem){.conditions,.places,.plain{grid-template-columns:minmax(0,1fr)}.places{justify-items:center}.places figure{max-width:20rem}}
-@media (max-width:44rem){.bar .wide,.bar .full{display:none}.bar .short{display:inline}.doc .stack,.doc .stack tbody,.doc .stack tr,.doc .stack td{display:block}.doc .stack thead{display:none}.doc .stack tr{padding:1rem 0;border-bottom:1px solid var(--line)}.doc .stack td{border:0;padding:0 0 .4rem}.doc .stack td:first-child{font-weight:700}.doc th,.doc td{padding-right:.8rem}.photos,.doc .credits{grid-template-columns:minmax(0,1fr);gap:1.75rem}.conditions ul,.guides ul{grid-template-columns:minmax(0,1fr);gap:1.75rem}}
+@media (max-width:60rem){.photos{grid-template-columns:repeat(2,minmax(0,1fr))}.conditions,.places,.plain{grid-template-columns:minmax(0,1fr)}.places{justify-items:center}.places figure{max-width:20rem}}
+@media (max-width:44rem){.bar .wide,.bar .full{display:none}.bar .short{display:inline}.doc .stack,.doc .stack tbody,.doc .stack tr,.doc .stack td{display:block}.doc .stack thead{display:none}.doc .stack tr{padding:1rem 0;border-bottom:1px solid var(--line)}.doc .stack td{border:0;padding:0 0 .4rem}.doc .stack td:first-child{font-weight:700}.doc th,.doc td{padding-right:.8rem}.doc .credits{grid-template-columns:minmax(0,1fr);gap:1.75rem}.photos{gap:1.5rem .9rem}.conditions ul,.guides ul{grid-template-columns:minmax(0,1fr);gap:1.75rem}}
 /* Long words on small phones: German compounds hyphenate, Japanese breaks between phrases. */
 h1,h2{hyphens:auto;hyphenate-limit-chars:14 6 6;overflow-wrap:break-word}
 .bar nav a{white-space:nowrap}

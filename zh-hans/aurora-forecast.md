@@ -3,9 +3,11 @@ layout: lightvane
 lang: zh-Hans
 title: "今晚能看到极光吗？看懂 Kp、云量和黑暗时段"
 description: "今晚能不能看到极光？需要活动强度够得到当地纬度、足够黑的天空，还有少云。附特罗姆瑟、斯凯岛、芝加哥等地所需的 Kp 值。"
+updated: "2027-01-01T22:00:00+00:00"
 permalink: /zh-hans/aurora-forecast/
 key: aurora
 guide: true
+condition: aurora
 photo: aurora
 ---
 
@@ -45,6 +47,14 @@ Kp 用 0 到 9 表示地球磁场受扰动的程度。数值越高，极光就�
 ## Lightvane 怎么做
 
 Lightvane 为每个地点综合三项条件：NOAA 的 Kp 预报、当地的磁纬度，以及每层云量都不超过 40% 的黑暗时段。活动强度刚好够得到时，显示“有可能”；更强时，显示“很可能”。等不到极光的地方，它从不提供这一项。
+
+<!-- screens -->
+
+{% include lightvane/condition-screens.html key="aurora" %}
+
+地点名称旁的铃铛打开时，Lightvane 还会在前一天晚上告诉你，极光只是“可能”时也会通知。提醒中还会说明阵风有多强，轻便的三脚架够不够用。
+
+<!-- /screens -->
 
 {% include lightvane/get.html %}
 

@@ -2,9 +2,11 @@
 layout: lightvane
 title: "Will there be fog tomorrow morning? How to tell"
 description: "Fog tomorrow morning? Check four things the evening before: a clear night, hardly any wind, damp air and low ground. And see how far a forecast can be trusted."
+updated: "2027-01-01T22:00:00+00:00"
 permalink: /fog-forecast/
 key: fog
 guide: true
+condition: fog
 photo: fog
 ---
 
@@ -34,6 +36,14 @@ Forecasts work with averages over squares of land that are often several kilomet
 ## What Lightvane does
 
 Lightvane looks at the hours around sunrise and sunset at each of your places, because fog in the middle of the night gives no picture. It counts an hour when the forecast itself says fog, or when the visibility drops below 3 kilometres in calm, soaked air without rain. Then it tells you the odds in ten, and can wake you in time to get there. Before the alarm it checks the newest forecast, and stays silent if the chance is gone.
+
+<!-- screens -->
+
+{% include lightvane/condition-screens.html key="fog" %}
+
+If the bell of a place is on, Lightvane also tells you the evening before. For fog it does so even when it is only possible, because fog is rare enough to be worth a try.
+
+<!-- /screens -->
 
 {% include lightvane/get.html %}
 

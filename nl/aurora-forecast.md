@@ -3,9 +3,11 @@ layout: lightvane
 lang: nl
 title: "Kan ik vannacht poollicht zien? Kp, wolken en donker"
 description: "Vannacht noorderlicht of poollicht zien? Je hebt genoeg activiteit nodig, een donkere lucht en weinig wolken. Welke Kp is nodig in Amsterdam, Skye of Tromsø?"
+updated: "2027-01-01T22:00:00+00:00"
 permalink: /nl/aurora-forecast/
 key: aurora
 guide: true
+condition: aurora
 photo: aurora
 ---
 
@@ -45,6 +47,14 @@ Ongeveer drie dagen, en niet precies. Zo ver reikt de Kp-verwachting van de NOAA
 ## Wat Lightvane doet
 
 Lightvane legt de drie bij elkaar voor elk van je plekken: de Kp-verwachting van de NOAA, de magnetische breedtegraad van de plek en de donkere uren met hooguit 40% bewolking in elke laag. Het zegt ‘mogelijk’ als de activiteit je net bereikt, en ‘waarschijnlijk’ als die verder komt. Waar geen poollicht te verwachten is, biedt het dat nooit aan.
+
+<!-- screens -->
+
+{% include lightvane/condition-screens.html key="aurora" %}
+
+Staat de bel van een plek aan, dan laat Lightvane het je ook de avond ervoor weten, zelfs als poollicht alleen mogelijk is. De herinnering zegt erbij hoe hard de windstoten worden en of een licht statief genoeg is.
+
+<!-- /screens -->
 
 {% include lightvane/get.html %}
 

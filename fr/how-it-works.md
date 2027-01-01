@@ -3,9 +3,9 @@ layout: lightvane
 lang: fr
 title: "Utiliser Lightvane : lieux, chances et alarmes"
 description: "Ajoutez vos lieux, choisissez ce que vous y cherchez, lisez les chances et laissez Lightvane vous réveiller. Ce qu’elle fait aujourd’hui, et la suite."
+updated: "2027-01-01T22:00:00+00:00"
 permalink: /fr/how-it-works/
 key: how
-updated: "2027-01-01T19:00:00+00:00"
 ---
 
 # Comment fonctionne Lightvane
@@ -32,7 +32,7 @@ En haut de l’écran d’accueil se trouve la meilleure chance : où, quand et 
 
 {% include lightvane/screens.html a="home-iphone" b="home-android" %}
 
-Touchez **Détails** ou le nom d’un lieu pour ouvrir sa page. Elle montre un jour à la fois : ce qui peut se produire, de quelle heure à quelle heure, avec quelle certitude et pourquoi. Vous y voyez aussi les heures du lever et du coucher du soleil et, sur le littoral, la marée et les vagues. Touchez un autre jour en haut pour parcourir la semaine.
+Touchez le nom d’un lieu pour ouvrir sa page. Elle montre un jour à la fois : ce qui peut se produire, de quelle heure à quelle heure, avec quelle certitude et pourquoi. Vous y voyez aussi les heures du lever et du coucher du soleil et, sur le littoral, la marée et les vagues. Touchez un autre jour en haut pour parcourir la semaine.
 
 {% include lightvane/screens.html a="place-iphone" b="place-android" %}
 
@@ -60,6 +60,8 @@ Pour une nuit claire ou une aurore, elle indique aussi la force des rafales et s
 
 Sur iPhone, les alarmes demandent iOS 26 ou plus récent. Avant cela, le bouton dit **Prévenez-moi** et vous recevez une notification, qui ne vous réveillera peut-être pas.
 
+Pas d’alarme programmée ? Si la cloche à côté du nom d’un lieu est activée, Lightvane vous prévient la veille au soir quand quelque chose s’y annonce. Sous **Alertes**, vous choisissez les lieux, l’heure et les heures calmes.
+
 ## 6. Posez-la sur votre écran d’accueil
 
 Les widgets montrent la prochaine chance et les jours à venir pour vos lieux, sur iPhone et sur Android. Sur iPhone, il y en a aussi pour l’écran verrouillé. Ils suivent l’heure même sans connexion. Si la prévision a plus de six heures, ils affichent son âge.
@@ -80,7 +82,6 @@ Un iPhone avec iOS 18 ou plus récent, ou un téléphone avec Android 13 ou plus
 
 ## Encore en chantier
 
-- **Des notifications** quand une chance se présente dans l’un de vos lieux, sans programmer d’alarme
 - **Une carte**, sur laquelle vous pourrez aussi dessiner une zone à surveiller
 - **Une question quand vous arrivez dans un endroit nouveau** : Lightvane doit-elle aussi le surveiller ?
 

@@ -3,9 +3,11 @@ layout: lightvane
 lang: it
 title: "Stanotte si vede l’aurora? Kp, nuvole e buio"
 description: "Si vedrà l’aurora stanotte? Serve attività sufficiente per la tua latitudine, un cielo buio e poche nuvole. Il Kp che serve a Tromsø, Skye, Chicago o Hobart."
+updated: "2027-01-01T22:00:00+00:00"
 permalink: /it/aurora-forecast/
 key: aurora
 guide: true
+condition: aurora
 photo: aurora
 ---
 
@@ -45,6 +47,14 @@ Circa tre giorni, e in modo approssimativo. È la durata della previsione di Kp 
 ## Che cosa fa Lightvane
 
 Lightvane mette insieme le tre cose per ciascuno dei tuoi luoghi: la previsione di Kp della NOAA, la latitudine magnetica del luogo e le ore buie con al massimo il 40% di nuvole in ogni strato. Dice «possibile» quando l’attività ti raggiunge appena, e «probabile» quando va oltre. Dove non ci si può aspettare un’aurora, non la propone mai.
+
+<!-- screens -->
+
+{% include lightvane/condition-screens.html key="aurora" %}
+
+Se la campana di un luogo è attiva, Lightvane ti avvisa anche la sera prima, perfino quando l’aurora è solo possibile. Il promemoria aggiunge quanto saranno forti le raffiche e se basta un treppiede leggero.
+
+<!-- /screens -->
 
 {% include lightvane/get.html %}
 

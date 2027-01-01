@@ -3,9 +3,11 @@ layout: lightvane
 lang: pt-BR
 title: "Vai ter neblina amanhã de manhã? Como saber"
 description: "Neblina amanhã de manhã? Confira quatro coisas na noite anterior: céu limpo, quase sem vento, ar úmido e terreno baixo. E até onde confiar na previsão."
+updated: "2027-01-01T22:00:00+00:00"
 permalink: /pt-br/fog-forecast/
 key: fog
 guide: true
+condition: fog
 photo: fog
 ---
 
@@ -35,6 +37,14 @@ As previsões trabalham com médias de quadrados de terreno que muitas vezes tê
 ## O que o Lightvane faz
 
 O Lightvane olha as horas perto do nascer e do pôr do sol em cada um dos seus lugares, porque neblina no meio da noite não rende foto. Ele conta uma hora quando a própria previsão diz neblina, ou quando a visibilidade cai abaixo de 3 quilômetros em ar calmo e saturado, sem chuva. Depois diz a chance em dez, e pode acordar você a tempo de chegar lá. Antes do alarme ele confere a previsão mais recente, e fica em silêncio se a chance sumiu.
+
+<!-- screens -->
+
+{% include lightvane/condition-screens.html key="fog" %}
+
+Se o sino de um lugar estiver ativado, o Lightvane também avisa você na noite anterior. Para a neblina ele avisa mesmo quando ela é só possível, porque é rara o bastante para valer a tentativa.
+
+<!-- /screens -->
 
 {% include lightvane/get.html %}
 

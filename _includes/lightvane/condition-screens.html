@@ -1,0 +1,9 @@
+{%- comment -%} The app's screens for one condition. Usage: include lightvane/condition-screens.html key="fog" {%- endcomment -%}
+{%- assign lang = page.lang | default: "en" -%}{%- assign t = site.data.lightvane[lang] -%}
+{%- assign k = include.key -%}{%- assign words = site.data.conditions.words[lang] -%}
+{%- assign c = t.conditions.items | where: "key", k | first -%}
+{%- assign shots = "home,page" | split: "," -%}{%- if k == "tide" -%}{%- assign shots = "page" | split: "," -%}{%- endif -%}
+<figure class="screens{% if k == "tide" %} one{% endif %}">{% for shot in shots %}
+{%- if k == "tide" -%}{%- assign alt = words.tide -%}{%- else -%}{%- assign alt = words[shot] | replace: "{name}", c.name | replace: "{place}", site.data.conditions.places[k] -%}{%- endif -%}
+{%- assign f = site.baseurl | append: "/assets/lightvane/img/lightvane-" | append: k | append: "-" | append: shot -%}
+<img class="phone android" src="{{ f }}-960.webp" srcset="{{ f }}-240.webp 240w, {{ f }}-480.webp 480w, {{ f }}-960.webp 960w" sizes="(max-width:44rem) 42vw, 15rem" alt="{{ alt | escape }}" width="960" height="2135" loading="lazy">{% endfor %}<figcaption>{{ site.data.screens.caption[lang] }}</figcaption></figure>

@@ -3,17 +3,17 @@ email: support@lightvane.app
 # Empty until the app is in that store. Its link then appears on every page.
 app_store: ""
 google_play: ""
-# Credit for the photos on the home page.
+# The link to the photo credits.
 photos:
-  en: Photos by Marcos Barbero.
-  de: Fotos von Marcos Barbero.
-  es: Fotos de Marcos Barbero.
-  fr: Photos de Marcos Barbero.
-  it: Foto di Marcos Barbero.
-  ja: 写真：Marcos Barbero。
-  nl: Foto’s van Marcos Barbero.
-  pt-BR: Fotos de Marcos Barbero.
-  zh-Hans: 照片由 Marcos Barbero 拍摄。
+  en: Photo credits
+  de: Bildnachweise
+  es: Créditos de las fotos
+  fr: Crédits photo
+  it: Crediti fotografici
+  ja: 写真のクレジット
+  nl: Fotoverantwoording
+  pt-BR: Créditos das fotos
+  zh-Hans: 照片署名
 # What the language menu in the header is called, for screen readers.
 language:
   en: Language

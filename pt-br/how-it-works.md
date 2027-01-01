@@ -3,9 +3,9 @@ layout: lightvane
 lang: pt-BR
 title: "Como usar o Lightvane: lugares, chances e alarmes"
 description: "Adicione seus lugares, escolha o que você busca, leia as chances e deixe o Lightvane acordar você. O que ele já faz hoje e o que ainda está em construção."
+updated: "2027-01-01T22:00:00+00:00"
 permalink: /pt-br/how-it-works/
 key: how
-updated: "2027-01-01T19:00:00+00:00"
 ---
 
 # Como funciona o Lightvane
@@ -32,7 +32,7 @@ No topo da tela inicial está a melhor chance: onde, quando e com que segurança
 
 {% include lightvane/screens.html a="home-iphone" b="home-android" %}
 
-Toque em **Detalhes** ou no nome de um lugar para abrir a página dele. Ela mostra um dia por vez: o que pode acontecer, de que horas a que horas, com que segurança e por quê. Você também vê a que horas o sol nasce e se põe e, no litoral, a maré e as ondas. Toque em outro dia no topo para percorrer a semana.
+Toque no nome de um lugar para abrir a página dele. Ela mostra um dia por vez: o que pode acontecer, de que horas a que horas, com que segurança e por quê. Você também vê a que horas o sol nasce e se põe e, no litoral, a maré e as ondas. Toque em outro dia no topo para percorrer a semana.
 
 {% include lightvane/screens.html a="place-iphone" b="place-android" %}
 
@@ -60,6 +60,8 @@ Para uma noite limpa ou uma aurora, ele também diz a força das rajadas e se um
 
 No iPhone, os alarmes precisam do iOS 26 ou mais recente. Nas versões anteriores o botão diz **Me avise** e você recebe uma notificação, que talvez não acorde você.
 
+Não programou um alarme? Se o sino ao lado do nome de um lugar estiver ativado, o Lightvane avisa você na noite anterior quando algo estiver para acontecer lá. Em **Avisos** você escolhe os lugares, o horário e as horas de silêncio.
+
 ## 6. Coloque na tela de início
 
 Os widgets mostram a próxima chance e os próximos dias nos seus lugares, no iPhone e no Android. No iPhone, há também alguns para a tela bloqueada. Eles seguem o relógio mesmo sem conexão. Se a previsão tem mais de seis horas, mostram a idade dela.
@@ -80,7 +82,6 @@ Um iPhone com iOS 18 ou mais recente, ou um celular com Android 13 ou mais recen
 
 ## Ainda em construção
 
-- **Notificações** quando surgir uma chance em um dos seus lugares, sem programar um alarme
 - **Um mapa**, em que você também vai poder desenhar uma área para acompanhar
 - **Uma pergunta quando você chegar a um lugar novo**: o Lightvane deve acompanhar este também?
 

@@ -3,6 +3,7 @@ layout: lightvane
 lang: ja
 title: "今日の夕焼けは色づく？雲の予報の見方"
 description: "夕焼けが色づくには、高い雲があり、低い雲が少ないことが大切です。午後に雲の予報を読む方法、現地にいたい時間、日の入り後も残る理由を解説します。"
+updated: "2027-01-01T22:00:00+00:00"
 permalink: /ja/sunset-forecast/
 key: sunset
 guide: true
@@ -32,6 +33,12 @@ photo: afterglow
 **夕焼け**は、太陽が沈んでからです。光が下から雲を照らし、赤が最も深くなります。そのころには多くの人が片付けを終えています。日の入り後、少なくとも20分は残ってみてください。
 
 一方だけが見られる日もあります。日の入りが地味でも、まだ終わりではありません。
+
+<!-- pages -->
+
+それぞれのページもあります：[金色の雲]({{ site.baseurl }}/ja/golden-clouds-forecast/)、[朝焼け・夕焼け]({{ site.baseurl }}/ja/afterglow-forecast/)。
+
+<!-- /pages -->
 
 ## Lightvaneがすること
 

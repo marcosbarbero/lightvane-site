@@ -1,0 +1,5 @@
+{%- comment -%} The other conditions, under the page of one. {%- endcomment -%}
+<nav class="more" aria-labelledby="more"><h2 id="more">{{ site.data.conditions.words[lang].more }}</h2>
+<ul>{% for c in t.conditions.items %}{% if c.key != page.condition %}
+<li><a href="{{ site.baseurl }}{{ t.path }}{{ c.url }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="{{ c.icon }}"/></svg>{{ c.name }}</a></li>{% endif %}{% endfor %}
+</ul></nav>

@@ -3,9 +3,9 @@ layout: lightvane
 lang: it
 title: "Come usare Lightvane: luoghi, probabilità e sveglie"
 description: "Aggiungi i tuoi luoghi, scegli che cosa cerchi, leggi le probabilità e fatti svegliare da Lightvane. Che cosa fa oggi e che cosa è ancora in lavorazione."
+updated: "2027-01-01T22:00:00+00:00"
 permalink: /it/how-it-works/
 key: how
-updated: "2027-01-01T19:00:00+00:00"
 ---
 
 # Come funziona Lightvane
@@ -32,7 +32,7 @@ In alto nella schermata iniziale c’è l’occasione migliore: dove, quando e q
 
 {% include lightvane/screens.html a="home-iphone" b="home-android" %}
 
-Tocca **Dettagli** o il nome di un luogo per aprire la sua pagina. Mostra un giorno alla volta: che cosa può succedere, da che ora a che ora, quanto è sicuro e perché. Vedi anche a che ora sorge e tramonta il sole e, sulla costa, marea e onde. Tocca un altro giorno in alto per scorrere la settimana.
+Tocca il nome di un luogo per aprire la sua pagina. Mostra un giorno alla volta: che cosa può succedere, da che ora a che ora, quanto è sicuro e perché. Vedi anche a che ora sorge e tramonta il sole e, sulla costa, marea e onde. Tocca un altro giorno in alto per scorrere la settimana.
 
 {% include lightvane/screens.html a="place-iphone" b="place-android" %}
 
@@ -60,6 +60,8 @@ Per una notte serena o un’aurora dice anche quanto saranno forti le raffiche e
 
 Su iPhone le sveglie richiedono iOS 26 o successivo. Con le versioni precedenti il pulsante dice **Avvisami** e ricevi una notifica, che potrebbe non svegliarti.
 
+Nessuna sveglia impostata? Se la campana accanto al nome di un luogo è attiva, Lightvane ti avvisa la sera prima quando lì sta per arrivare qualcosa. In **Avvisi** scegli i luoghi, l’ora e le ore di silenzio.
+
 ## 6. Mettila nella schermata Home
 
 I widget mostrano la prossima occasione e i giorni seguenti nei tuoi luoghi, su iPhone e su Android. Su iPhone ce ne sono anche per la schermata di blocco. Seguono l’orologio anche senza connessione. Se la previsione ha più di sei ore, ne mostrano l’età.
@@ -80,7 +82,6 @@ Un iPhone con iOS 18 o successivo, oppure un telefono con Android 13 o successiv
 
 ## Ancora in lavorazione
 
-- **Notifiche** quando si presenta un’occasione in uno dei tuoi luoghi, senza impostare una sveglia
 - **Una mappa**, su cui potrai anche disegnare una zona da tenere d’occhio
 - **Una domanda quando arrivi in un posto nuovo**: Lightvane deve tenere d’occhio anche questo?
 

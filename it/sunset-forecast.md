@@ -3,6 +3,7 @@ layout: lightvane
 lang: it
 title: "Stasera il tramonto avrà colore? Come capirlo"
 description: "Per un tramonto colorato servono nuvole in alto e poche nubi basse. Come leggere la previsione delle nuvole nel pomeriggio, quando esserci e perché restare dopo."
+updated: "2027-01-01T22:00:00+00:00"
 permalink: /it/sunset-forecast/
 key: sunset
 guide: true
@@ -32,6 +33,12 @@ Le **nuvole dorate** arrivano quando il sole è ancora sopra l’orizzonte, ma b
 Il **cielo infuocato** arriva quando il sole è sceso. Ora illumina le nuvole da sotto, e i rossi sono più profondi. Molti a quel punto hanno già messo via tutto. Resta almeno 20 minuti dopo il tramonto.
 
 Una serata può avere l’uno senza l’altro, quindi un tramonto spento non è la fine.
+
+<!-- pages -->
+
+Ognuno ha la sua pagina: [nuvole dorate]({{ site.baseurl }}/it/golden-clouds-forecast/) e [cielo infuocato]({{ site.baseurl }}/it/afterglow-forecast/).
+
+<!-- /pages -->
 
 ## Che cosa fa Lightvane
 

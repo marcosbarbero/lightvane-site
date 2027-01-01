@@ -3,9 +3,11 @@ layout: lightvane
 lang: zh-Hans
 title: "明天早上会有雾吗？前一晚这样判断"
 description: "明天早上会不会起雾？前一晚看四件事：晴朗的夜空、微弱的风、潮湿的空气、低洼的地形。也说说雾的预报到底有多可信。"
+updated: "2027-01-01T22:00:00+00:00"
 permalink: /zh-hans/fog-forecast/
 key: fog
 guide: true
+condition: fog
 photo: fog
 ---
 
@@ -35,6 +37,14 @@ photo: fog
 ## Lightvane 怎么做
 
 Lightvane 会看每个地点日出和日落前后的时段，因为半夜的雾拍不成照片。如果预报本身显示有雾，或者无雨、无强风、空气饱和且能见度低于 3 公里，这个小时就算数。随后它会给出十次中大约几次的可能性，也能按时叫醒你赶到现场。闹钟响之前，它会查看最新预报，机会没了就不响。
+
+<!-- screens -->
+
+{% include lightvane/condition-screens.html key="fog" %}
+
+地点名称旁的铃铛打开时，Lightvane 还会在前一天晚上告诉你。雾比较少见，值得一试，所以只是“可能”时也会通知。
+
+<!-- /screens -->
 
 {% include lightvane/get.html %}
 

@@ -3,9 +3,11 @@ layout: lightvane
 lang: es
 title: "¿Puedo ver la aurora esta noche? Kp, nubes y oscuridad"
 description: "¿Se verá la aurora esta noche? Hace falta actividad suficiente para tu latitud, oscuridad y pocas nubes. Qué Kp necesitan Tromsø, Skye, Chicago o Madrid."
+updated: "2027-01-01T22:00:00+00:00"
 permalink: /es/aurora-forecast/
 key: aurora
 guide: true
+condition: aurora
 photo: aurora
 ---
 
@@ -45,6 +47,14 @@ Unos tres días, y de forma aproximada. Hasta ahí llega el pronóstico de Kp de
 ## Qué hace Lightvane
 
 Lightvane une las tres cosas en cada uno de tus lugares: el pronóstico de Kp de la NOAA, la latitud magnética del lugar y las horas oscuras con un máximo del 40 % de nubes en cualquier capa. Dice «posible» cuando la actividad te alcanza justo, y «probable» cuando va más allá. Donde no cabe esperar auroras, nunca las ofrece.
+
+<!-- screens -->
+
+{% include lightvane/condition-screens.html key="aurora" %}
+
+Si la campana de un lugar está activada, Lightvane también te avisa la tarde anterior, aunque la aurora solo sea posible. El recordatorio añade qué fuerza tendrán las rachas y si basta con un trípode ligero.
+
+<!-- /screens -->
 
 {% include lightvane/get.html %}
 

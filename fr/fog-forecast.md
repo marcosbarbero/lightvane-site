@@ -3,9 +3,11 @@ layout: lightvane
 lang: fr
 title: "Y aura-t-il du brouillard demain matin ? Les signes"
 description: "Du brouillard demain matin ? Quatre points à vérifier la veille : nuit claire, vent presque nul, air humide, terrain bas. Et la fiabilité de la prévision."
+updated: "2027-01-01T22:00:00+00:00"
 permalink: /fr/fog-forecast/
 key: fog
 guide: true
+condition: fog
 photo: fog
 ---
 
@@ -35,6 +37,14 @@ Les prévisions travaillent avec des moyennes sur des carrés de terrain souvent
 ## Ce que fait Lightvane
 
 Lightvane examine les heures autour du lever et du coucher du soleil pour chacun de vos lieux, car du brouillard en pleine nuit ne donne pas d’image. L’app retient une heure quand la prévision elle-même annonce du brouillard, ou quand la visibilité tombe sous 3 kilomètres dans un air calme et saturé, sans pluie. Elle vous donne ensuite vos chances sur dix, et peut vous réveiller à temps pour y être. Avant l’alarme, elle consulte la prévision la plus récente, et reste muette si la chance a disparu.
+
+<!-- screens -->
+
+{% include lightvane/condition-screens.html key="fog" %}
+
+Si la cloche d’un lieu est activée, Lightvane vous prévient aussi la veille au soir. Pour le brouillard, elle le fait même s’il n’est que possible, car il est assez rare pour tenter sa chance.
+
+<!-- /screens -->
 
 {% include lightvane/get.html %}
 
