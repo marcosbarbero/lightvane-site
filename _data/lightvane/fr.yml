@@ -55,7 +55,7 @@ places:
   more: Faites glisser les heures pour voir changer le ciel, le vent et la visibilité.
 wake:
   h2: Un dernier coup d’œil avant de vous réveiller
-  body: Touchez « Réveillez-moi » et indiquez votre temps de trajet. Lightvane consulte la prévision la plus récente avant de sonner. Si la chance a disparu, l’alarme reste muette et vous dormez.
+  body: Touchez le réveil et indiquez votre temps de trajet. Lightvane consulte la prévision la plus récente avant de sonner. Si la chance a disparu, l’alarme reste muette et vous dormez.
   note: Sans prévision récente, elle sonne quand même. L’alarme demande iOS 26 ou plus récent, ou Android. Sur les iPhone plus anciens, vous recevez une notification, qui ne vous réveillera peut-être pas.
 honest:
   h2: Une chance n’est pas une promesse

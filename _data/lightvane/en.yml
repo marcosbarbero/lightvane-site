@@ -28,7 +28,7 @@ places:
   more: Drag through the hours to see how the sky, the wind and the visibility change.
 wake:
   h2: It looks again before it wakes you
-  body: Tap Wake me and say how long you need to get there. Lightvane checks the newest forecast before the alarm. If the chance is gone, it stays silent and you sleep on.
+  body: Tap the alarm clock and say how long you need to get there. Lightvane checks the newest forecast before the alarm. If the chance is gone, it stays silent and you sleep on.
   note: Without a fresh forecast it rings anyway. The alarm needs iOS 26 or later, or Android. On older iPhones you get a notification, which may not wake you.
 honest:
   h2: A chance is not a promise

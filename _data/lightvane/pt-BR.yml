@@ -55,7 +55,7 @@ places:
   more: Deslize pelas horas para ver como o céu, o vento e a visibilidade mudam.
 wake:
   h2: Ele confere de novo antes de acordar você
-  body: Toque em “Me acorde” e diga quanto tempo leva para chegar lá. O Lightvane confere a previsão mais recente antes do alarme. Se a chance sumiu, ele fica em silêncio e você continua dormindo.
+  body: Toque no despertador e diga quanto tempo leva para chegar lá. O Lightvane confere a previsão mais recente antes do alarme. Se a chance sumiu, ele fica em silêncio e você continua dormindo.
   note: Sem uma previsão recente, ele toca mesmo assim. O alarme precisa do iOS 26 ou mais recente, ou do Android. Em iPhones mais antigos você recebe uma notificação, que talvez não acorde você.
 honest:
   h2: Uma chance não é uma promessa

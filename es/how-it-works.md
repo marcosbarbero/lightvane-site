@@ -5,6 +5,7 @@ title: "Cómo usar Lightvane: lugares, probabilidades y alarmas"
 description: "Añade tus lugares, elige qué buscas en cada uno, lee las probabilidades y deja que Lightvane te despierte. Lo que hace hoy y lo que aún está en desarrollo."
 permalink: /es/how-it-works/
 key: how
+updated: "2027-01-01T15:30:00+00:00"
 ---
 
 # Cómo funciona Lightvane
@@ -17,7 +18,7 @@ Toca **Usar mi ubicación** o busca una ciudad, un lago o una montaña. Los prim
 
 ## 2. Elige qué buscas allí
 
-Todo lo que puede ocurrir en un lugar empieza activado: niebla, nubes doradas, arrebol, noches despejadas, aurora, nieve y luz de tormenta, y en la costa también marea y olas. Abre el lugar y desactiva lo que no vas a buscar. Lo que no puede ocurrir allí no se ofrece.
+Todo lo que puede ocurrir en un lugar empieza activado: niebla, nubes doradas, arrebol, noches despejadas, aurora, nieve y luz de tormenta, y en la costa también marea y olas. Abre el lugar, toca **Lo que importa aquí** y desactiva lo que no vas a buscar. Lo que no puede ocurrir allí no se ofrece.
 
 {% include lightvane/screens.html a="add-iphone" b="choose-android" hero=true %}
 
@@ -25,7 +26,11 @@ Todo lo que puede ocurrir en un lugar empieza activado: niebla, nubes doradas, a
 
 Arriba en la pantalla de inicio está la mejor oportunidad: dónde, cuándo y con qué seguridad. Desliza por las horas de debajo para ver cómo cambian la temperatura, el viento y la visibilidad. Más abajo, cada lugar muestra sus próximos cinco días. Un icono es una oportunidad, y «+2» significa que ese día hay dos más.
 
-Toca el nombre de un lugar para ver por qué hay una oportunidad, a qué hora sale y se pone el sol y, en la costa, la marea y las olas.
+{% include lightvane/screens.html a="home-iphone" b="home-android" %}
+
+Toca **Detalles** o el nombre de un lugar para abrir su página. Muestra un solo día: qué puede ocurrir, de qué hora a qué hora, con qué seguridad y por qué. También ves a qué hora sale y se pone el sol y, en la costa, la marea y las olas. Toca otro día en la parte de arriba para recorrer la semana.
+
+{% include lightvane/screens.html a="place-iphone" b="place-android" %}
 
 | Lees | Significa |
 |---|---|
@@ -34,19 +39,24 @@ Toca el nombre de un lugar para ver por qué hay una oportunidad, a qué hora sa
 | Poco probable | En la niebla, unas 3 de cada 10 |
 | Ahora no puedo valorar el cielo | Al pronóstico le faltan los datos necesarios. No se inventa nada |
 
-{% include lightvane/screens.html a="home-iphone" b="home-android" %}
+## 4. Ordena tus lugares
 
-## 4. Deja que te despierte
+El lugar con la mejor oportunidad va primero. Si prefieres tu propio orden, mantén pulsada un momento una fila en la pantalla de inicio y arrástrala. En **Añadir o quitar lugares** puedes arrastrar el control de la derecha, o tocarlo y usar los botones **Subir** y **Bajar**. Ahí también cambias entre **Primero lo mejor** y **Mi orden**. En ambos casos, Lightvane se abre con la mejor oportunidad.
 
-1. Toca el botón que hay junto a las horas. Antes de las 10:00 dice **Despiértame** y suena como un despertador. Más tarde dice **Recuérdamelo** y envía una notificación.
-2. Di cuánto tardas en llegar, de 10 minutos a 4 horas. Lightvane lo pregunta una sola vez por lugar.
-3. Duerme. En las últimas tres horas antes de la alarma, Lightvane vuelve a mirar el pronóstico. Si la oportunidad ha desaparecido, no suena. Si no consigue un pronóstico, suena.
+{% include lightvane/screens.html a="order-iphone" b="order-android" %}
+
+## 5. Deja que te despierte
+
+1. Toca el despertador que hay junto a las horas.
+2. Di cuánto tardas en llegar, de 10 minutos a 4 horas. Lightvane lo recuerda para cada lugar.
+3. Toca **Despiértame**. Antes de las 10:00 suena como un despertador. Más tarde el botón dice **Recuérdamelo** y recibes una notificación.
+4. Duerme. En las últimas tres horas antes de la alarma, Lightvane vuelve a mirar el pronóstico. Si la oportunidad ha desaparecido, no suena. Si no consigue un pronóstico, suena.
 
 Para una noche despejada o una aurora también dice qué fuerza tendrán las rachas y si basta con un trípode ligero.
 
 En el iPhone, las alarmas necesitan iOS 26 o posterior. En versiones anteriores el botón dice **Avísame** y recibes una notificación, que quizá no te despierte.
 
-## 5. Ponlo en tu pantalla de inicio
+## 6. Ponlo en tu pantalla de inicio
 
 Los widgets muestran la próxima oportunidad y los días siguientes en tus lugares, en iPhone y en Android. En el iPhone también los hay para la pantalla de bloqueo. Siguen el reloj aunque no haya conexión. Si el pronóstico tiene más de seis horas, muestran su antigüedad.
 
@@ -61,6 +71,5 @@ Un iPhone con iOS 18 o posterior, o un teléfono con Android 13 o posterior. Nin
 - **Notificaciones** cuando surja una oportunidad en uno de tus lugares, sin poner una alarma
 - **Un mapa**, en el que también podrás dibujar una zona para vigilarla
 - **Una pregunta cuando llegues a un sitio nuevo**: ¿quieres que Lightvane lo vigile también?
-- **Tu propio orden** en la lista de lugares
 
 {% include lightvane/get.html %}

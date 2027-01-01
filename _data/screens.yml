@@ -30,15 +30,15 @@ add:
   ja: 場所の追加画面。トロムソを検索すると、そこで次に来るチャンスが結果に表示され、その下に登録した場所が並ぶ
   zh-Hans: 添加地点：搜索特罗姆瑟，结果会显示那里的下一次机会，下方是已添加的地点
 choose:
-  en: 'Choosing what you go to a place for: fog, golden clouds, clear night, storm light, tide and waves are on, afterglow is off'
-  de: 'Auswählen, wofür du an einen Ort fährst: Nebel, goldene Wolken, klare Nacht, Gewitterlicht, Gezeiten und Wellen sind an, Dämmerungsrot ist aus'
-  es: 'Elegir qué buscas en un lugar: niebla, nubes doradas, noche despejada, luz de tormenta, marea y olas están activadas, el arrebol no'
-  fr: 'Choisir ce que vous cherchez dans un lieu : brouillard, nuages dorés, nuit claire, lumière d’orage, marée et vagues sont activés, l’embrasement du ciel ne l’est pas'
-  it: 'Scegliere che cosa cerchi in un luogo: nebbia, nuvole dorate, notte serena, luce di temporale, marea e onde sono attive, il cielo infuocato no'
-  nl: 'Kiezen waarvoor je naar een plek gaat: mist, gouden wolken, heldere nacht, onweerslicht, getij en golven staan aan, avondrood staat uit'
-  pt-BR: 'Escolher o que você busca em um lugar: neblina, nuvens douradas, noite limpa, luz de tempestade, maré e ondas estão ativadas, céu avermelhado não'
-  ja: 場所で狙うものを選ぶ画面。霧、金色の雲、澄んだ夜空、嵐の光、潮と波がオン、朝焼け・夕焼けがオフ
-  zh-Hans: 选择去一个地点拍什么：雾、金色的云、晴夜、风暴之光、潮汐与海浪已打开，霞光已关闭
+  en: 'Choosing what matters at a place: storm light is switched off, everything else that can happen there is on'
+  de: 'Auswählen, was an einem Ort zählt: Gewitterlicht ist ausgeschaltet, alles andere, was es dort geben kann, ist an'
+  es: 'Elegir lo que importa en un lugar: la luz de tormenta está desactivada, todo lo demás que puede ocurrir allí está activado'
+  fr: 'Choisir ce qui compte dans un lieu : la lumière d’orage est désactivée, tout le reste de ce qui peut s’y produire est activé'
+  it: 'Scegliere che cosa conta in un luogo: la luce di temporale è disattivata, tutto il resto che lì può succedere è attivo'
+  nl: 'Kiezen wat op een plek telt: onweerslicht staat uit, al het andere dat er kan gebeuren staat aan'
+  pt-BR: 'Escolher o que importa em um lugar: a luz de tempestade está desativada, todo o resto que pode acontecer ali está ativado'
+  ja: 場所で大切なものを選ぶ画面。嵐の光だけがオフで、そこで起こりうるほかのものはすべてオン
+  zh-Hans: 选择一个地点看重什么：风暴之光已关闭，那里可能出现的其他现象都已打开
 widget:
   en: A Lightvane widget with the next chance at a saved place
   de: Ein Widget von Lightvane mit der nächsten Chance an einem gespeicherten Ort
@@ -49,3 +49,23 @@ widget:
   pt-BR: Um widget do Lightvane com a próxima chance em um lugar salvo
   ja: 保存した場所の次のチャンスを示すLightvaneのウィジェット
   zh-Hans: Lightvane 小组件，显示已保存地点的下一次机会
+place:
+  en: 'The page of Reine for tomorrow: aurora likely from 16:00 to 08:00, clear night likely from 18:00 to 07:00, then the times of high and low water'
+  de: 'Die Seite von Reine für morgen: Polarlicht wahrscheinlich von 16:00 bis 08:00 Uhr, klare Nacht wahrscheinlich von 18:00 bis 07:00 Uhr, darunter die Zeiten für Hoch- und Niedrigwasser'
+  es: 'La página de Reine para mañana: aurora probable de 16:00 a 08:00, noche despejada probable de 18:00 a 07:00 y debajo las horas de pleamar y bajamar'
+  fr: 'La page de Reine pour demain : aurore probable de 16:00 à 08:00, nuit claire probable de 18:00 à 07:00, puis les heures de pleine et de basse mer'
+  it: 'La pagina di Reine per domani: aurora probabile dalle 16:00 alle 08:00, notte serena probabile dalle 18:00 alle 07:00, poi gli orari di alta e bassa marea'
+  nl: 'De pagina van Reine voor morgen: poollicht waarschijnlijk van 16:00 tot 08:00 uur, heldere nacht waarschijnlijk van 18:00 tot 07:00 uur, daaronder de tijden van hoog en laag water'
+  pt-BR: 'A página de Reine para amanhã: aurora provável das 16:00 às 08:00, noite limpa provável das 18:00 às 07:00 e, abaixo, os horários da maré alta e da maré baixa'
+  ja: レーヌの明日のページ。オーロラは16:00から08:00、澄んだ夜空は18:00から07:00に可能性が高く、その下に満潮と干潮の時刻が並ぶ
+  zh-Hans: 雷讷明天的页面：极光很可能在 16:00 至 08:00 出现，晴夜很可能在 18:00 至 07:00 出现，下方是高潮和低潮的时间
+order:
+  en: The list of places with a switch between Best chance first and My order, and a handle at the end of each row
+  de: Die Liste der Orte mit einem Umschalter zwischen bester Chance und eigener Reihenfolge und einem Griff am Ende jeder Zeile
+  es: La lista de lugares con un selector entre la mejor oportunidad y el orden propio, y un control para arrastrar al final de cada fila
+  fr: La liste des lieux avec un sélecteur entre la meilleure chance et votre propre ordre, et une poignée au bout de chaque ligne
+  it: L’elenco dei luoghi con un selettore tra occasione migliore e ordine personale, e una maniglia alla fine di ogni riga
+  nl: De lijst met plekken, met een schakelaar tussen beste kans en eigen volgorde en een greep aan het eind van elke rij
+  pt-BR: A lista de lugares com um seletor entre a melhor chance e a ordem própria, e uma alça no fim de cada linha
+  ja: 場所の一覧。チャンス順と自分の順番を切り替えるスイッチがあり、各行の端につまみがある
+  zh-Hans: 地点列表：可切换按机会排列或按自己的顺序排列，每行末尾有一个手柄

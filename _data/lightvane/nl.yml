@@ -55,7 +55,7 @@ places:
   more: Sleep door de uren en zie hoe de lucht, de wind en het zicht veranderen.
 wake:
   h2: Het kijkt nog een keer voordat het je wekt
-  body: Tik op ‘Maak me wakker’ en geef aan hoelang je erover doet. Voor de wekker gaat, bekijkt Lightvane de nieuwste verwachting. Is de kans verkeken, dan blijft het stil en slaap je door.
+  body: Tik op de wekker en geef aan hoelang je erover doet. Voor de wekker gaat, bekijkt Lightvane de nieuwste verwachting. Is de kans verkeken, dan blijft het stil en slaap je door.
   note: Zonder verse verwachting gaat de wekker toch. De wekker werkt met iOS 26 of nieuwer, of Android. Op oudere iPhones krijg je een melding, en daar word je misschien niet wakker van.
 honest:
   h2: Een kans is geen belofte

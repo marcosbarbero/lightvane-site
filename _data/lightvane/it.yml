@@ -55,7 +55,7 @@ places:
   more: Scorri le ore per vedere come cambiano il cielo, il vento e la visibilità.
 wake:
   h2: Ricontrolla prima di svegliarti
-  body: Tocca «Svegliami» e indica quanto ti serve per arrivare. Prima della sveglia Lightvane controlla la previsione più recente. Se l’occasione è sfumata, resta in silenzio e continui a dormire.
+  body: Tocca la sveglia e indica quanto ti serve per arrivare. Prima della sveglia Lightvane controlla la previsione più recente. Se l’occasione è sfumata, resta in silenzio e continui a dormire.
   note: Senza una previsione recente suona comunque. La sveglia richiede iOS 26 o successivo, oppure Android. Sugli iPhone meno recenti ricevi una notifica, che potrebbe non svegliarti.
 honest:
   h2: Una possibilità non è una promessa

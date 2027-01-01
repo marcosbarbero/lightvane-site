@@ -55,7 +55,7 @@ places:
   more: Zieh durch die Stunden und sieh, wie sich Himmel, Wind und Sicht ändern.
 wake:
   h2: Es schaut noch einmal nach, bevor es dich weckt
-  body: Tippe auf „Weck mich“ und gib an, wie lange du dorthin brauchst. Vor dem Wecken prüft Lightvane die neueste Vorhersage. Ist die Chance weg, bleibt es still und du schläfst weiter.
+  body: Tippe auf den Wecker und gib an, wie lange du dorthin brauchst. Vor dem Wecken prüft Lightvane die neueste Vorhersage. Ist die Chance weg, bleibt es still und du schläfst weiter.
   note: Ohne frische Vorhersage klingelt es trotzdem. Der Wecker braucht iOS 26 oder neuer, oder Android. Auf älteren iPhones bekommst du eine Mitteilung, die dich vielleicht nicht weckt.
 honest:
   h2: Eine Chance ist kein Versprechen
