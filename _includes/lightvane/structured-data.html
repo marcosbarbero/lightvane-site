@@ -1,0 +1,13 @@
+{%- comment -%} No price and no rating: neither exists yet. Store links join once they are filled in. {%- endcomment -%}
+{%- if page.landing -%}
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [
+  {"@type": "WebSite", "name": "Lightvane", "url": {{ "/" | absolute_url | jsonify }}},
+  {"@type": "MobileApplication", "name": "Lightvane", "applicationCategory": "WeatherApplication", "operatingSystem": "iOS, Android",
+   "description": {{ t.description | jsonify }}, "inLanguage": {{ lang | jsonify }}, "url": {{ canonical | jsonify }},
+   "image": {{ '/assets/lightvane/img/social.jpg' | absolute_url | jsonify }},
+   {% if s.app_store != "" %}"installUrl": {{ s.app_store | jsonify }}, {% endif -%}
+   "author": {"@type": "Person", "name": "Marcos Barbero"}}
+]}
+</script>
+{%- endif -%}

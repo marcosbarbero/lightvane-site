@@ -1,6 +1,6 @@
 ---
 layout: lightvane
-title: Lightvane support
+title: "Lightvane support: alarms, odds and notifications"
 description: Get help with Lightvane. Why an alarm rang or stayed silent, what the odds mean, missing notifications, and how to reach the developer by email.
 permalink: /support/
 key: support
