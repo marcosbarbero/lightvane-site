@@ -5,14 +5,14 @@ title: "Gebruiksvoorwaarden van Lightvane: proef en abonnement"
 description: "De voorwaarden voor Lightvane op iPhone en Android: 7 dagen gratis proberen, hoe het abonnement doorloopt en stopt, en wat een verwachting niet belooft."
 permalink: /nl/terms/
 key: terms
-updated: "2027-01-01T17:15:00+00:00"
+updated: "2027-01-01T18:00:00+00:00"
 ---
 
 # Gebruiksvoorwaarden van Lightvane
 
 **Laatst bijgewerkt:** 1 januari 2027
 
-Deze voorwaarden gelten als je Lightvane gebruikt, een app voor iPhone en Android die Marcos Barbero zelfstandig in Nederland ontwikkelt.
+Deze voorwaarden gelten als je Lightvane gebruikt, een app voor iPhone en Android die Marcos Barbero zelfstandig in Nederland ontwikkelt. De aanbieder is Barbero Software Consulting; de gegevens staan onderaan deze pagina.
 
 ## In het kort
 
@@ -89,6 +89,14 @@ Als we deze voorwaarden wijzigen, verandert de datum bovenaan. Is een wijziging 
 
 ## Wie we zijn
 
-Marcos Barbero, Nederland. **[{{ site.data.lightvane_site.email }}](mailto:{{ site.data.lightvane_site.email }})**
+Lightvane wordt gemaakt door Marcos Barbero en aangeboden door dit bedrijf:
+
+Barbero Software Consulting<br>
+Hermitage 68<br>
+1506 TX Zaandam, Netherlands<br>
+KvK Number: 42127264<br>
+VAT ID (Btw-id): NL005516727B47
+
+**[{{ site.data.lightvane_site.email }}](mailto:{{ site.data.lightvane_site.email }})**
 
 Wat er met je gegevens gebeurt, staat in het [privacybeleid]({{ site.baseurl }}/nl/privacy-policy/).

@@ -11,7 +11,7 @@ key: privacy
 
 **最終更新日：** 2027年1月1日
 
-Lightvaneは、オランダを拠点とする個人開発者Marcos BarberoによるiPhoneとAndroid向けのアプリです。ここに記すデータの責任者もMarcos Barberoです。ご質問やご請求は**[{{ site.data.lightvane_site.email }}](mailto:{{ site.data.lightvane_site.email }})**まで。
+Lightvaneは、オランダを拠点とする個人開発者Marcos BarberoによるiPhoneとAndroid向けのアプリです。ここに記すデータの責任者は、Marcos Barberoの事業であるBarbero Software Consultingです。住所は[利用規約]({{ site.baseurl }}/ja/terms/)に記載しています。ご質問やご請求は**[{{ site.data.lightvane_site.email }}](mailto:{{ site.data.lightvane_site.email }})**まで。
 
 ## 要点
 

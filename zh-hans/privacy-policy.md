@@ -11,7 +11,7 @@ key: privacy
 
 **最后更新：** 2027年1月1日
 
-Lightvane 是 Marcos Barbero 开发的 iPhone 和 Android App。Marcos Barbero 是常驻荷兰的独立开发者，也是本文所述数据的负责人。问题和请求请发送至 **[{{ site.data.lightvane_site.email }}](mailto:{{ site.data.lightvane_site.email }})**。
+Lightvane 是 Marcos Barbero 开发的 iPhone 和 Android App。Marcos Barbero 是常驻荷兰的独立开发者，其企业 Barbero Software Consulting 是本文所述数据的负责人，地址见[使用条款]({{ site.baseurl }}/zh-hans/terms/)。问题和请求请发送至 **[{{ site.data.lightvane_site.email }}](mailto:{{ site.data.lightvane_site.email }})**。
 
 ## 要点
 

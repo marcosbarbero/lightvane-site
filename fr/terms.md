@@ -5,14 +5,14 @@ title: "Conditions d’utilisation de Lightvane : essai, abonnement"
 description: "Les conditions de Lightvane sur iPhone et Android : l’essai de 7 jours, l’abonnement, sa fin, les remboursements et ce qu’une prévision ne promet pas."
 permalink: /fr/terms/
 key: terms
-updated: "2027-01-01T17:15:00+00:00"
+updated: "2027-01-01T18:00:00+00:00"
 ---
 
 # Conditions d’utilisation de Lightvane
 
 **Dernière mise à jour :** 1er janvier 2027
 
-Ces conditions s’appliquent quand vous utilisez Lightvane, une app pour iPhone et Android que Marcos Barbero développe de façon indépendante aux Pays-Bas.
+Ces conditions s’appliquent quand vous utilisez Lightvane, une app pour iPhone et Android que Marcos Barbero développe de façon indépendante aux Pays-Bas. Elle est proposée par Barbero Software Consulting, dont les coordonnées figurent à la fin de cette page.
 
 ## En bref
 
@@ -89,6 +89,14 @@ Si nous modifions ces conditions, la date en haut change. Si une modification co
 
 ## Qui nous sommes
 
-Marcos Barbero, Pays-Bas. **[{{ site.data.lightvane_site.email }}](mailto:{{ site.data.lightvane_site.email }})**
+Lightvane est développée par Marcos Barbero et proposée par cette entreprise :
+
+Barbero Software Consulting<br>
+Hermitage 68<br>
+1506 TX Zaandam, Netherlands<br>
+KvK Number: 42127264<br>
+VAT ID (Btw-id): NL005516727B47
+
+**[{{ site.data.lightvane_site.email }}](mailto:{{ site.data.lightvane_site.email }})**
 
 Ce que deviennent vos données est expliqué dans la [politique de confidentialité]({{ site.baseurl }}/fr/privacy-policy/).

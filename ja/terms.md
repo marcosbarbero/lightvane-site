@@ -5,14 +5,14 @@ title: "Lightvane利用規約：無料トライアルとサブスクリプショ
 description: "iPhoneとAndroidでLightvaneを使うときの規約です。7日間の無料トライアル、更新と解約、返金、予報が約束できないことをまとめています。"
 permalink: /ja/terms/
 key: terms
-updated: "2027-01-01T17:15:00+00:00"
+updated: "2027-01-01T18:00:00+00:00"
 ---
 
 # Lightvane利用規約
 
 **最終更新日：** 2027年1月1日
 
-この規約は、オランダを拠点とする個人開発者Marcos BarberoによるiPhoneとAndroid向けのアプリ、Lightvaneを使うときに適用されます。
+この規約は、オランダを拠点とする個人開発者Marcos BarberoによるiPhoneとAndroid向けのアプリ、Lightvaneを使うときに適用されます。提供者はBarbero Software Consultingで、詳細はこのページの最後に記載しています。
 
 ## 要点
 
@@ -89,6 +89,14 @@ Lightvaneは開発を続けているため、内容が変わることがあり�
 
 ## 運営者
 
-Marcos Barbero、オランダ。**[{{ site.data.lightvane_site.email }}](mailto:{{ site.data.lightvane_site.email }})**
+LightvaneはMarcos Barberoが開発し、次の事業者が提供しています。
+
+Barbero Software Consulting<br>
+Hermitage 68<br>
+1506 TX Zaandam, Netherlands<br>
+KvK Number: 42127264<br>
+VAT ID (Btw-id): NL005516727B47
+
+**[{{ site.data.lightvane_site.email }}](mailto:{{ site.data.lightvane_site.email }})**
 
 データの取り扱いについては[プライバシーポリシー]({{ site.baseurl }}/ja/privacy-policy/)をご覧ください。

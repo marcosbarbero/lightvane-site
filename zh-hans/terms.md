@@ -5,14 +5,14 @@ title: "Lightvane 使用条款：免费试用与订阅"
 description: "在 iPhone 和 Android 上使用 Lightvane 的条款：7 天试用、订阅的续订与结束、退款，以及预报无法保证的事。"
 permalink: /zh-hans/terms/
 key: terms
-updated: "2027-01-01T17:15:00+00:00"
+updated: "2027-01-01T18:00:00+00:00"
 ---
 
 # Lightvane 使用条款
 
 **最后更新：** 2027年1月1日
 
-使用 Lightvane 时适用本条款。Lightvane 是一款 iPhone 和 Android App，由常驻荷兰的独立开发者 Marcos Barbero 开发。
+使用 Lightvane 时适用本条款。Lightvane 是一款 iPhone 和 Android App，由常驻荷兰的独立开发者 Marcos Barbero 开发，由 Barbero Software Consulting 提供，企业信息见本页末尾。
 
 ## 要点
 
@@ -89,6 +89,14 @@ Lightvane 根据天气模型计算可能性。机会可能落空，美丽的天�
 
 ## 我们是谁
 
-Marcos Barbero，荷兰。**[{{ site.data.lightvane_site.email }}](mailto:{{ site.data.lightvane_site.email }})**
+Lightvane 由 Marcos Barbero 开发，由以下企业提供：
+
+Barbero Software Consulting<br>
+Hermitage 68<br>
+1506 TX Zaandam, Netherlands<br>
+KvK Number: 42127264<br>
+VAT ID (Btw-id): NL005516727B47
+
+**[{{ site.data.lightvane_site.email }}](mailto:{{ site.data.lightvane_site.email }})**
 
 数据如何处理，见[隐私政策]({{ site.baseurl }}/zh-hans/privacy-policy/)。

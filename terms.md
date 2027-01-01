@@ -4,14 +4,14 @@ title: "Lightvane terms of use: trial, subscription, forecasts"
 description: "The terms for using Lightvane on iPhone and Android: the 7-day trial, how the subscription renews and ends, refunds, and what a forecast can't promise."
 permalink: /terms/
 key: terms
-updated: "2027-01-01T17:15:00+00:00"
+updated: "2027-01-01T18:00:00+00:00"
 ---
 
 # Lightvane terms of use
 
 **Last updated:** 1 January 2027
 
-These terms apply when you use Lightvane, an app for iPhone and Android by Marcos Barbero, an independent developer based in the Netherlands.
+These terms apply when you use Lightvane, an app for iPhone and Android by Marcos Barbero, an independent developer based in the Netherlands. It is offered by Barbero Software Consulting, whose details are at the end of this page.
 
 ## The short version
 
@@ -88,6 +88,14 @@ If we change these terms, the date at the top changes. If a change matters to pe
 
 ## Who we are
 
-Marcos Barbero, the Netherlands. **[{{ site.data.lightvane_site.email }}](mailto:{{ site.data.lightvane_site.email }})**
+Lightvane is made by Marcos Barbero and offered by this business:
+
+Barbero Software Consulting<br>
+Hermitage 68<br>
+1506 TX Zaandam, Netherlands<br>
+KvK Number: 42127264<br>
+VAT ID (Btw-id): NL005516727B47
+
+**[{{ site.data.lightvane_site.email }}](mailto:{{ site.data.lightvane_site.email }})**
 
 What happens to your data is in the [privacy policy]({{ site.baseurl }}/privacy-policy/).

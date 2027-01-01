@@ -5,14 +5,14 @@ title: "Termos de uso do Lightvane: teste grátis e assinatura"
 description: "Os termos para usar o Lightvane no iPhone e no Android: os 7 dias de teste, como a assinatura renova e termina, reembolsos e os limites de uma previsão."
 permalink: /pt-br/terms/
 key: terms
-updated: "2027-01-01T17:15:00+00:00"
+updated: "2027-01-01T18:00:00+00:00"
 ---
 
 # Termos de uso do Lightvane
 
 **Última atualização:** 1º de janeiro de 2027
 
-Estes termos valem quando você usa o Lightvane, um app para iPhone e Android que Marcos Barbero desenvolve de forma independente nos Países Baixos.
+Estes termos valem quando você usa o Lightvane, um app para iPhone e Android que Marcos Barbero desenvolve de forma independente nos Países Baixos. Ele é oferecido por Barbero Software Consulting, cujos dados estão no fim desta página.
 
 ## Em resumo
 
@@ -89,6 +89,14 @@ Se mudarmos estes termos, a data no topo muda. Se uma mudança for importante pa
 
 ## Quem somos
 
-Marcos Barbero, Países Baixos. **[{{ site.data.lightvane_site.email }}](mailto:{{ site.data.lightvane_site.email }})**
+O Lightvane é desenvolvido por Marcos Barbero e oferecido por esta empresa:
+
+Barbero Software Consulting<br>
+Hermitage 68<br>
+1506 TX Zaandam, Netherlands<br>
+KvK Number: 42127264<br>
+VAT ID (Btw-id): NL005516727B47
+
+**[{{ site.data.lightvane_site.email }}](mailto:{{ site.data.lightvane_site.email }})**
 
 O que acontece com os seus dados está na [política de privacidade]({{ site.baseurl }}/pt-br/privacy-policy/).
