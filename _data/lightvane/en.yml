@@ -15,10 +15,10 @@ conditions:
   lead: Each place gets its own answer. Switch off what you don’t go there for, and what can’t happen there never shows up.
   items:
     - {name: Fog, color: "#9FC3E6", body: "Mist over water and valley floors, with the odds in ten.", icon: "M7 11a5 5 0 0 1 9.7-1.5A3.7 3.7 0 1 1 17.5 14H7.5M3 14h1M6 17.5h13M3 21h11"}
-    - {name: Golden clouds, color: "#F2B65A", body: "Cloud that catches the low sun, and a clear path for the light to reach it.", icon: "M7 13a4.5 4.5 0 0 1 8.8-1.3A3.4 3.4 0 1 1 16.6 18.3H7A2.7 2.7 0 0 1 7 13M12 2v2.5M4.5 5l1.7 1.7M19.5 5l-1.7 1.7"}
+    - {name: Golden clouds, color: "#F2B65A", body: "Cloud that catches the low sun, with little low cloud in the way.", icon: "M7 13a4.5 4.5 0 0 1 8.8-1.3A3.4 3.4 0 1 1 16.6 18.3H7A2.7 2.7 0 0 1 7 13M12 2v2.5M4.5 5l1.7 1.7M19.5 5l-1.7 1.7"}
     - {name: Afterglow, color: "#F08A7E", body: "Colour that comes when the sun has already gone.", icon: "M3 17h18M6 21h12M6 13a6 6 0 0 1 12 0M12 3v2M3.5 9l1.7 1M20.5 9l-1.7 1"}
     - {name: Clear night, color: "#B3A8F0", body: "Dark hours without cloud, and whether the moon is in the way.", icon: "M20 14.5A8.5 8.5 0 1 1 9.5 4a6.6 6.6 0 0 0 10.5 10.5M17 3v4M15 5h4"}
-    - {name: Aurora, color: "#7FD9A8", body: "Activity strong enough for your latitude, in a sky dark and clear enough to see it.", icon: "M4 16c2-6 3-9 5-9s1 6 3 6 2-8 4-8 2 5 4 9M5 20c2-2 3-2 5-1s4 1 6-1 2-1 3 0"}
+    - {name: Aurora, color: "#7FD9A8", body: "Activity strong enough for your latitude, in a sky dark and clear enough to see it. Up to three days ahead.", icon: "M4 16c2-6 3-9 5-9s1 6 3 6 2-8 4-8 2 5 4 9M5 20c2-2 3-2 5-1s4 1 6-1 2-1 3 0"}
     - {name: Snow, color: "#DDEBF7", body: "Snowfall, from a few flakes to steady snow.", icon: "M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9M9.5 4.5 12 7l2.5-2.5M9.5 19.5 12 17l2.5 2.5"}
     - {name: Storm light, color: "#E8D25A", body: "Gaps in unsettled weather that let the sun through. It says nothing about safety.", icon: "M7 13a4.5 4.5 0 0 1 8.8-3.3A3.4 3.4 0 1 1 17 15M12.5 11l-3 5h4l-2.5 5"}
     - {name: Tide and waves, color: "#8FD0D6", body: "High and low water and the height of the waves, for places on the coast. Not for navigation.", icon: "M2.5 10c3 0 3-2.500 6-2.500S11.500 10 14.500 10s3-2.500 6-2.500M2.500 15c3 0 3-2.500 6-2.500s3 2.500 6 2.500 3-2.500 6-2.500M2.500 20c3 0 3-2.500 6-2.500s3 2.500 6 2.500 3-2.500 6-2.500"}
@@ -33,9 +33,16 @@ wake:
   note: Without a fresh forecast it rings anyway. The alarm needs iOS 26 or later, or Android. On older iPhones you get a notification, which may not wake you.
 honest:
   h2: A chance is not a promise
-  body: When Lightvane says fog is possible, it adds “about 4 in 10”, because that is how often such forecasts came true when we checked them. Nobody has measured the other conditions that way yet, so they only say possible or likely.
+  body: When Lightvane says fog is possible, it adds “about 4 in 10”, because that is how often such forecasts came true when we checked them. We haven’t measured the other conditions that way yet, so they only say possible or likely.
 private:
   h2: No account, no tracking
   body: Your places are kept on your phone. Our server gets their coordinates to fetch a forecast. If you want notifications, it keeps them rounded to about a kilometre, and never their names.
   link: Read the privacy policy
+guides:
+  h2: Before you go out
+  items:
+    - {url: fog-forecast/, title: Will there be fog tomorrow morning?, body: Four things to check the evening before.}
+    - {url: sunset-forecast/, title: Will tonight’s sunset have colour?, body: Which clouds you want and which you don’t.}
+    - {url: aurora-forecast/, title: Can I see the aurora tonight?, body: The activity your place needs.}
+    - {url: fog-forecast-accuracy/, title: How often do fog forecasts come true?, body: We checked them against 26 airports.}
 legal: Lightvane is made by Marcos Barbero. Weather data by Open-Meteo.com. Aurora forecast from NOAA’s Space Weather Prediction Center.

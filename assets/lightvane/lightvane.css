@@ -48,6 +48,10 @@ a{color:var(--link);text-underline-offset:.18em}
 .plain{padding:var(--gap) var(--edge);display:grid;grid-template-columns:1fr 1fr;gap:3.5rem clamp(2rem,8vw,8rem)}
 .plain p{margin-top:1.25rem;max-width:34rem}
 
+.guides{padding:0 var(--edge) var(--gap)}
+.guides ul{margin:2.25rem 0 0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:2rem clamp(2rem,8vw,8rem)}
+.guides p{margin-top:.3rem;color:var(--quiet)}
+
 footer{padding:2.25rem var(--edge) 3rem;border-top:1px solid var(--line);color:var(--quiet);font-size:1rem}
 footer ul{display:flex;flex-wrap:wrap;gap:.25rem 2rem;margin:0 0 1rem;padding:0;list-style:none}
 footer a{display:inline-block;padding:.35rem 0}
@@ -56,11 +60,11 @@ footer a{display:inline-block;padding:.35rem 0}
 .doc h1{font-size:clamp(2.6rem,6vw,4.25rem);line-height:1;margin-bottom:1.75rem}
 .doc h2{font-size:1.875rem;line-height:1.15;margin:3rem 0 .9rem}
 .doc h3{margin:1.9rem 0 .5rem}
-.doc p,.doc ul{margin:0 0 1.1rem}
+.doc p,.doc ul,.doc ol{margin:0 0 1.1rem}
 .doc li{margin:.45rem 0}
 .doc a{overflow-wrap:anywhere}
 .doc table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:1.0625rem;line-height:1.45}
 .doc th,.doc td{text-align:left;vertical-align:top;padding:.75rem 1.25rem .75rem 0;border-bottom:1px solid var(--line)}
 
 @media (max-width:60rem){.conditions,.places,.plain{grid-template-columns:minmax(0,1fr)}.places{justify-items:center}.phone{max-width:20rem}}
-@media (max-width:44rem){.doc table,.doc tbody,.doc tr,.doc td{display:block}.doc thead{display:none}.doc tr{padding:1rem 0;border-bottom:1px solid var(--line)}.doc td{border:0;padding:0 0 .4rem}.doc td:first-child{font-weight:700}.hero{grid-template-columns:minmax(0,1fr);min-height:0;padding-top:6.5rem}.hero>div{padding-bottom:0}.rooster{width:78%;justify-self:end;margin-right:calc(var(--edge)*-1)}.conditions ul{grid-template-columns:minmax(0,1fr);gap:1.75rem}}
+@media (max-width:44rem){.doc .stack,.doc .stack tbody,.doc .stack tr,.doc .stack td{display:block}.doc .stack thead{display:none}.doc .stack tr{padding:1rem 0;border-bottom:1px solid var(--line)}.doc .stack td{border:0;padding:0 0 .4rem}.doc .stack td:first-child{font-weight:700}.doc th,.doc td{padding-right:.8rem}.hero{grid-template-columns:minmax(0,1fr);min-height:0;padding-top:6.5rem}.hero>div{padding-bottom:0}.rooster{width:78%;justify-self:end;margin-right:calc(var(--edge)*-1)}.conditions ul,.guides ul{grid-template-columns:minmax(0,1fr);gap:1.75rem}}

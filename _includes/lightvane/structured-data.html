@@ -11,3 +11,10 @@
 ]}
 </script>
 {%- endif -%}
+{%- if page.guide -%}
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Article", "headline": {{ page.title | jsonify }}, "description": {{ page.description | jsonify }},
+ "inLanguage": {{ lang | jsonify }}, "mainEntityOfPage": {{ canonical | jsonify }}, "image": {{ '/assets/lightvane/img/social.jpg' | absolute_url | jsonify }},
+ "author": {"@type": "Person", "name": "Marcos Barbero"}, "publisher": {"@type": "Organization", "name": "Lightvane", "url": {{ "/" | absolute_url | jsonify }}}}
+</script>
+{%- endif -%}

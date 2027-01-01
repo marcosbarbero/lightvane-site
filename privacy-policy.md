@@ -41,6 +41,7 @@ Our server is shared with Viewpoint, another app by the same developer. It runs 
 | You look at a place | Its coordinates | We keep the forecast for that spot, rounded to about 100 metres, for a short time so that others can use it too. Nothing says who asked |
 | The app connects, about once a day | A proof from Apple or Google that this is a genuine copy of Lightvane, with a random number for this copy | We keep nothing. The proof is checked and dropped |
 | You want notifications | Your places and when to tell you | We keep what the next section lists |
+{: .stack}
 
 Like every server, ours also sees your IP address. It uses it to hold off floods of requests, and it can appear in technical logs together with the time and the kind of request, but not the place. We use these logs only to keep the service running and safe.
 
@@ -72,6 +73,7 @@ The message that reaches your phone holds the condition, the time and the random
 | Google (Android) | The proof of a genuine app, place searches, notifications through Firebase Cloud Messaging | These are services of your phone |
 | Cloudflare | The connection between the app and our server passes through it, with your IP address | Protection and encryption |
 | GitHub | Your IP address when you open this website | It hosts these pages |
+{: .stack}
 
 Apple, Google, Cloudflare and GitHub may handle this data outside the EU, under their own privacy policies.
 

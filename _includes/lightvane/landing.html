@@ -33,3 +33,10 @@
   <div><h2>{{ t.honest.h2 }}</h2><p>{{ t.honest.body }}</p></div>
   <div><h2>{{ t.private.h2 }}</h2><p>{{ t.private.body }}</p><p><a href="{{ site.baseurl }}{{ t.path }}privacy-policy/">{{ t.private.link }}</a></p></div>
 </section>
+
+{% if t.guides %}<section class="guides">
+  <h2>{{ t.guides.h2 }}</h2>
+  <ul>{% for g in t.guides.items %}
+    <li><h3><a href="{{ site.baseurl }}{{ t.path }}{{ g.url }}">{{ g.title }}</a></h3><p>{{ g.body }}</p></li>{% endfor %}
+  </ul>
+</section>{% endif %}
