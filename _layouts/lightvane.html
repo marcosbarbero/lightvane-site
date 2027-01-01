@@ -14,7 +14,7 @@
 <meta name="description" content="{{ description | escape }}">
 {% if page.noindex %}<meta name="robots" content="noindex">{% else %}<link rel="canonical" href="{{ canonical }}">{% endif %}
 {%- comment -%} The same page in every language it exists in, for search engines. {%- endcomment -%}
-{%- assign versions = site.pages | where: "key", page.key -%}
+{%- assign versions = site.pages | where: "key", page.key | sort: "url" -%}
 {%- if page.key and versions.size > 1 -%}
 {%- for v in versions %}
 <link rel="alternate" hreflang="{{ v.lang | default: "en" }}" href="{{ v.url | absolute_url }}">
@@ -59,6 +59,11 @@
     <li><a href="{{ site.baseurl }}{{ t.path }}privacy-policy/">{{ t.nav.privacy }}</a></li>
     <li><a href="mailto:{{ s.email }}">{{ s.email }}</a></li>
   </ul>
+  {%- if page.key and versions.size > 1 %}
+  <ul class="languages">{% for v in versions %}{% assign vl = v.lang | default: "en" %}
+    <li><a href="{{ site.baseurl }}{{ v.url }}" lang="{{ vl }}" hreflang="{{ vl }}"{% if vl == lang %} aria-current="page"{% endif %}>{{ site.data.lightvane[vl].name }}</a></li>{% endfor %}
+  </ul>
+  {%- endif %}
   <p>{{ t.legal }}</p>
 </footer>
 </body>

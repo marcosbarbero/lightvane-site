@@ -1,0 +1,83 @@
+name: Nederlands
+path: /nl/
+og_locale: nl_NL
+title: 'Lightvane: mist, avondrood en poollicht voor fotografen'
+description: Lightvane houdt je fotoplekken in de gaten en zegt tot vijf dagen vooraf wanneer mist, gouden wolken, een heldere nacht of poollicht de rit waard is.
+nav:
+  support: Hulp
+  privacy: Privacy
+  home: Start
+hero:
+  h1: Is het de wekker waard?
+  lead: Lightvane houdt de plekken waar je fotografeert in de gaten en zegt tot vijf dagen vooraf wanneer de lucht de rit waard is.
+  soon: Binnenkort voor iPhone en Android.
+  app_store: Download in de App Store
+  google_play: Download via Google Play
+conditions:
+  h2: Waar het op let
+  lead: Elke plek krijgt een eigen antwoord. Zet uit waar je daar niet voor komt. Wat er niet kan gebeuren, zie je er ook nooit.
+  items:
+  - name: Mist
+    color: '#9FC3E6'
+    body: Nevel boven water en in dalen, met de kans op tien.
+    icon: M7 11a5 5 0 0 1 9.7-1.5A3.7 3.7 0 1 1 17.5 14H7.5M3 14h1M6 17.5h13M3 21h11
+  - name: Gouden wolken
+    color: '#F2B65A'
+    body: Wolken die de lage zon vangen, met weinig lage bewolking in de weg.
+    icon: M7 13a4.5 4.5 0 0 1 8.8-1.3A3.4 3.4 0 1 1 16.6 18.3H7A2.7 2.7 0 0 1 7 13M12 2v2.5M4.5 5l1.7 1.7M19.5 5l-1.7 1.7
+  - name: Avondrood
+    color: '#F08A7E'
+    body: Kleur die komt als de zon al weg is.
+    icon: M3 17h18M6 21h12M6 13a6 6 0 0 1 12 0M12 3v2M3.5 9l1.7 1M20.5 9l-1.7 1
+  - name: Heldere nacht
+    color: '#B3A8F0'
+    body: Donkere uren zonder wolken, en of de maan in de weg zit.
+    icon: M20 14.5A8.5 8.5 0 1 1 9.5 4a6.6 6.6 0 0 0 10.5 10.5M17 3v4M15 5h4
+  - name: Poollicht
+    color: '#7FD9A8'
+    body: Genoeg activiteit voor jouw breedtegraad, bij een lucht die donker en helder genoeg is. Tot drie dagen vooraf.
+    icon: M4 16c2-6 3-9 5-9s1 6 3 6 2-8 4-8 2 5 4 9M5 20c2-2 3-2 5-1s4 1 6-1 2-1 3 0
+  - name: Sneeuw
+    color: '#DDEBF7'
+    body: Sneeuwval, van een paar vlokken tot aanhoudende sneeuw.
+    icon: M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9M9.5 4.5 12 7l2.5-2.5M9.5 19.5 12 17l2.5 2.5
+  - name: Onweerslicht
+    color: '#E8D25A'
+    body: Gaten in onrustig weer waar de zon doorheen komt. Het zegt niets over veiligheid.
+    icon: M7 13a4.5 4.5 0 0 1 8.8-3.3A3.4 3.4 0 1 1 17 15M12.5 11l-3 5h4l-2.5 5
+  - name: Getij en golven
+    color: '#8FD0D6'
+    body: Hoog- en laagwater en de hoogte van de golven, voor plekken aan de kust. Niet om op te navigeren.
+    icon: M2.5 10c3 0 3-2.500 6-2.500S11.500 10 14.500 10s3-2.500 6-2.500M2.500 15c3 0 3-2.500 6-2.500s3 2.500 6 2.500 3-2.500 6-2.500M2.500 20c3 0 3-2.500 6-2.500s3 2.500 6 2.500 3-2.500 6-2.500
+places:
+  h2: Al je plekken, de beste kans eerst
+  body: Bovenaan het scherm staat waar je nu naartoe kunt en wanneer je er moet zijn. Daaronder heeft elke plek die je toevoegde de komende vijf dagen.
+  more: Sleep door de uren en zie hoe de lucht, de wind en het zicht veranderen.
+  alt: Het beginscherm van Lightvane, in het Engels. In Reine is maandag van 21:00 tot 02:00 poollicht mogelijk, boven een lijst van vijf plekken met pictogrammen voor de komende vijf dagen.
+wake:
+  h2: Het kijkt nog een keer voordat het je wekt
+  body: Tik op ‘Maak me wakker’ en geef aan hoelang je erover doet. Voor de wekker gaat, bekijkt Lightvane de nieuwste verwachting. Is de kans verkeken, dan blijft het stil en slaap je door.
+  note: Zonder verse verwachting gaat de wekker toch. De wekker werkt met iOS 26 of nieuwer, of Android. Op oudere iPhones krijg je een melding, en daar word je misschien niet wakker van.
+honest:
+  h2: Een kans is geen belofte
+  body: Als Lightvane zegt dat mist mogelijk is, staat er ‘ongeveer 4 op 10’ bij. Zo vaak kwamen zulke verwachtingen uit toen we ze nagingen. De andere omstandigheden hebben we nog niet zo gemeten. Daar staat dus alleen mogelijk of waarschijnlijk.
+private:
+  h2: Geen account, geen tracking
+  body: Je plekken staan op je telefoon. Onze server krijgt hun coördinaten om een verwachting op te halen. Wil je meldingen, dan bewaart hij ze afgerond op ongeveer een kilometer, en nooit hun namen.
+  link: Lees het privacybeleid
+guides:
+  h2: Voordat je gaat
+  items:
+  - url: fog-forecast/
+    title: Is er morgenochtend mist?
+    body: Vier dingen om de avond ervoor na te kijken.
+  - url: sunset-forecast/
+    title: Krijgt de zonsondergang vanavond kleur?
+    body: Welke wolken je nodig hebt en welke niet.
+  - url: aurora-forecast/
+    title: Kan ik vannacht poollicht zien?
+    body: Hoeveel activiteit jouw plek nodig heeft.
+  - url: fog-forecast-accuracy/
+    title: Hoe vaak klopt een mistverwachting?
+    body: We gingen het na bij 26 luchthavens.
+legal: Lightvane is gemaakt door Marcos Barbero. Weergegevens van Open-Meteo.com. Poollichtverwachting van het Space Weather Prediction Center van de NOAA.

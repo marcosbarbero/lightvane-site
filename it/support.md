@@ -1,0 +1,78 @@
+---
+layout: lightvane
+lang: it
+title: "Assistenza Lightvane: sveglie, probabilità e notifiche"
+description: "Assistenza per Lightvane: perché una sveglia ha suonato o no, che cosa significano le probabilità, notifiche che mancano e come scrivere allo sviluppatore."
+permalink: /it/support/
+key: support
+---
+
+# Assistenza Lightvane
+
+Scrivi a **[{{ site.data.lightvane_site.email }}](mailto:{{ site.data.lightvane_site.email }})**. Sviluppo Lightvane da solo, quindi a rispondere sono io.
+
+Mi aiuta sapere:
+
+- il modello del telefono e la versione di iOS o Android
+- il luogo, il giorno e la condizione di cui si tratta
+- che cosa ti aspettavi e che cosa è successo invece. Uno screenshot è sempre utile.
+
+## Sveglie
+
+### Perché la sveglia non ha suonato?
+
+Lightvane guarda la previsione più recente prima di svegliarti. Se l’occasione è sfumata ti lascia dormire, e nell’elenco dei luoghi trovi a che ora è rimasta in silenzio. Se c’era ancora una possibilità e non ha suonato, scrivimi.
+
+### Perché ha suonato se non c’era niente da vedere?
+
+O la previsione dava ancora una possibilità, o il telefono non è riuscito a riceverne una nuova in tempo. Nel dubbio Lightvane suona: un’alba persa è peggio di una notte corta.
+
+### Posso usarla per alzarmi e andare al lavoro?
+
+Meglio di no. È fatta per restare in silenzio quando il cielo non ne vale la pena.
+
+### Perché ricevo una notifica invece di una sveglia?
+
+Su iPhone le sveglie richiedono iOS 26 o successivo. Con le versioni precedenti ricevi una notifica chiamata «Avvisami», che potrebbe non svegliarti. Su qualsiasi telefono, controlla nelle impostazioni che Lightvane possa impostare sveglie e inviare notifiche.
+
+## Previsioni
+
+### Che cosa significano «possibile» e «probabile»?
+
+Dicono quanto è sicura la previsione. Solo la nebbia ha un numero, perché solo la nebbia è stata verificata su un numero sufficiente di mattine vere. «Circa 4 su 10» vuol dire che una previsione così si è avverata circa quattro volte su dieci.
+
+### Lightvane ha sbagliato. Ti interessa saperlo?
+
+Sì. Dimmi il luogo, il giorno e che cosa ha fatto il cielo. È così che le previsioni migliorano.
+
+### Perché nel mio luogo non c’è l’aurora?
+
+Lightvane propone solo quello che in un luogo può succedere. Troppo lontano dai poli magnetici non c’è nessuna aurora da aspettare.
+
+### Posso farci affidamento per la mia sicurezza?
+
+No. Luce di temporale, marea e onde servono a pianificare una foto. Non sono un’allerta e non vanno usate per navigare. Prima di partire consulta i servizi meteo e costieri della zona.
+
+### Dice che non riesce a ottenere la previsione
+
+Controlla prima la connessione. Se le altre app funzionano, il servizio di previsione potrebbe essere fermo per un po’. L’ultima previsione resta sullo schermo, con la sua età.
+
+## Luoghi
+
+### Come ne aggiungo o tolgo uno?
+
+Tocca **Aggiungi o togli luoghi** nella schermata iniziale, poi cerca una città, un lago o una montagna, oppure usa il punto in cui ti trovi. Su Android la ricerca richiede i servizi Google.
+
+### Lightvane segue la mia posizione?
+
+No. Legge la tua posizione approssimativa solo quando tocchi **Usa la mia posizione**.
+
+## Notifiche
+
+### Perché non ne ricevo?
+
+Quasi tutti i giorni non ne arriva nessuna, perché non c’è niente da segnalare. Se pensi di averne persa una, controlla che il telefono consenta le notifiche di Lightvane e che la campanella di quel luogo sia attiva.
+
+## Privacy
+
+Lightvane non ha account e non ti traccia. L’[informativa sulla privacy]({{ site.baseurl }}/it/privacy-policy/) spiega che cosa esce dal telefono. Quando mi scrivi uso il tuo messaggio solo per aiutarti, e lo elimino quando non serve più a questo scopo.

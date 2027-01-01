@@ -1,0 +1,83 @@
+name: Français
+path: /fr/
+og_locale: fr_FR
+title: 'Lightvane : brouillard, couchers de soleil et aurores en photo'
+description: Lightvane surveille vos lieux de photo et vous dit jusqu’à cinq jours à l’avance quand le brouillard, des nuages dorés, une nuit claire ou une aurore valent le déplacement.
+nav:
+  support: Aide
+  privacy: Confidentialité
+  home: Accueil
+hero:
+  h1: Faut-il vraiment se lever ?
+  lead: Lightvane surveille les lieux que vous photographiez et vous dit, jusqu’à cinq jours à l’avance, quand le ciel vaut le déplacement.
+  soon: Bientôt sur iPhone et Android.
+  app_store: Télécharger dans l’App Store
+  google_play: Télécharger sur Google Play
+conditions:
+  h2: Ce que l’app surveille
+  lead: Chaque lieu reçoit sa propre réponse. Désactivez ce que vous n’y cherchez pas. Ce qui ne peut pas s’y produire n’apparaît jamais.
+  items:
+  - name: Brouillard
+    color: '#9FC3E6'
+    body: De la brume sur l’eau et au fond des vallées, avec vos chances sur dix.
+    icon: M7 11a5 5 0 0 1 9.7-1.5A3.7 3.7 0 1 1 17.5 14H7.5M3 14h1M6 17.5h13M3 21h11
+  - name: Nuages dorés
+    color: '#F2B65A'
+    body: Des nuages qui captent le soleil bas, avec peu de nuages bas sur son chemin.
+    icon: M7 13a4.5 4.5 0 0 1 8.8-1.3A3.4 3.4 0 1 1 16.6 18.3H7A2.7 2.7 0 0 1 7 13M12 2v2.5M4.5 5l1.7 1.7M19.5 5l-1.7 1.7
+  - name: Embrasement du ciel
+    color: '#F08A7E'
+    body: La couleur qui vient quand le soleil a déjà disparu.
+    icon: M3 17h18M6 21h12M6 13a6 6 0 0 1 12 0M12 3v2M3.5 9l1.7 1M20.5 9l-1.7 1
+  - name: Nuit claire
+    color: '#B3A8F0'
+    body: Des heures sombres sans nuages, et la gêne éventuelle de la lune.
+    icon: M20 14.5A8.5 8.5 0 1 1 9.5 4a6.6 6.6 0 0 0 10.5 10.5M17 3v4M15 5h4
+  - name: Aurore
+    color: '#7FD9A8'
+    body: Une activité suffisante pour votre latitude, dans un ciel assez sombre et dégagé pour la voir. Jusqu’à trois jours à l’avance.
+    icon: M4 16c2-6 3-9 5-9s1 6 3 6 2-8 4-8 2 5 4 9M5 20c2-2 3-2 5-1s4 1 6-1 2-1 3 0
+  - name: Neige
+    color: '#DDEBF7'
+    body: Des chutes de neige, de quelques flocons à une neige continue.
+    icon: M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9M9.5 4.5 12 7l2.5-2.5M9.5 19.5 12 17l2.5 2.5
+  - name: Lumière d’orage
+    color: '#E8D25A'
+    body: Des trouées dans un temps agité, qui laissent passer le soleil. Elle ne dit rien de la sécurité.
+    icon: M7 13a4.5 4.5 0 0 1 8.8-3.3A3.4 3.4 0 1 1 17 15M12.5 11l-3 5h4l-2.5 5
+  - name: Marée et vagues
+    color: '#8FD0D6'
+    body: Pleine mer, basse mer et hauteur des vagues, pour les lieux du littoral. Pas pour la navigation.
+    icon: M2.5 10c3 0 3-2.500 6-2.500S11.500 10 14.500 10s3-2.500 6-2.500M2.500 15c3 0 3-2.500 6-2.500s3 2.500 6 2.500 3-2.500 6-2.500M2.500 20c3 0 3-2.500 6-2.500s3 2.500 6 2.500 3-2.500 6-2.500
+places:
+  h2: Tous vos lieux, la meilleure chance d’abord
+  body: Le haut de l’écran indique où aller ensuite et à quelle heure y être. En dessous, chaque lieu ajouté montre ses cinq prochains jours.
+  more: Faites glisser les heures pour voir changer le ciel, le vent et la visibilité.
+  alt: L’écran d’accueil de Lightvane, en anglais. Une aurore est possible lundi de 21:00 à 02:00 à Reine, au-dessus d’une liste de cinq lieux avec des icônes pour les cinq prochains jours.
+wake:
+  h2: Un dernier coup d’œil avant de vous réveiller
+  body: Touchez « Réveillez-moi » et indiquez votre temps de trajet. Lightvane consulte la prévision la plus récente avant de sonner. Si la chance a disparu, l’alarme reste muette et vous dormez.
+  note: Sans prévision récente, elle sonne quand même. L’alarme demande iOS 26 ou plus récent, ou Android. Sur les iPhone plus anciens, vous recevez une notification, qui ne vous réveillera peut-être pas.
+honest:
+  h2: Une chance n’est pas une promesse
+  body: 'Quand Lightvane dit que le brouillard est possible, l’app ajoute « environ 4 fois sur 10 », car c’est la fréquence à laquelle ces prévisions se sont réalisées quand nous les avons vérifiées. Nous n’avons pas encore mesuré ainsi les autres conditions : elles disent seulement possible ou probable.'
+private:
+  h2: Ni compte, ni pistage
+  body: Vos lieux restent sur votre téléphone. Notre serveur reçoit leurs coordonnées pour obtenir une prévision. Si vous voulez des notifications, il les garde arrondies à un kilomètre environ, et jamais leurs noms.
+  link: Lire la politique de confidentialité
+guides:
+  h2: Avant de partir
+  items:
+  - url: fog-forecast/
+    title: Y aura-t-il du brouillard demain matin ?
+    body: Quatre points à vérifier la veille au soir.
+  - url: sunset-forecast/
+    title: Le coucher de soleil sera-t-il coloré ce soir ?
+    body: Les nuages qu’il vous faut, et les autres.
+  - url: aurora-forecast/
+    title: Puis-je voir une aurore cette nuit ?
+    body: L’activité qu’il faut pour votre lieu.
+  - url: fog-forecast-accuracy/
+    title: Les prévisions de brouillard sont-elles fiables ?
+    body: Nous les avons vérifiées avec 26 aéroports.
+legal: Lightvane est créée par Marcos Barbero. Données météo d’Open-Meteo.com. Prévision des aurores du Space Weather Prediction Center de la NOAA.

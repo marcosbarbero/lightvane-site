@@ -1,0 +1,83 @@
+name: Español
+path: /es/
+og_locale: es_ES
+title: 'Lightvane: niebla, atardeceres y auroras para fotógrafos'
+description: Lightvane vigila los lugares que fotografías y te dice hasta cinco días antes cuándo la niebla, las nubes doradas, una noche despejada o una aurora merecen el viaje.
+nav:
+  support: Ayuda
+  privacy: Privacidad
+  home: Inicio
+hero:
+  h1: ¿Merece la pena madrugar?
+  lead: Lightvane vigila los lugares que fotografías y te dice, hasta cinco días antes, cuándo el cielo merece el viaje.
+  soon: Próximamente en iPhone y Android.
+  app_store: Descargar en el App Store
+  google_play: Descargar en Google Play
+conditions:
+  h2: Qué vigila
+  lead: Cada lugar recibe su propia respuesta. Desactiva lo que no vas a buscar allí. Lo que no puede ocurrir en ese lugar no aparece nunca.
+  items:
+  - name: Niebla
+    color: '#9FC3E6'
+    body: Bruma sobre el agua y el fondo de los valles, con la probabilidad sobre diez.
+    icon: M7 11a5 5 0 0 1 9.7-1.5A3.7 3.7 0 1 1 17.5 14H7.5M3 14h1M6 17.5h13M3 21h11
+  - name: Nubes doradas
+    color: '#F2B65A'
+    body: Nubes que atrapan el sol bajo, con pocas nubes bajas que estorben.
+    icon: M7 13a4.5 4.5 0 0 1 8.8-1.3A3.4 3.4 0 1 1 16.6 18.3H7A2.7 2.7 0 0 1 7 13M12 2v2.5M4.5 5l1.7 1.7M19.5 5l-1.7 1.7
+  - name: Arrebol
+    color: '#F08A7E'
+    body: El color que llega cuando el sol ya se ha ido.
+    icon: M3 17h18M6 21h12M6 13a6 6 0 0 1 12 0M12 3v2M3.5 9l1.7 1M20.5 9l-1.7 1
+  - name: Noche despejada
+    color: '#B3A8F0'
+    body: Horas oscuras sin nubes, y si la luna molesta.
+    icon: M20 14.5A8.5 8.5 0 1 1 9.5 4a6.6 6.6 0 0 0 10.5 10.5M17 3v4M15 5h4
+  - name: Aurora
+    color: '#7FD9A8'
+    body: Actividad suficiente para tu latitud, con un cielo lo bastante oscuro y despejado para verla. Hasta tres días antes.
+    icon: M4 16c2-6 3-9 5-9s1 6 3 6 2-8 4-8 2 5 4 9M5 20c2-2 3-2 5-1s4 1 6-1 2-1 3 0
+  - name: Nieve
+    color: '#DDEBF7'
+    body: Nevadas, desde unos copos hasta nieve continua.
+    icon: M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9M9.5 4.5 12 7l2.5-2.5M9.5 19.5 12 17l2.5 2.5
+  - name: Luz de tormenta
+    color: '#E8D25A'
+    body: Claros en un tiempo revuelto que dejan pasar el sol. No dice nada sobre la seguridad.
+    icon: M7 13a4.5 4.5 0 0 1 8.8-3.3A3.4 3.4 0 1 1 17 15M12.5 11l-3 5h4l-2.5 5
+  - name: Marea y olas
+    color: '#8FD0D6'
+    body: Pleamar, bajamar y altura de las olas, para lugares de costa. No sirve para navegar.
+    icon: M2.5 10c3 0 3-2.500 6-2.500S11.500 10 14.500 10s3-2.500 6-2.500M2.500 15c3 0 3-2.500 6-2.500s3 2.500 6 2.500 3-2.500 6-2.500M2.500 20c3 0 3-2.500 6-2.500s3 2.500 6 2.500 3-2.500 6-2.500
+places:
+  h2: Todos tus lugares, la mejor oportunidad primero
+  body: Arriba en la pantalla ves adónde ir ahora y a qué hora estar allí. Debajo, cada lugar que has añadido muestra sus próximos cinco días.
+  more: Desliza por las horas para ver cómo cambian el cielo, el viento y la visibilidad.
+  alt: La pantalla de inicio de Lightvane, en inglés. En Reine es posible una aurora el lunes de 21:00 a 02:00, sobre una lista de cinco lugares con iconos para los próximos cinco días.
+wake:
+  h2: Vuelve a mirar antes de despertarte
+  body: Toca «Despiértame» y di cuánto tardas en llegar. Lightvane consulta el pronóstico más reciente antes de la alarma. Si la oportunidad ha desaparecido, no suena y sigues durmiendo.
+  note: Sin un pronóstico reciente, suena igualmente. La alarma necesita iOS 26 o posterior, o Android. En iPhone con versiones anteriores recibes una notificación, que quizá no te despierte.
+honest:
+  h2: Una posibilidad no es una promesa
+  body: Cuando Lightvane dice que la niebla es posible, añade «unas 4 de cada 10», porque esa es la frecuencia con la que se cumplieron esos pronósticos cuando los comprobamos. Aún no hemos medido así las demás condiciones, por eso solo dicen posible o probable.
+private:
+  h2: Sin cuenta ni seguimiento
+  body: Tus lugares se guardan en tu teléfono. Nuestro servidor recibe sus coordenadas para obtener el pronóstico. Si quieres notificaciones, las guarda redondeadas a un kilómetro aproximadamente, y nunca sus nombres.
+  link: Leer la política de privacidad
+guides:
+  h2: Antes de salir
+  items:
+  - url: fog-forecast/
+    title: ¿Habrá niebla mañana por la mañana?
+    body: Cuatro cosas que comprobar la tarde anterior.
+  - url: sunset-forecast/
+    title: ¿Tendrá color el atardecer de hoy?
+    body: Qué nubes te convienen y cuáles no.
+  - url: aurora-forecast/
+    title: ¿Puedo ver la aurora esta noche?
+    body: La actividad que necesita tu lugar.
+  - url: fog-forecast-accuracy/
+    title: ¿Cuántas veces acierta el pronóstico de niebla?
+    body: Lo comprobamos con 26 aeropuertos.
+legal: Lightvane es obra de Marcos Barbero. Datos meteorológicos de Open-Meteo.com. Pronóstico de auroras del Space Weather Prediction Center de la NOAA.

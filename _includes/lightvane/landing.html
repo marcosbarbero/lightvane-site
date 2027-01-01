@@ -18,7 +18,7 @@
 </section>
 
 <section class="places">
-  <img class="phone" src="{{ img }}/home-{{ lang }}.webp" alt="{{ t.places.alt }}" width="780" height="1688" loading="lazy">
+  <img class="phone" src="{{ img }}/{{ t.places.image | default: "home-en.webp" }}" alt="{{ t.places.alt }}" width="780" height="1688" loading="lazy">
   <div>
     <h2>{{ t.places.h2 }}</h2>
     <p>{{ t.places.body }}</p>

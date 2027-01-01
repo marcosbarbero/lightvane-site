@@ -41,8 +41,8 @@ private:
 guides:
   h2: Before you go out
   items:
-    - {url: fog-forecast/, title: Will there be fog tomorrow morning?, body: Four things to check the evening before.}
-    - {url: sunset-forecast/, title: Will tonight’s sunset have colour?, body: Which clouds you want and which you don’t.}
-    - {url: aurora-forecast/, title: Can I see the aurora tonight?, body: The activity your place needs.}
-    - {url: fog-forecast-accuracy/, title: How often do fog forecasts come true?, body: We checked them against 26 airports.}
+    - {url: fog-forecast/, title: "Will there be fog tomorrow morning?", body: "Four things to check the evening before."}
+    - {url: sunset-forecast/, title: "Will tonight’s sunset have colour?", body: "Which clouds you want and which you don’t."}
+    - {url: aurora-forecast/, title: "Can I see the aurora tonight?", body: "The activity your place needs."}
+    - {url: fog-forecast-accuracy/, title: "How often do fog forecasts come true?", body: "We checked them against 26 airports."}
 legal: Lightvane is made by Marcos Barbero. Weather data by Open-Meteo.com. Aurora forecast from NOAA’s Space Weather Prediction Center.
