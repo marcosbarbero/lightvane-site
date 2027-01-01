@@ -1,6 +1,9 @@
 title: Lightvane
 url: "https://lightvane.app"
 baseurl: ""
-plugins:
-  - jekyll-sitemap
 exclude: [README.md, Gemfile, Gemfile.lock]
+# The day a page first went live and last changed, for search engines and the sitemap. When a page's text
+# changes, give that page its own `updated:` in its front matter.
+defaults:
+  - scope: {path: ""}
+    values: {first_published: "2027-01-01", updated: "2027-01-01"}

@@ -6,6 +6,7 @@ description: "Du brouillard demain matin ? Quatre points à vérifier la veille 
 permalink: /fr/fog-forecast/
 key: fog
 guide: true
+photo: fog
 ---
 
 # Y aura-t-il du brouillard demain matin ?

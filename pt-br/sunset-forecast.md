@@ -6,6 +6,7 @@ description: "Um pôr do sol colorido precisa de nuvens altas e poucas nuvens ba
 permalink: /pt-br/sunset-forecast/
 key: sunset
 guide: true
+photo: afterglow
 ---
 
 # O pôr do sol de hoje vai ter cor?

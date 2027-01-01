@@ -5,6 +5,10 @@
 {%- if page.landing -%}{%- assign title = t.title -%}{%- assign description = t.description -%}
 {%- else -%}{%- assign title = page.title -%}{%- assign description = page.description -%}{%- endif -%}
 {%- assign canonical = page.url | absolute_url -%}
+{%- comment -%} The picture shown when a page is shared: the guide's own photo, or the one with the name. {%- endcomment -%}
+{%- assign share = "/assets/lightvane/img/social.jpg" -%}{%- assign share_alt = site.data.photos.items.fog.alt[lang] -%}
+{%- if page.photo and page.photo != "fog" -%}{%- assign sp = site.data.photos.items[page.photo] -%}
+{%- assign share = "/assets/lightvane/img/" | append: sp.file | append: ".jpg" -%}{%- assign share_alt = sp.alt[lang] -%}{%- endif -%}
 <!DOCTYPE html>
 <html lang="{{ lang }}">
 <head>
@@ -12,7 +16,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ title | escape }}</title>
 <meta name="description" content="{{ description | escape }}">
-{% if page.noindex %}<meta name="robots" content="noindex">{% else %}<link rel="canonical" href="{{ canonical }}">{% endif %}
+{% if page.noindex %}<meta name="robots" content="noindex">{% else %}<meta name="robots" content="max-image-preview:large">
+<link rel="canonical" href="{{ canonical }}">{% endif %}
 {%- comment -%} The same page in every language it exists in, for search engines. {%- endcomment -%}
 {%- assign versions = site.pages | where: "key", page.key | sort: "url" -%}
 {%- if page.key and versions.size > 1 -%}
@@ -24,16 +29,17 @@
 {%- endfor %}
 {% endif -%}
 <meta name="theme-color" content="#26323B">
-<meta property="og:type" content="website">
+<meta name="author" content="Marcos Barbero">
+<meta property="og:type" content="{% if page.guide %}article{% else %}website{% endif %}">
 <meta property="og:site_name" content="Lightvane">
 <meta property="og:locale" content="{{ t.og_locale }}">
 <meta property="og:title" content="{{ title | escape }}">
 <meta property="og:description" content="{{ description | escape }}">
 <meta property="og:url" content="{{ canonical }}">
-<meta property="og:image" content="{{ '/assets/lightvane/img/social.jpg' | absolute_url }}">
+<meta property="og:image" content="{{ share | absolute_url }}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="{{ t.title | escape }}">
+<meta property="og:image:alt" content="{{ share_alt | escape }}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" sizes="48x48" href="{{ img }}/icon-48.png">
 <link rel="apple-touch-icon" href="{{ img }}/icon-180.png">
@@ -51,7 +57,13 @@
   </nav>
 </header>
 <main{% unless page.landing %} class="doc"{% endunless %}>
+{%- if page.photo %}
+{%- capture figure %}</h1>
+<figure class="photo">{% include lightvane/photo.html key=page.photo sizes="(max-width:52rem) 100vw, 44rem" first=true %}<figcaption>{{ site.data.photos.items[page.photo].place[lang] }}. <a href="{{ site.baseurl }}{{ t.path }}photo-credits/">{{ site.data.photos.credit[lang] }}</a></figcaption></figure>{% endcapture %}
+{{ content | replace_first: "</h1>", figure }}
+{%- else %}
 {{ content }}
+{%- endif %}
 </main>
 <footer>
   <ul>
@@ -66,7 +78,7 @@
     <li><a href="{{ site.baseurl }}{{ v.url }}" lang="{{ vl }}" hreflang="{{ vl }}"{% if vl == lang %} aria-current="page"{% endif %}>{{ site.data.lightvane[vl].name }}</a></li>{% endfor %}
   </ul>
   {%- endif %}
-  <p>{{ t.legal }}{% if page.landing %} {{ s.photos[lang] }}{% endif %}</p>
+  <p>{{ t.legal }} <a href="{{ site.baseurl }}{{ t.path }}photo-credits/">{{ s.photos[lang] }}</a></p>
 </footer>
 </body>
 </html>

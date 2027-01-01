@@ -5,6 +5,7 @@ description: "Can you see the aurora tonight? It takes enough activity for your 
 permalink: /aurora-forecast/
 key: aurora
 guide: true
+photo: aurora
 ---
 
 # Can I see the aurora tonight?

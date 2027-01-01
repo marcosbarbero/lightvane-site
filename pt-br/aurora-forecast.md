@@ -6,6 +6,7 @@ description: "Vai dar para ver a aurora hoje? É preciso atividade para a sua la
 permalink: /pt-br/aurora-forecast/
 key: aurora
 guide: true
+photo: aurora
 ---
 
 # Dá para ver a aurora hoje à noite?

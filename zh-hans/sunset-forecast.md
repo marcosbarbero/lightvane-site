@@ -6,6 +6,7 @@ description: "想要绚丽的日落，需要高处有云、低处少云。下午
 permalink: /zh-hans/sunset-forecast/
 key: sunset
 guide: true
+photo: afterglow
 ---
 
 # 今天的日落会有霞光吗？

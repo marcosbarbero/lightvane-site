@@ -6,6 +6,7 @@ description: "夕焼けが色づくには、高い雲があり、低い雲が少
 permalink: /ja/sunset-forecast/
 key: sunset
 guide: true
+photo: afterglow
 ---
 
 # 今日の夕焼けは色づく？

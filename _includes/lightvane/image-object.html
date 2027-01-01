@@ -1,0 +1,5 @@
+{%- comment -%} Who owns a photo, for search engines. Every photo in _data/photos.yml is Marcos Barbero's own. {%- endcomment -%}
+{%- assign p = site.data.photos.items[include.key] -%}
+{%- capture io_rights -%}{{ t.path }}photo-credits/{%- endcapture -%}
+{%- capture io_file -%}/assets/lightvane/img/{{ p.file }}-1600.webp{%- endcapture -%}
+{"@type": "ImageObject", "contentUrl": {{ io_file | absolute_url | jsonify }}, "url": {{ io_file | absolute_url | jsonify }}, "width": {{ p.w }}, "height": {{ p.h }}, "caption": {{ p.alt[lang] | jsonify }}, "contentLocation": {"@type": "Place", "name": {{ p.place[lang] | jsonify }}}, "creator": {"@type": "Person", "name": "Marcos Barbero"}, "creditText": "Marcos Barbero", "copyrightNotice": "© Marcos Barbero. All rights reserved.", "license": {{ io_rights | absolute_url | jsonify }}, "acquireLicensePage": {{ io_rights | absolute_url | jsonify }}}

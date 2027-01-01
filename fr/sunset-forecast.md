@@ -6,6 +6,7 @@ description: "Un coucher de soleil coloré demande des nuages en altitude et peu
 permalink: /fr/sunset-forecast/
 key: sunset
 guide: true
+photo: afterglow
 ---
 
 # Le coucher de soleil sera-t-il coloré ce soir ?

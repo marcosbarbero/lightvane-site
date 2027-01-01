@@ -6,6 +6,7 @@ description: "今晚能不能看到极光？需要活动强度够得到当地纬
 permalink: /zh-hans/aurora-forecast/
 key: aurora
 guide: true
+photo: aurora
 ---
 
 # 今晚能看到极光吗？

@@ -6,6 +6,7 @@ description: "Nebbia domani mattina? Controlla quattro cose la sera prima: notte
 permalink: /it/fog-forecast/
 key: fog
 guide: true
+photo: fog
 ---
 
 # Domani mattina ci sarà nebbia?

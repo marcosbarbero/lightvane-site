@@ -1,20 +1,46 @@
-{%- comment -%} No price and no rating: neither exists yet. Store links join once they are filled in. {%- endcomment -%}
-{%- if page.landing -%}
+{%- comment -%}
+  Only what is true today: no price, rating or store link, because none exists yet. Store links join once they are filled in.
+  Each photo a page shows is listed with its owner. Google shows that as the credit and a "Licensable" badge.
+{%- endcomment -%}
+{%- assign org = "/" | absolute_url | append: "#organization" -%}
+{%- assign web = "/" | absolute_url | append: "#website" -%}
+{%- capture me -%}{"@type": "Person", "name": "Marcos Barbero", "url": "https://getviewpoint.app/about/", "sameAs": ["https://www.instagram.com/by_marcosbarbero/"]}{%- endcapture -%}
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@graph": [
-  {"@type": "WebSite", "name": "Lightvane", "url": {{ "/" | absolute_url | jsonify }}},
-  {"@type": "MobileApplication", "name": "Lightvane", "applicationCategory": "WeatherApplication", "operatingSystem": "iOS, Android",
-   "description": {{ t.description | jsonify }}, "inLanguage": {{ lang | jsonify }}, "url": {{ canonical | jsonify }},
-   "image": {{ '/assets/lightvane/img/social.jpg' | absolute_url | jsonify }},
+{%- if page.landing %}
+  {"@type": "Organization", "@id": {{ org | jsonify }}, "name": "Lightvane", "url": {{ "/" | absolute_url | jsonify }}, "email": {{ s.email | jsonify }}, "founder": {{ me }},
+   "logo": {"@type": "ImageObject", "url": {{ "/assets/lightvane/img/icon-180.png" | absolute_url | jsonify }}, "width": 180, "height": 180}},
+  {"@type": "WebSite", "@id": {{ web | jsonify }}, "name": "Lightvane", "url": {{ "/" | absolute_url | jsonify }}, "publisher": {"@id": {{ org | jsonify }}}},
+  {"@type": "MobileApplication", "@id": {{ "/" | absolute_url | append: "#app" | jsonify }}, "name": "Lightvane", "applicationCategory": "WeatherApplication", "operatingSystem": "iOS 18, Android 13",
+   "description": {{ t.description | jsonify }}, "inLanguage": ["en", "de", "es", "fr", "it", "ja", "nl", "pt-BR", "zh-Hans"], "url": {{ canonical | jsonify }}, "image": {{ share | absolute_url | jsonify }},
    {% if s.app_store != "" %}"installUrl": {{ s.app_store | jsonify }}, {% endif -%}
-   "author": {"@type": "Person", "name": "Marcos Barbero"}}
+   "author": {{ me }}, "publisher": {"@id": {{ org | jsonify }}}},
+  {"@type": "WebPage", "@id": {{ canonical | append: "#webpage" | jsonify }}, "url": {{ canonical | jsonify }}, "name": {{ title | jsonify }}, "inLanguage": {{ lang | jsonify }}, "dateModified": {{ page.updated | jsonify }}, "isPartOf": {"@id": {{ web | jsonify }}}, "about": {"@id": {{ "/" | absolute_url | append: "#app" | jsonify }}},
+   "primaryImageOfPage": {% include lightvane/image-object.html key="fog" %},
+   "image": [{% include lightvane/image-object.html key="aurora" %}, {% include lightvane/image-object.html key="golden" %}, {% include lightvane/image-object.html key="afterglow" %}, {% include lightvane/image-object.html key="night" %}]}
+{%- else %}
+  {"@type": "BreadcrumbList", "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Lightvane", "item": {{ t.path | absolute_url | jsonify }}},
+    {"@type": "ListItem", "position": 2, "name": {{ title | jsonify }}, "item": {{ canonical | jsonify }}}]},
+{%- if page.guide %}
+  {"@type": "Article", "headline": {{ title | jsonify }}, "description": {{ description | jsonify }}, "inLanguage": {{ lang | jsonify }}, "mainEntityOfPage": {{ canonical | jsonify }},
+   "datePublished": {{ page.first_published | jsonify }}, "dateModified": {{ page.updated | jsonify }}, "image": [{% include lightvane/image-object.html key=page.photo %}],
+   "author": {{ me }}, "publisher": {"@type": "Organization", "@id": {{ org | jsonify }}, "name": "Lightvane", "url": {{ "/" | absolute_url | jsonify }}, "logo": {"@type": "ImageObject", "url": {{ "/assets/lightvane/img/icon-180.png" | absolute_url | jsonify }}}}}
+{%- else %}
+  {"@type": "{% if page.key == "support" %}FAQPage{% else %}WebPage{% endif %}", "@id": {{ canonical | append: "#webpage" | jsonify }}, "url": {{ canonical | jsonify }}, "name": {{ title | jsonify }}, "description": {{ description | jsonify }}, "inLanguage": {{ lang | jsonify }}, "dateModified": {{ page.updated | jsonify }}, "isPartOf": {"@type": "WebSite", "@id": {{ web | jsonify }}, "name": "Lightvane", "url": {{ "/" | absolute_url | jsonify }}}
+{%- if page.key == "support" %}, "mainEntity": [
+{%- comment -%} The questions and answers are read from the page itself, so they can't differ from it. {%- endcomment -%}
+{%- assign first = true -%}{%- assign parts = content | split: "<h3" -%}
+{%- for part in parts offset: 1 -%}
+{%- assign qa = part | split: "</h3>" -%}{%- assign question = qa[0] | split: ">" | last | strip -%}
+{%- assign mark = question | slice: -1 -%}{%- unless mark == "?" or mark == "？" -%}{%- continue -%}{%- endunless -%}
+{%- assign answer = qa[1] | split: "<h2" | first | strip_html | normalize_whitespace | strip -%}
+{%- unless first -%},{%- endunless %}
+    {"@type": "Question", "name": {{ question | jsonify }}, "acceptedAnswer": {"@type": "Answer", "text": {{ answer | jsonify }}}}
+{%- assign first = false -%}
+{%- endfor %}]{% endif %}
+{%- if page.key == "credits" %}, "image": [{% for i in site.data.photos.items %}{% assign k = i[0] %}{% include lightvane/image-object.html key=k %}{% unless forloop.last %}, {% endunless %}{% endfor %}]{% endif %}}
+{%- endif %}
+{%- endif %}
 ]}
 </script>
-{%- endif -%}
-{%- if page.guide -%}
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": {{ page.title | jsonify }}, "description": {{ page.description | jsonify }},
- "inLanguage": {{ lang | jsonify }}, "mainEntityOfPage": {{ canonical | jsonify }}, "image": {{ '/assets/lightvane/img/social.jpg' | absolute_url | jsonify }},
- "author": {"@type": "Person", "name": "Marcos Barbero"}, "publisher": {"@type": "Organization", "name": "Lightvane", "url": {{ "/" | absolute_url | jsonify }}}}
-</script>
-{%- endif -%}

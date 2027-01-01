@@ -6,6 +6,7 @@ description: "我们把 2026 年 10 月至 12 月的雾预报与 26 个机场的
 permalink: /zh-hans/fog-forecast-accuracy/
 key: accuracy
 guide: true
+photo: fog
 ---
 
 # 雾的预报有多准？

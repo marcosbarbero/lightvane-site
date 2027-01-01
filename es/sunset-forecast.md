@@ -6,6 +6,7 @@ description: "Un atardecer con color necesita nubes altas y pocas nubes bajas. C
 permalink: /es/sunset-forecast/
 key: sunset
 guide: true
+photo: afterglow
 ---
 
 # ¿Tendrá color el atardecer de hoy?

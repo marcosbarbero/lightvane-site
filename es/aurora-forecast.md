@@ -6,6 +6,7 @@ description: "¿Se verá la aurora esta noche? Hace falta actividad suficiente p
 permalink: /es/aurora-forecast/
 key: aurora
 guide: true
+photo: aurora
 ---
 
 # ¿Puedo ver la aurora esta noche?

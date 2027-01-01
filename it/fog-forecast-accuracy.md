@@ -6,6 +6,7 @@ description: "Abbiamo confrontato le previsioni di nebbia con i dati di 26 aerop
 permalink: /it/fog-forecast-accuracy/
 key: accuracy
 guide: true
+photo: fog
 ---
 
 # Quanto sono affidabili le previsioni di nebbia?

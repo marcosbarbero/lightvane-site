@@ -2,7 +2,7 @@
 {%- assign t = site.data.lightvane[lang] -%}
 {%- assign img = site.baseurl | append: "/assets/lightvane/img" -%}
 <section class="hero">
-  <picture><source media="(max-width:44rem)" srcset="{{ img }}/fog-zaan-phone.webp"><img src="{{ img }}/fog-zaan-1600.webp" alt="" width="1600" height="968" fetchpriority="high"></picture>
+  <picture><source media="(max-width:44rem)" srcset="{{ img }}/fog-zaanse-schans-netherlands-phone.webp">{% include lightvane/photo.html key="fog" sizes="100vw" first=true %}</picture>
   <div>
     <h1>{{ t.hero.h1 }}</h1>
     <p class="lead">{{ t.hero.lead }}</p>
@@ -18,9 +18,10 @@
 </section>
 
 <section class="photos">
-  <figure><img src="{{ img }}/golden-clouds.webp" alt="" width="1000" height="667" loading="lazy"><figcaption>{{ t.conditions.items[1].name }}</figcaption></figure>
-  <figure><img src="{{ img }}/afterglow.webp" alt="" width="1000" height="667" loading="lazy"><figcaption>{{ t.conditions.items[2].name }}</figcaption></figure>
-  <figure><img src="{{ img }}/clear-night.webp" alt="" width="1000" height="667" loading="lazy"><figcaption>{{ t.conditions.items[3].name }}</figcaption></figure>
+  <figure class="big">{% include lightvane/photo.html key="aurora" sizes="100vw" %}<figcaption><b>{{ t.conditions.items[4].name }}</b> {{ site.data.photos.items.aurora.place[lang] }}</figcaption></figure>
+  <figure>{% include lightvane/photo.html key="golden" sizes="(max-width:44rem) 100vw, 33vw" %}<figcaption><b>{{ t.conditions.items[1].name }}</b> {{ site.data.photos.items.golden.place[lang] }}</figcaption></figure>
+  <figure>{% include lightvane/photo.html key="afterglow" sizes="(max-width:44rem) 100vw, 33vw" %}<figcaption><b>{{ t.conditions.items[2].name }}</b> {{ site.data.photos.items.afterglow.place[lang] }}</figcaption></figure>
+  <figure>{% include lightvane/photo.html key="night" sizes="(max-width:44rem) 100vw, 33vw" %}<figcaption><b>{{ t.conditions.items[3].name }}</b> {{ site.data.photos.items.night.place[lang] }}</figcaption></figure>
 </section>
 
 <section class="places">

@@ -6,6 +6,7 @@ description: "明日の朝に霧は出るのか。前の晩に確かめたいの
 permalink: /ja/fog-forecast/
 key: fog
 guide: true
+photo: fog
 ---
 
 # 明日の朝、霧は出る？

@@ -42,7 +42,10 @@ a{color:var(--link);text-underline-offset:.18em}
 .photos{padding:var(--gap) var(--edge) 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem}
 .photos figure{margin:0}
 .photos img{width:100%;aspect-ratio:3/2;object-fit:cover}
-.photos figcaption{margin-top:.6rem;color:var(--quiet);font-size:1rem}
+.photos .big{grid-column:1/-1}
+.photos .big img{aspect-ratio:21/10;object-position:50% 40%}
+figcaption{margin-top:.6rem;color:var(--quiet);font-size:1rem}
+.photos b{color:var(--ink);font-weight:600;margin-right:.5rem}
 
 .places{margin-top:var(--gap);background:#161f27;color:#fff;padding:var(--gap) var(--edge);display:grid;grid-template-columns:minmax(0,24rem) minmax(0,36rem);gap:clamp(2.5rem,8vw,8rem);align-items:center;justify-content:center}
 .phone{width:100%;border-radius:15.5%/7.2%;box-shadow:0 0 0 9px #05070f,0 0 0 11px #4a5864}
@@ -74,11 +77,18 @@ footer a{display:inline-block;padding:.35rem 0}
 .doc p,.doc ul,.doc ol{margin:0 0 1.1rem}
 .doc li{margin:.45rem 0}
 .doc a{overflow-wrap:anywhere}
+.doc .photo{margin:0 0 2rem}
+.doc .photo a{color:inherit}
+.doc .credits{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:2rem 1.25rem}
+.credits li{margin:0}
+.credits img{width:100%;aspect-ratio:3/2;object-fit:cover;margin-bottom:.6rem}
+.credits span{display:block;line-height:1.45}
+.credits span+span{color:var(--quiet);font-size:1rem}
 .doc table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:1.0625rem;line-height:1.45}
 .doc th,.doc td{text-align:left;vertical-align:top;padding:.75rem 1.25rem .75rem 0;border-bottom:1px solid var(--line)}
 
 @media (max-width:60rem){.conditions,.places,.plain{grid-template-columns:minmax(0,1fr)}.places{justify-items:center}.places figure{max-width:20rem}}
-@media (max-width:44rem){.bar .wide{display:none}.doc .stack,.doc .stack tbody,.doc .stack tr,.doc .stack td{display:block}.doc .stack thead{display:none}.doc .stack tr{padding:1rem 0;border-bottom:1px solid var(--line)}.doc .stack td{border:0;padding:0 0 .4rem}.doc .stack td:first-child{font-weight:700}.doc th,.doc td{padding-right:.8rem}.photos{grid-template-columns:minmax(0,1fr);gap:1.75rem}.conditions ul,.guides ul{grid-template-columns:minmax(0,1fr);gap:1.75rem}}
+@media (max-width:44rem){.bar .wide{display:none}.doc .stack,.doc .stack tbody,.doc .stack tr,.doc .stack td{display:block}.doc .stack thead{display:none}.doc .stack tr{padding:1rem 0;border-bottom:1px solid var(--line)}.doc .stack td{border:0;padding:0 0 .4rem}.doc .stack td:first-child{font-weight:700}.doc th,.doc td{padding-right:.8rem}.photos,.doc .credits{grid-template-columns:minmax(0,1fr);gap:1.75rem}.photos .big img{aspect-ratio:3/2}.conditions ul,.guides ul{grid-template-columns:minmax(0,1fr);gap:1.75rem}}
 /* Long words on small phones: German compounds hyphenate, Japanese breaks between phrases. */
 h1,h2{hyphens:auto;hyphenate-limit-chars:14 6 6;overflow-wrap:break-word}
 .bar{flex-wrap:wrap}

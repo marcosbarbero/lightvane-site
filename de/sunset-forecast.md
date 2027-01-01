@@ -6,6 +6,7 @@ description: "Für Abendrot braucht es Wolken weit oben und wenig tief unten. So
 permalink: /de/sunset-forecast/
 key: sunset
 guide: true
+photo: afterglow
 ---
 
 # Wird der Sonnenuntergang heute farbig?

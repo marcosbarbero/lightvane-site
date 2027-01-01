@@ -6,6 +6,7 @@ description: "¿Niebla mañana? Comprueba cuatro cosas la tarde anterior: noche 
 permalink: /es/fog-forecast/
 key: fog
 guide: true
+photo: fog
 ---
 
 # ¿Habrá niebla mañana por la mañana?

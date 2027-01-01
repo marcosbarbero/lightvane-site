@@ -6,6 +6,7 @@ description: "Si vedrà l’aurora stanotte? Serve attività sufficiente per la 
 permalink: /it/aurora-forecast/
 key: aurora
 guide: true
+photo: aurora
 ---
 
 # Stanotte si vede l’aurora?

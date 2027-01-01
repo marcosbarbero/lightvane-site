@@ -6,6 +6,7 @@ description: "Vannacht noorderlicht of poollicht zien? Je hebt genoeg activiteit
 permalink: /nl/aurora-forecast/
 key: aurora
 guide: true
+photo: aurora
 ---
 
 # Kan ik vannacht poollicht zien?

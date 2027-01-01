@@ -1,0 +1,134 @@
+# Every photo on the site, its owner and its text. A photo by someone else also needs its source and licence here,
+# and that owner in _includes/lightvane/image-object.html and on the credits page.
+# All of these are Marcos Barbero's own, credited so on getviewpoint.app. All rights reserved.
+credit:
+  en: 'Photo: Marcos Barbero'
+  de: 'Foto: Marcos Barbero'
+  es: 'Foto: Marcos Barbero'
+  fr: 'Photo : Marcos Barbero'
+  it: 'Foto: Marcos Barbero'
+  nl: 'Foto: Marcos Barbero'
+  pt-BR: 'Foto: Marcos Barbero'
+  ja: 写真：Marcos Barbero
+  zh-Hans: 照片：Marcos Barbero
+items:
+  aurora:
+    file: aurora-vestrahorn-iceland
+    w: 1600
+    h: 1000
+    alt:
+      en: Vestrahorn mountain under a green aurora, mirrored in the wet sand in front of it
+      de: Der Berg Vestrahorn unter grünem Polarlicht, gespiegelt im nassen Sand davor
+      es: La montaña Vestrahorn bajo una aurora verde, reflejada en la arena mojada
+      fr: Le mont Vestrahorn sous une aurore verte, reflété dans le sable mouillé
+      it: Il monte Vestrahorn sotto un’aurora verde, riflesso nella sabbia bagnata
+      nl: De berg Vestrahorn onder groen poollicht, weerspiegeld in het natte zand
+      pt-BR: A montanha Vestrahorn sob uma aurora verde, refletida na areia molhada
+      ja: 緑のオーロラの下のヴェストラホルン山。手前の濡れた砂に映っている
+      zh-Hans: 绿色极光下的韦斯特拉霍恩山，倒映在山前湿润的沙滩上
+    place:
+      en: Vestrahorn, Iceland
+      de: Vestrahorn, Island
+      es: Vestrahorn, Islandia
+      fr: Vestrahorn, Islande
+      it: Vestrahorn, Islanda
+      nl: Vestrahorn, IJsland
+      pt-BR: Vestrahorn, Islândia
+      ja: ヴェストラホルン（アイスランド）
+      zh-Hans: 冰岛韦斯特拉霍恩
+  fog:
+    file: fog-zaanse-schans-netherlands
+    w: 1600
+    h: 968
+    alt:
+      en: Morning fog over the river and the windmills, seen from the air
+      de: Morgennebel über dem Fluss und den Windmühlen, aus der Luft gesehen
+      es: Niebla matinal sobre el río y los molinos de viento, vista desde el aire
+      fr: Brouillard matinal sur la rivière et les moulins à vent, vu du ciel
+      it: Nebbia mattutina sul fiume e sui mulini a vento, vista dall’alto
+      nl: Ochtendmist over de rivier en de windmolens, gezien vanuit de lucht
+      pt-BR: Neblina da manhã sobre o rio e os moinhos de vento, vista do alto
+      ja: 空から見た、川と風車にかかる朝霧
+      zh-Hans: 从空中俯瞰晨雾笼罩的河流与风车
+    place:
+      en: Zaanse Schans, Netherlands
+      de: Zaanse Schans, Niederlande
+      es: Zaanse Schans, Países Bajos
+      fr: Zaanse Schans, Pays-Bas
+      it: Zaanse Schans, Paesi Bassi
+      nl: Zaanse Schans, Nederland
+      pt-BR: Zaanse Schans, Países Baixos
+      ja: ザーンセ・スカンス（オランダ）
+      zh-Hans: 荷兰桑斯安斯
+  golden:
+    file: golden-clouds-meteora-greece
+    w: 1600
+    h: 1067
+    alt:
+      en: Meteora monastery on its cliff in low evening sun, with golden clouds above the mountains
+      de: Ein Meteora-Kloster auf seinem Felsen in der tiefen Abendsonne, darüber goldene Wolken
+      es: Un monasterio de Meteora sobre su peñasco al sol bajo de la tarde, con nubes doradas sobre las montañas
+      fr: Un monastère des Météores sur son rocher au soleil bas du soir, sous des nuages dorés
+      it: Un monastero delle Meteore sulla sua rupe al sole basso della sera, sotto nuvole dorate
+      nl: Een klooster van Meteora op zijn rots in de lage avondzon, met gouden wolken boven de bergen
+      pt-BR: Um mosteiro de Meteora no alto do penhasco ao sol baixo da tarde, com nuvens douradas sobre as montanhas
+      ja: 夕方の低い光を受ける、断崖の上のメテオラの修道院と、山並みの上の金色の雲
+      zh-Hans: 傍晚低斜的阳光照亮悬崖上的迈泰奥拉修道院，山脉上方是金色的云
+    place:
+      en: Meteora, Greece
+      de: Meteora, Griechenland
+      es: Meteora, Grecia
+      fr: Météores, Grèce
+      it: Meteore, Grecia
+      nl: Meteora, Griekenland
+      pt-BR: Meteora, Grécia
+      ja: メテオラ（ギリシャ）
+      zh-Hans: 希腊迈泰奥拉
+  afterglow:
+    file: afterglow-iceland
+    w: 1600
+    h: 1067
+    alt:
+      en: Sky in orange and violet behind a pointed mountain on the coast, with a small white house below
+      de: Himmel in Orange und Violett hinter einem spitzen Berg an der Küste, davor ein kleines weißes Haus
+      es: Cielo naranja y violeta tras una montaña puntiaguda en la costa, con una casita blanca al pie
+      fr: Ciel orange et violet derrière une montagne pointue au bord de la mer, avec une petite maison blanche
+      it: Cielo arancione e viola dietro una montagna appuntita sulla costa, con una casetta bianca ai piedi
+      nl: Oranje en violette lucht achter een spitse berg aan de kust, met een wit huisje ervoor
+      pt-BR: Céu laranja e violeta atrás de uma montanha pontuda no litoral, com uma casinha branca ao pé
+      ja: 海岸にそびえるとがった山の向こうで、オレンジと紫に染まる空。ふもとに白い小さな家
+      zh-Hans: 海岸边一座尖峰背后，天空染成橙色与紫色，山脚下有一栋白色小屋
+    place:
+      en: Iceland
+      de: Island
+      es: Islandia
+      fr: Islande
+      it: Islanda
+      nl: IJsland
+      pt-BR: Islândia
+      ja: アイスランド
+      zh-Hans: 冰岛
+  night:
+    file: clear-night-milky-way-greece
+    w: 1600
+    h: 1067
+    alt:
+      en: The Milky Way over two flowering trees and a wooden bench on a mountain ridge
+      de: Die Milchstraße über zwei blühenden Bäumen und einer Holzbank auf einem Bergkamm
+      es: La Vía Láctea sobre dos árboles en flor y un banco de madera en una cresta de montaña
+      fr: La Voie lactée au-dessus de deux arbres en fleurs et d’un banc en bois sur une crête
+      it: La Via Lattea sopra due alberi in fiore e una panchina di legno su un crinale
+      nl: De Melkweg boven twee bloeiende bomen en een houten bank op een bergkam
+      pt-BR: A Via Láctea sobre duas árvores floridas e um banco de madeira em uma crista de montanha
+      ja: 山の尾根に立つ花盛りの2本の木と木のベンチの上に広がる天の川
+      zh-Hans: 银河横跨山脊，下方是两棵开花的树和一条木长椅
+    place:
+      en: Greece
+      de: Griechenland
+      es: Grecia
+      fr: Grèce
+      it: Grecia
+      nl: Griekenland
+      pt-BR: Grécia
+      ja: ギリシャ
+      zh-Hans: 希腊

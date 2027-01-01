@@ -6,6 +6,7 @@ description: "Comparamos previsões de neblina com os registros de 26 aeroportos
 permalink: /pt-br/fog-forecast-accuracy/
 key: accuracy
 guide: true
+photo: fog
 ---
 
 # A previsão de neblina acerta quantas vezes?

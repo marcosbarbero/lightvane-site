@@ -6,6 +6,7 @@ description: "Neblina amanhã de manhã? Confira quatro coisas na noite anterior
 permalink: /pt-br/fog-forecast/
 key: fog
 guide: true
+photo: fog
 ---
 
 # Vai ter neblina amanhã de manhã?

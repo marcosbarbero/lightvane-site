@@ -6,6 +6,7 @@ description: "Comparamos pronósticos de niebla con lo que observaron 26 aeropue
 permalink: /es/fog-forecast-accuracy/
 key: accuracy
 guide: true
+photo: fog
 ---
 
 # ¿Cuántas veces acierta el pronóstico de niebla?

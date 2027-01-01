@@ -6,6 +6,7 @@ description: "明天早上会不会起雾？前一晚看四件事：晴朗的夜
 permalink: /zh-hans/fog-forecast/
 key: fog
 guide: true
+photo: fog
 ---
 
 # 明天早上会有雾吗？

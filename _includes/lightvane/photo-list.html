@@ -1,0 +1,4 @@
+{%- assign lang = page.lang | default: "en" -%}
+<ul class="credits">{% for i in site.data.photos.items %}
+<li>{% assign k = i[0] %}{% include lightvane/photo.html key=k sizes="(max-width:44rem) 100vw, 21rem" %}<span>{{ i[1].place[lang] }}</span><span>{{ site.data.photos.credit[lang] }}</span></li>{% endfor %}
+</ul>

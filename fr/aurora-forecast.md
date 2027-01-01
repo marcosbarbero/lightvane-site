@@ -6,6 +6,7 @@ description: "Une aurore cette nuit ? Il faut assez d’activité pour votre lat
 permalink: /fr/aurora-forecast/
 key: aurora
 guide: true
+photo: aurora
 ---
 
 # Puis-je voir une aurore cette nuit ?

@@ -6,6 +6,7 @@ description: "Morgenochtend mist? Check de avond ervoor: een heldere nacht, ampe
 permalink: /nl/fog-forecast/
 key: fog
 guide: true
+photo: fog
 ---
 
 # Is er morgenochtend mist?

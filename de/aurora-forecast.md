@@ -6,6 +6,7 @@ description: "Polarlicht heute Nacht? Es braucht genug Aktivität für deinen Br
 permalink: /de/aurora-forecast/
 key: aurora
 guide: true
+photo: aurora
 ---
 
 # Sehe ich heute Nacht Polarlicht?

@@ -6,6 +6,7 @@ description: "Nous avons comparé des prévisions de brouillard aux relevés de 
 permalink: /fr/fog-forecast-accuracy/
 key: accuracy
 guide: true
+photo: fog
 ---
 
 # Les prévisions de brouillard sont-elles fiables ?

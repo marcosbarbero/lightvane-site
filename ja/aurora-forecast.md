@@ -6,6 +6,7 @@ description: "今夜オーロラは見えるのか。必要なのは、その緯
 permalink: /ja/aurora-forecast/
 key: aurora
 guide: true
+photo: aurora
 ---
 
 # 今夜、オーロラは見える？

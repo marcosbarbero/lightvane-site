@@ -6,6 +6,7 @@ description: "Nebel morgen früh? Prüfe am Abend vorher vier Dinge: klare Nacht
 permalink: /de/fog-forecast/
 key: fog
 guide: true
+photo: fog
 ---
 
 # Gibt es morgen früh Nebel?

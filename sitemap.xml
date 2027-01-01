@@ -1,0 +1,21 @@
+---
+layout: null
+sitemap: false
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+{%- assign pages = site.pages | where_exp: "p", "p.key" | sort: "url" %}
+{%- for p in pages %}
+{%- assign versions = pages | where: "key", p.key %}
+<url><loc>{{ p.url | absolute_url }}</loc><lastmod>{{ p.updated }}</lastmod>
+{%- for v in versions %}
+<xhtml:link rel="alternate" hreflang="{{ v.lang | default: "en" }}" href="{{ v.url | absolute_url }}"/>
+{%- endfor %}
+{%- if p.landing or p.key == "credits" %}{% for i in site.data.photos.items %}
+<image:image><image:loc>{{ "/assets/lightvane/img/" | append: i[1].file | append: "-1600.webp" | absolute_url }}</image:loc></image:image>{% endfor %}
+{%- elsif p.photo %}
+<image:image><image:loc>{{ "/assets/lightvane/img/" | append: site.data.photos.items[p.photo].file | append: "-1600.webp" | absolute_url }}</image:loc></image:image>
+{%- endif %}
+</url>
+{%- endfor %}
+</urlset>

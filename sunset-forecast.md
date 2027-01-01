@@ -5,6 +5,7 @@ description: "A colourful sunset needs cloud high up and a clear gap low down. H
 permalink: /sunset-forecast/
 key: sunset
 guide: true
+photo: afterglow
 ---
 
 # Will tonight's sunset have colour?

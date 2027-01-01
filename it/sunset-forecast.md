@@ -6,6 +6,7 @@ description: "Per un tramonto colorato servono nuvole in alto e poche nubi basse
 permalink: /it/sunset-forecast/
 key: sunset
 guide: true
+photo: afterglow
 ---
 
 # Stasera il tramonto avrà colore?

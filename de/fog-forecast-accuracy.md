@@ -6,6 +6,7 @@ description: "Wir haben Nebelvorhersagen mit den Meldungen von 26 Flughäfen ver
 permalink: /de/fog-forecast-accuracy/
 key: accuracy
 guide: true
+photo: fog
 ---
 
 # Wie oft stimmen Nebelvorhersagen?

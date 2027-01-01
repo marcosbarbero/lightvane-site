@@ -5,6 +5,7 @@ description: "Fog tomorrow morning? Check four things the evening before: a clea
 permalink: /fog-forecast/
 key: fog
 guide: true
+photo: fog
 ---
 
 # Will there be fog tomorrow morning?

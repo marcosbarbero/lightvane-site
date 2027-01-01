@@ -6,6 +6,7 @@ description: "We vergeleken mistverwachtingen met meldingen van 26 luchthavens, 
 permalink: /nl/fog-forecast-accuracy/
 key: accuracy
 guide: true
+photo: fog
 ---
 
 # Hoe vaak klopt een mistverwachting?

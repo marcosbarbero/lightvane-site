@@ -5,6 +5,7 @@ description: "We compared fog forecasts with what 26 airports reported from Octo
 permalink: /fog-forecast-accuracy/
 key: accuracy
 guide: true
+photo: fog
 ---
 
 # How often do fog forecasts come true?

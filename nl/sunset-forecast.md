@@ -6,6 +6,7 @@ description: "Voor een kleurrijke zonsondergang heb je hoge wolken nodig en wein
 permalink: /nl/sunset-forecast/
 key: sunset
 guide: true
+photo: afterglow
 ---
 
 # Krijgt de zonsondergang vanavond kleur?

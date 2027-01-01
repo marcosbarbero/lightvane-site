@@ -6,6 +6,7 @@ description: "2026年10月から12月の霧の予報を、世界26の空港の�
 permalink: /ja/fog-forecast-accuracy/
 key: accuracy
 guide: true
+photo: fog
 ---
 
 # 霧の予報はどれくらい当たる？
