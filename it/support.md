@@ -5,7 +5,7 @@ title: "Assistenza Lightvane: sveglie, probabilità e notifiche"
 description: "Assistenza per Lightvane: perché una sveglia ha suonato o no, che cosa significano le probabilità, notifiche che mancano e dove scriverci."
 permalink: /it/support/
 key: support
-updated: "2027-01-01T17:15:00+00:00"
+updated: "2027-01-01T19:00:00+00:00"
 ---
 
 # Assistenza Lightvane
@@ -82,7 +82,7 @@ Puoi dare un’occhiata con luoghi di esempio, che hanno un meteo inventato. Per
 
 ### Quanto costa?
 
-Dopo la prova gratuita, 24,99 € all’anno o 2,99 € al mese nei paesi dell’euro. Altrove il prezzo è diverso, e l’app lo mostra prima che tu confermi.
+Dopo la prova gratuita, 24,99 € all’anno o 2,99 € al mese. Il prezzo varia in base al paese o alla regione, e l’app mostra il tuo prima che tu confermi.
 
 ### Come disdico?
 

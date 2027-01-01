@@ -5,7 +5,7 @@ title: "Hilfe zu Lightvane: Wecker, Chancen und Mitteilungen"
 description: "Hilfe zu Lightvane: warum ein Wecker klingelte oder still blieb, was die Chancen bedeuten, fehlende Mitteilungen, und wohin du schreiben kannst."
 permalink: /de/support/
 key: support
-updated: "2027-01-01T17:15:00+00:00"
+updated: "2027-01-01T19:00:00+00:00"
 ---
 
 # Hilfe zu Lightvane
@@ -82,7 +82,7 @@ Du kannst dich mit Beispielorten umsehen, deren Wetter erfunden ist. Für deine 
 
 ### Was kostet es?
 
-Nach der kostenlosen Testphase in Euroländern 24,99 € im Jahr oder 2,99 € im Monat. Anderswo ist der Preis ein anderer, und die App zeigt ihn, bevor du bestätigst.
+Nach der kostenlosen Testphase 24,99 € im Jahr oder 2,99 € im Monat. Der Preis variiert je nach Land oder Region; die App zeigt dir deinen, bevor du bestätigst.
 
 ### Wie kündige ich?
 

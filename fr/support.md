@@ -5,7 +5,7 @@ title: "Aide Lightvane : alarmes, chances et notifications"
 description: "De l’aide pour Lightvane : pourquoi une alarme a sonné ou non, ce que veulent dire les chances, les notifications absentes, et où nous écrire."
 permalink: /fr/support/
 key: support
-updated: "2027-01-01T17:15:00+00:00"
+updated: "2027-01-01T19:00:00+00:00"
 ---
 
 # Aide Lightvane
@@ -82,7 +82,7 @@ Vous pouvez regarder avec des lieux d’exemple, dont la météo est inventée. 
 
 ### Combien coûte l’app ?
 
-Après l’essai gratuit, 24,99 € par an ou 2,99 € par mois dans les pays de la zone euro. Ailleurs, le prix est différent, et l’app l’affiche avant que vous confirmiez.
+Après l’essai gratuit, 24,99 € par an ou 2,99 € par mois. Le prix varie selon le pays ou la région, et l’app affiche le vôtre avant que vous confirmiez.
 
 ### Comment résilier ?
 

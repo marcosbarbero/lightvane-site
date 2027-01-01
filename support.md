@@ -4,7 +4,7 @@ title: "Lightvane support: alarms, odds and notifications"
 description: Get help with Lightvane. Why an alarm rang or stayed silent, what the odds mean, missing notifications, and how to reach the developer by email.
 permalink: /support/
 key: support
-updated: "2027-01-01T17:15:00+00:00"
+updated: "2027-01-01T19:00:00+00:00"
 ---
 
 # Lightvane support
@@ -81,7 +81,7 @@ You can look around with example places, whose weather is made up. For your own 
 
 ### What does it cost?
 
-After the free trial, €24.99 a year or €2.99 a month in euro countries. Elsewhere the price differs, and the app shows it before you confirm.
+After the free trial, €24.99 a year or €2.99 a month. The price varies by country or region, and the app shows yours before you confirm.
 
 ### How do I cancel?
 

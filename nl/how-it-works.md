@@ -5,7 +5,7 @@ title: "Lightvane gebruiken: plekken, kansen en wekkers"
 description: "Voeg je plekken toe, kies waarvoor je er komt, lees de kansen en laat je wekken door Lightvane. Wat het nu al doet en waar nog aan wordt gebouwd."
 permalink: /nl/how-it-works/
 key: how
-updated: "2027-01-01T17:15:00+00:00"
+updated: "2027-01-01T19:00:00+00:00"
 ---
 
 # Zo werkt Lightvane
@@ -68,7 +68,7 @@ Widgets laten de volgende kans en de komende dagen op je plekken zien, op iPhone
 
 ## Wat het gaat kosten
 
-De eerste 7 dagen zijn gratis. Daarna kost Lightvane in eurolanden **€ 24,99 per jaar** of **€ 2,99 per maand**. Elders is de prijs anders, en de app toont die voordat je bevestigt. Je krijgt in beide gevallen alles.
+De eerste 7 dagen zijn gratis. Daarna kost Lightvane **€ 24,99 per jaar** of **€ 2,99 per maand**. De prijs verschilt per land of regio, en de app toont de jouwe voordat je bevestigt. Je krijgt in beide gevallen alles.
 
 Na de proefperiode is er geen gratis versie. Lightvane heeft geen reclame en verkoopt je gegevens niet. De abonnementen betalen dus de verwachtingen, de server en het werk aan de app.
 

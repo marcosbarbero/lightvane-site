@@ -5,7 +5,7 @@ title: "Hulp bij Lightvane: wekkers, kansen en meldingen"
 description: "Hulp bij Lightvane: waarom een wekker ging of stil bleef, wat de kansen betekenen, meldingen die niet komen, en hoe je de ontwikkelaar bereikt."
 permalink: /nl/support/
 key: support
-updated: "2027-01-01T17:15:00+00:00"
+updated: "2027-01-01T19:00:00+00:00"
 ---
 
 # Hulp bij Lightvane
@@ -82,7 +82,7 @@ Je kunt rondkijken met voorbeeldplekken, waarvan het weer verzonnen is. Voor je 
 
 ### Wat kost het?
 
-Na de gratis proefperiode in eurolanden € 24,99 per jaar of € 2,99 per maand. Elders is de prijs anders, en de app toont die voordat je bevestigt.
+Na de gratis proefperiode € 24,99 per jaar of € 2,99 per maand. De prijs verschilt per land of regio, en de app toont de jouwe voordat je bevestigt.
 
 ### Hoe zeg ik op?
 

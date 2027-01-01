@@ -5,7 +5,7 @@ title: "Cómo usar Lightvane: lugares, probabilidades y alarmas"
 description: "Añade tus lugares, elige qué buscas en cada uno, lee las probabilidades y deja que Lightvane te despierte. Lo que hace hoy y lo que aún está en desarrollo."
 permalink: /es/how-it-works/
 key: how
-updated: "2027-01-01T17:15:00+00:00"
+updated: "2027-01-01T19:00:00+00:00"
 ---
 
 # Cómo funciona Lightvane
@@ -68,7 +68,7 @@ Los widgets muestran la próxima oportunidad y los días siguientes en tus lugar
 
 ## Cuánto costará
 
-Los primeros 7 días son gratis. Después, Lightvane cuesta **24,99 € al año** o **2,99 € al mes** en los países del euro. En otros sitios el precio es distinto, y la aplicación lo muestra antes de confirmar. En ambos casos lo tienes todo.
+Los primeros 7 días son gratis. Después, Lightvane cuesta **24,99 € al año** o **2,99 € al mes**. El precio varía según el país o la región, y la aplicación muestra el tuyo antes de confirmar. En ambos casos lo tienes todo.
 
 Después de la prueba no hay versión gratuita. Lightvane no tiene publicidad ni vende tus datos, así que las suscripciones pagan los pronósticos, el servidor y el trabajo en la aplicación.
 

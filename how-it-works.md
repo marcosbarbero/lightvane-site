@@ -4,7 +4,7 @@ title: "How to use Lightvane: places, chances and alarms"
 description: "Add your places, choose what you go there for, read the chances and let Lightvane wake you. What it does today, and what is still being built."
 permalink: /how-it-works/
 key: how
-updated: "2027-01-01T17:15:00+00:00"
+updated: "2027-01-01T19:00:00+00:00"
 ---
 
 # How Lightvane works
@@ -67,7 +67,7 @@ Widgets show the next chance and the days ahead for your places, on iPhone and o
 
 ## What it will cost
 
-The first 7 days are free. After that Lightvane costs **€24.99 a year** or **€2.99 a month** in euro countries. Elsewhere the price differs, and the app shows it before you confirm. You get everything either way.
+The first 7 days are free. After that Lightvane costs **€24.99 a year** or **€2.99 a month**. The price varies by country or region, and the app shows yours before you confirm. You get everything either way.
 
 There is no free version after the trial. Lightvane has no ads and doesn’t sell your data, so the subscriptions pay for the forecasts, the server and the work on the app.
 

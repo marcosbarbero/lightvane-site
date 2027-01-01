@@ -5,7 +5,7 @@ title: "So benutzt du Lightvane: Orte, Chancen und Wecker"
 description: "Orte hinzufügen, auswählen, wofür du hinfährst, Chancen lesen und dich wecken lassen. Was Lightvane heute kann und woran noch gebaut wird."
 permalink: /de/how-it-works/
 key: how
-updated: "2027-01-01T17:15:00+00:00"
+updated: "2027-01-01T19:00:00+00:00"
 ---
 
 # So funktioniert Lightvane
@@ -68,7 +68,7 @@ Widgets zeigen die nächste Chance und die kommenden Tage an deinen Orten, auf d
 
 ## Was es kosten wird
 
-Die ersten 7 Tage sind kostenlos. Danach kostet Lightvane in Euroländern **24,99 € im Jahr** oder **2,99 € im Monat**. Anderswo ist der Preis ein anderer, und die App zeigt ihn, bevor du bestätigst. Du bekommst in beiden Fällen alles.
+Die ersten 7 Tage sind kostenlos. Danach kostet Lightvane **24,99 € im Jahr** oder **2,99 € im Monat**. Der Preis variiert je nach Land oder Region; die App zeigt dir deinen, bevor du bestätigst. Du bekommst in beiden Fällen alles.
 
 Nach der Testphase gibt es keine kostenlose Version. Lightvane hat keine Werbung und verkauft deine Daten nicht. Die Abos bezahlen also die Vorhersagen, den Server und die Arbeit an der App.
 

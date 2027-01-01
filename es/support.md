@@ -5,7 +5,7 @@ title: "Ayuda de Lightvane: alarmas, probabilidades y notificaciones"
 description: "Ayuda con Lightvane: por qué sonó o no sonó una alarma, qué significan las probabilidades, notificaciones que no llegan y dónde escribirnos."
 permalink: /es/support/
 key: support
-updated: "2027-01-01T17:15:00+00:00"
+updated: "2027-01-01T19:00:00+00:00"
 ---
 
 # Ayuda de Lightvane
@@ -82,7 +82,7 @@ Puedes mirar con lugares de ejemplo, cuyo tiempo es inventado. Para tus propios 
 
 ### ¿Cuánto cuesta?
 
-Después de la prueba gratuita, 24,99 € al año o 2,99 € al mes en los países del euro. En otros sitios el precio es distinto, y la aplicación lo muestra antes de confirmar.
+Después de la prueba gratuita, 24,99 € al año o 2,99 € al mes. El precio varía según el país o la región, y la aplicación muestra el tuyo antes de confirmar.
 
 ### ¿Cómo cancelo?
 
