@@ -26,3 +26,14 @@ photos:
   nl: Foto’s van Marcos Barbero.
   pt-BR: Fotos de Marcos Barbero.
   zh-Hans: 照片由 Marcos Barbero 拍摄。
+# The link to the how-to page.
+how:
+  en: How it works
+  de: So funktioniert es
+  es: Cómo funciona
+  fr: Comment ça marche
+  it: Come funziona
+  nl: Zo werkt het
+  pt-BR: Como funciona
+  ja: 使い方
+  zh-Hans: 使用方法

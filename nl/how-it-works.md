@@ -1,0 +1,60 @@
+---
+layout: lightvane
+lang: nl
+title: "Lightvane gebruiken: plekken, kansen en wekkers"
+description: "Voeg je plekken toe, kies waarvoor je er komt, lees de kansen en laat je wekken door Lightvane. Wat het nu al doet en waar nog aan wordt gebouwd."
+permalink: /nl/how-it-works/
+key: how
+---
+
+# Zo werkt Lightvane
+
+Lightvane staat nog niet in de appwinkels. Op deze pagina lees je wat het nu al doet. Onderaan staat waar nog aan wordt gebouwd.
+
+## 1. Voeg je plekken toe
+
+Tik op **Mijn locatie gebruiken** of zoek een stad, meer of berg. De eerste zoekresultaten laten al zien wat je er kunt verwachten. Verkeerde plek gekozen? **Ongedaan maken** haalt hem weer weg. Op Android heeft het zoeken de diensten van Google nodig.
+
+## 2. Kies waarvoor je er komt
+
+Alles wat op een plek kan gebeuren, staat eerst aan: mist, gouden wolken, avondrood, heldere nachten, poollicht, sneeuw en onweerslicht, en aan de kust ook getij en golven. Open de plek en zet uit waar je niet voor komt. Wat er niet kan gebeuren, wordt niet aangeboden.
+
+## 3. Lees de kansen
+
+Bovenaan het beginscherm staat de beste kans: waar, wanneer en hoe zeker. Sleep door de uren eronder en zie hoe de temperatuur, de wind en het zicht veranderen. Daaronder heeft elke plek de komende vijf dagen. Een pictogram is een kans, en ‘+2’ betekent dat er die dag nog twee zijn.
+
+Tik op de naam van een plek om te zien waarom er een kans is, hoe laat de zon opkomt en ondergaat en, aan de kust, het getij en de golven.
+
+| Je leest | Het betekent |
+|---|---|
+| Waarschijnlijk | De verwachting is gunstig |
+| Mogelijk | Het kan gebeuren, maar iets kan in de weg zitten. Bij mist staat er ‘ongeveer 4 op 10’, [zo vaak kwam het uit toen we telden]({{ site.baseurl }}/nl/fog-forecast-accuracy/) |
+| Kleine kans | Bij mist ongeveer 3 op 10 |
+| Ik kan de lucht nu niet beoordelen | In de verwachting ontbreken gegevens die nodig zijn. Lightvane gokt niet |
+
+## 4. Laat je wekken
+
+1. Tik op de knop naast de uren. Voor 10:00 uur staat er **Maak me wakker** en gaat er een wekker. Later op de dag staat er **Herinner me** en krijg je een melding.
+2. Geef aan hoelang je erover doet, van 10 minuten tot 4 uur. Lightvane vraagt dat maar één keer per plek.
+3. Ga slapen. In de laatste drie uur voor de wekker kijkt Lightvane nog eens naar de verwachting. Is de kans verkeken, dan blijft het stil. Kan het geen verwachting ophalen, dan gaat de wekker.
+
+Bij een heldere nacht of poollicht zegt het ook hoe hard de windstoten worden en of een licht statief genoeg is.
+
+Op de iPhone werkt de wekker met iOS 26 of nieuwer. Op oudere versies staat er **Waarschuw me** en krijg je een melding, waar je misschien niet wakker van wordt.
+
+## 5. Zet het op je beginscherm
+
+Widgets laten de volgende kans en de komende dagen op je plekken zien, op iPhone en Android. Op de iPhone zijn er ook voor het toegangsscherm. Ze lopen zonder verbinding gewoon met de klok mee. Is de verwachting ouder dan zes uur, dan staat erbij hoe oud.
+
+## Wat je nodig hebt
+
+Een iPhone met iOS 18 of nieuwer, of een telefoon met Android 13 of nieuwer. Geen account. Lightvane spreekt Nederlands, Engels, Duits, Spaans, Frans, Italiaans, Japans, Portugees en Chinees.
+
+## Hier wordt nog aan gebouwd
+
+- **Meldingen** als er een kans is op een van je plekken, zonder dat je een wekker zet
+- **Een kaart**, waarop je ook een gebied kunt tekenen om in de gaten te houden
+- **Een vraag als je ergens voor het eerst komt**: moet Lightvane hier ook op letten?
+- **Je eigen volgorde** in de lijst met plekken
+
+{% include lightvane/get.html %}
