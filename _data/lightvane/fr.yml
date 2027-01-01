@@ -53,7 +53,7 @@ places:
   h2: Tous vos lieux, la meilleure chance d’abord
   body: Le haut de l’écran indique où aller ensuite et à quelle heure y être. En dessous, chaque lieu ajouté montre ses cinq prochains jours.
   more: Faites glisser les heures pour voir changer le ciel, le vent et la visibilité.
-  alt: L’écran d’accueil de Lightvane, en anglais. Une aurore est possible lundi de 21:00 à 02:00 à Reine, au-dessus d’une liste de cinq lieux avec des icônes pour les cinq prochains jours.
+  alt: Maquette de l’écran d’accueil de Lightvane, en anglais. Une aurore est possible lundi de 21:00 à 02:00 à Reine, au-dessus d’une liste de cinq lieux avec des icônes pour les cinq prochains jours.
 wake:
   h2: Un dernier coup d’œil avant de vous réveiller
   body: Touchez « Réveillez-moi » et indiquez votre temps de trajet. Lightvane consulte la prévision la plus récente avant de sonner. Si la chance a disparu, l’alarme reste muette et vous dormez.

@@ -53,7 +53,7 @@ places:
   h2: Todos tus lugares, la mejor oportunidad primero
   body: Arriba en la pantalla ves adónde ir ahora y a qué hora estar allí. Debajo, cada lugar que has añadido muestra sus próximos cinco días.
   more: Desliza por las horas para ver cómo cambian el cielo, el viento y la visibilidad.
-  alt: La pantalla de inicio de Lightvane, en inglés. En Reine es posible una aurora el lunes de 21:00 a 02:00, sobre una lista de cinco lugares con iconos para los próximos cinco días.
+  alt: Boceto de la pantalla de inicio de Lightvane, en inglés. En Reine es posible una aurora el lunes de 21:00 a 02:00, sobre una lista de cinco lugares con iconos para los próximos cinco días.
 wake:
   h2: Vuelve a mirar antes de despertarte
   body: Toca «Despiértame» y di cuánto tardas en llegar. Lightvane consulta el pronóstico más reciente antes de la alarma. Si la oportunidad ha desaparecido, no suena y sigues durmiendo.

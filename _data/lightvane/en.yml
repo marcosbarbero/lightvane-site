@@ -26,7 +26,7 @@ places:
   h2: All your places, best chance first
   body: The top of the screen shows where to go next and when to be there. Below it, every place you added has its next five days.
   more: Drag through the hours to see how the sky, the wind and the visibility change.
-  alt: Lightvane’s home screen. Aurora is possible on Monday from 21:00 to 02:00 at Reine, above a list of five places with icons for the next five days.
+  alt: Design drawing of Lightvane’s home screen. Aurora is possible on Monday from 21:00 to 02:00 at Reine, above a list of five places with icons for the next five days.
 wake:
   h2: It looks again before it wakes you
   body: Tap Wake me and say how long you need to get there. Lightvane checks the newest forecast before the alarm. If the chance is gone, it stays silent and you sleep on.

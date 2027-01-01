@@ -3,3 +3,15 @@ email: support@lightvane.app
 # Empty until the app is in that store. Its link then appears on every page.
 app_store: ""
 google_play: ""
+# Shown under the phone on the home page while the picture is a design drawing. Remove it, and the word
+# in each `places.alt`, once home-en.webp is a real screenshot.
+drawing:
+  en: A design drawing. The finished app may look different.
+  de: Ein Entwurf. Die fertige App kann anders aussehen.
+  es: Un boceto del diseño. La aplicación final puede ser distinta.
+  fr: Une maquette. L’app finale peut être différente.
+  it: Un disegno di progetto. L’app finita può essere diversa.
+  ja: デザイン案です。完成したアプリとは異なる場合があります。
+  nl: Een ontwerptekening. De app kan er straks anders uitzien.
+  pt-BR: Um desenho do projeto. O app final pode ser diferente.
+  zh-Hans: 这是设计图，最终的 App 可能有所不同。

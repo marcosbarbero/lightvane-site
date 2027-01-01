@@ -18,7 +18,10 @@
 </section>
 
 <section class="places">
-  <img class="phone" src="{{ img }}/{{ t.places.image | default: "home-en.webp" }}" alt="{{ t.places.alt }}" width="780" height="1688" loading="lazy">
+  <figure>
+    <img class="phone" src="{{ img }}/{{ t.places.image | default: "home-en.webp" }}" alt="{{ t.places.alt }}" width="780" height="1688" loading="lazy">
+    {% if site.data.lightvane_site.drawing %}<figcaption>{{ site.data.lightvane_site.drawing[lang] }}</figcaption>{% endif %}
+  </figure>
   <div>
     <h2>{{ t.places.h2 }}</h2>
     <p>{{ t.places.body }}</p>
