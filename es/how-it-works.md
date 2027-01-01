@@ -3,7 +3,7 @@ layout: lightvane
 lang: es
 title: "Cómo usar Lightvane: lugares, probabilidades y alarmas"
 description: "Añade tus lugares, elige qué buscas en cada uno, lee las probabilidades y deja que Lightvane te despierte. Lo que hace hoy y lo que aún está en desarrollo."
-updated: "2027-01-01T22:00:00+00:00"
+updated: "2027-01-01T22:30:00+00:00"
 permalink: /es/how-it-works/
 key: how
 ---
@@ -24,17 +24,15 @@ Toca **Usar mi ubicación** o busca una ciudad, un lago o una montaña. Los prim
 
 Todo lo que puede ocurrir en un lugar empieza activado: niebla, nubes doradas, arrebol, noches despejadas, aurora, nieve y luz de tormenta, y en la costa también marea y olas. Abre el lugar, toca **Lo que importa aquí** y desactiva lo que no vas a buscar. Lo que no puede ocurrir allí no se ofrece.
 
-{% include lightvane/screens.html a="add-iphone" b="choose-android" hero=true %}
+{% include lightvane/screens.html a="add" b="choose" hero=true %}
 
 ## 3. Lee las probabilidades
 
 Arriba en la pantalla de inicio está la mejor oportunidad: dónde, cuándo y con qué seguridad. Desliza por las horas de debajo para ver cómo cambian la temperatura, el viento y la visibilidad. Más abajo, cada lugar muestra sus próximos cinco días. Un icono es una oportunidad, y «+2» significa que ese día hay dos más.
 
-{% include lightvane/screens.html a="home-iphone" b="home-android" %}
+{% include lightvane/screens.html a="home" b="place" %}
 
 Toca el nombre de un lugar para abrir su página. Muestra un solo día: qué puede ocurrir, de qué hora a qué hora, con qué seguridad y por qué. También ves a qué hora sale y se pone el sol y, en la costa, la marea y las olas. Toca otro día en la parte de arriba para recorrer la semana.
-
-{% include lightvane/screens.html a="place-iphone" b="place-android" %}
 
 | Lees | Significa |
 |---|---|
@@ -45,13 +43,13 @@ Toca el nombre de un lugar para abrir su página. Muestra un solo día: qué pue
 
 ## 4. Ordena tus lugares
 
-El lugar con la mejor oportunidad va primero. Si prefieres tu propio orden, mantén pulsada un momento una fila en la pantalla de inicio y arrástrala. En **Añadir o quitar lugares** puedes arrastrar el control de la derecha, o tocarlo y usar los botones **Subir** y **Bajar**. Ahí también cambias entre **Primero lo mejor** y **Mi orden**. En ambos casos, Lightvane se abre con la mejor oportunidad.
+El lugar con la mejor oportunidad va primero. Si prefieres tu propio orden, mantén pulsada un momento una fila en la pantalla de inicio y arrástrala. El signo más junto a **Tus lugares** abre **Añadir o quitar lugares**. Ahí puedes arrastrar el control de la derecha, o tocarlo y usar los botones **Subir** y **Bajar**. Ahí también cambias entre **Primero lo mejor** y **Mi orden**. En ambos casos, Lightvane se abre con la mejor oportunidad.
 
-{% include lightvane/screens.html a="order-iphone" b="order-android" %}
+{% include lightvane/screens.html a="order" %}
 
 ## 5. Deja que te despierte
 
-1. Toca el despertador que hay junto a las horas.
+1. Toca el despertador que hay junto a las horas o, en la página de un lugar, junto a una oportunidad.
 2. Di cuánto tardas en llegar, de 10 minutos a 4 horas. Lightvane lo recuerda para cada lugar.
 3. Toca **Despiértame**. Antes de las 10:00 suena como un despertador. Más tarde el botón dice **Recuérdamelo** y recibes una notificación.
 4. Duerme. En las últimas tres horas antes de la alarma, Lightvane vuelve a mirar el pronóstico. Si la oportunidad ha desaparecido, no suena. Si no consigue un pronóstico, suena.

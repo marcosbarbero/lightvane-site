@@ -3,7 +3,7 @@ layout: lightvane
 lang: zh-Hans
 title: "Lightvane 使用方法：地点、可能性与闹钟"
 description: "添加地点，选择想拍什么，看懂可能性，再让 Lightvane 叫醒你。这里介绍它现在能做什么，以及哪些功能还在开发中。"
-updated: "2027-01-01T22:00:00+00:00"
+updated: "2027-01-01T22:30:00+00:00"
 permalink: /zh-hans/how-it-works/
 key: how
 ---
@@ -24,17 +24,15 @@ Lightvane 上架后，打开时会显示示例地点。那里的天气是虚构�
 
 一个地点可能出现的现象，一开始全部打开：雾、金色的云、霞光、晴夜、极光、雪和风暴之光，海边还有潮汐与海浪。打开地点，轻点**这里看重什么**，关掉不打算拍的。那里不可能出现的，不会提供。
 
-{% include lightvane/screens.html a="add-iphone" b="choose-android" hero=true %}
+{% include lightvane/screens.html a="add" b="choose" hero=true %}
 
 ## 3. 看懂可能性
 
 主屏幕顶部是最好的机会：在哪里、什么时候、有多大把握。拖动下方的时间，可以看到气温、风和能见度如何变化。再往下，每个地点都有未来五天的情况。一个图标代表一次机会，“+2”表示当天还有两次。
 
-{% include lightvane/screens.html a="home-iphone" b="home-android" %}
+{% include lightvane/screens.html a="home" b="place" %}
 
 轻点地点名称，打开这个地点的页面。页面每次显示一天：可能出现什么、从几点到几点、有多大把握、为什么。还能看到日出和日落的时间，海边还有潮汐与海浪。轻点上方的另一天，就能查看这一周的其他日子。
-
-{% include lightvane/screens.html a="place-iphone" b="place-android" %}
 
 | 显示 | 意思 |
 |---|---|
@@ -45,13 +43,13 @@ Lightvane 上架后，打开时会显示示例地点。那里的天气是虚构�
 
 ## 4. 排列地点
 
-机会最大的地点排在最前。想按自己的顺序排列，就在主屏幕上按住一行片刻，再拖到想要的位置。在**添加或移除地点**中，可以拖动右侧的手柄，也可以轻点手柄，再用**上移**和**下移**按钮。在那里还能切换**机会最好的在前**和**我的顺序**。无论选哪种，Lightvane 打开时都会先显示最好的机会。
+机会最大的地点排在最前。想按自己的顺序排列，就在主屏幕上按住一行片刻，再拖到想要的位置。轻点**你的地点**旁边的加号，打开**添加或移除地点**。在这里可以拖动右侧的手柄，也可以轻点手柄，再用**上移**和**下移**按钮。在那里还能切换**机会最好的在前**和**我的顺序**。无论选哪种，Lightvane 打开时都会先显示最好的机会。
 
-{% include lightvane/screens.html a="order-iphone" b="order-android" %}
+{% include lightvane/screens.html a="order" %}
 
 ## 5. 让它叫醒你
 
-1. 轻点时间旁边的闹钟图标。
+1. 轻点时间旁边的闹钟图标，或地点页面上某个机会旁边的闹钟图标。
 2. 填上到那里需要多久，从 10 分钟到 4 小时。Lightvane 会为每个地点记住这个时间。
 3. 轻点**叫醒我**。10:00 之前会像闹钟一样响。当天晚些时候，按钮显示**提醒我**，会发送通知。
 4. 安心睡觉。闹钟响之前的三小时内，Lightvane 会再看一次预报。机会没了，它就不响。拿不到预报，它照样会响。

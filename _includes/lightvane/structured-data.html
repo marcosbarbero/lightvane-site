@@ -13,7 +13,7 @@
   {"@type": "WebSite", "@id": {{ web | jsonify }}, "name": "Lightvane", "url": {{ "/" | absolute_url | jsonify }}, "publisher": {"@id": {{ org | jsonify }}}},
   {"@type": "MobileApplication", "@id": {{ "/" | absolute_url | append: "#app" | jsonify }}, "name": "Lightvane", "applicationCategory": "WeatherApplication", "operatingSystem": "iOS 18, Android 13",
    "description": {{ t.description | jsonify }}, "inLanguage": ["en", "de", "es", "fr", "it", "ja", "nl", "pt-BR", "zh-Hans"], "url": {{ canonical | jsonify }}, "image": {{ share | absolute_url | jsonify }},
-   "screenshot": {{ "/assets/lightvane/img/lightvane-home-iphone-960.webp" | absolute_url | jsonify }},
+   "screenshot": {{ "/assets/lightvane/img/lightvane-home-960.webp" | absolute_url | jsonify }},
    {% if s.app_store != "" %}"installUrl": {{ s.app_store | jsonify }}, {% endif -%}
    "author": {{ me }}, "publisher": {"@id": {{ org | jsonify }}}},
   {"@type": "WebPage", "@id": {{ canonical | append: "#webpage" | jsonify }}, "url": {{ canonical | jsonify }}, "name": {{ title | jsonify }}, "inLanguage": {{ lang | jsonify }}, "dateModified": {{ page.updated | jsonify }}, "isPartOf": {"@id": {{ web | jsonify }}}, "about": {"@id": {{ "/" | absolute_url | append: "#app" | jsonify }}},

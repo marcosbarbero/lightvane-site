@@ -1,4 +1,4 @@
-# Real captures of the app, lightvane-<screen>-<phone>-<width>.webp. The weather in them is made up, so the caption says so.
+# The app, drawn by its own code, lightvane-<screen>-<width>.webp. Widgets are captures, with the phone in the name. The weather in them is made up, so the caption says so.
 caption:
   en: The app in English, with an example forecast.
   de: Die App auf Englisch, mit einer Beispielvorhersage.
@@ -10,15 +10,15 @@ caption:
   ja: 英語表示のアプリ。予報は見本です。
   zh-Hans: App 为英文界面，预报仅为示例。
 home:
-  en: 'Lightvane’s home screen: aurora is likely at Reine tomorrow from 16:00, above a list of six places with icons for the next five days'
-  de: 'Startbildschirm von Lightvane: In Reine ist morgen ab 16:00 Uhr Polarlicht wahrscheinlich, darunter sechs Orte mit Symbolen für die nächsten fünf Tage'
-  es: 'Pantalla de inicio de Lightvane: aurora probable en Reine mañana desde las 16:00, sobre una lista de seis lugares con iconos para los próximos cinco días'
-  fr: 'Écran d’accueil de Lightvane : aurore probable à Reine demain dès 16:00, au-dessus d’une liste de six lieux avec des icônes pour les cinq prochains jours'
-  it: 'Schermata iniziale di Lightvane: aurora probabile a Reine domani dalle 16:00, sopra un elenco di sei luoghi con le icone dei prossimi cinque giorni'
-  nl: 'Beginscherm van Lightvane: in Reine is morgen vanaf 16:00 uur poollicht waarschijnlijk, boven een lijst van zes plekken met pictogrammen voor de komende vijf dagen'
-  pt-BR: 'Tela inicial do Lightvane: aurora provável em Reine amanhã a partir das 16:00, acima de uma lista de seis lugares com ícones para os próximos cinco dias'
-  ja: Lightvaneのホーム画面。レーヌで明日16:00からオーロラの可能性が高く、その下に6つの場所と5日間のアイコンが並ぶ
-  zh-Hans: Lightvane 主屏幕：雷讷明天 16:00 起很可能出现极光，下方是六个地点和未来五天的图标
+  en: 'Lightvane’s home screen: aurora is likely at Reine tomorrow from 20:00, above a list of six places with icons for the next five days'
+  de: 'Startbildschirm von Lightvane: In Reine ist morgen ab 20:00 Uhr Polarlicht wahrscheinlich, darunter sechs Orte mit Symbolen für die nächsten fünf Tage'
+  es: 'Pantalla de inicio de Lightvane: aurora probable en Reine mañana desde las 20:00, sobre una lista de seis lugares con iconos para los próximos cinco días'
+  fr: 'Écran d’accueil de Lightvane : aurore probable à Reine demain dès 20:00, au-dessus d’une liste de six lieux avec des icônes pour les cinq prochains jours'
+  it: 'Schermata iniziale di Lightvane: aurora probabile a Reine domani dalle 20:00, sopra un elenco di sei luoghi con le icone dei prossimi cinque giorni'
+  nl: 'Beginscherm van Lightvane: in Reine is morgen vanaf 20:00 uur poollicht waarschijnlijk, boven een lijst van zes plekken met pictogrammen voor de komende vijf dagen'
+  pt-BR: 'Tela inicial do Lightvane: aurora provável em Reine amanhã a partir das 20:00, acima de uma lista de seis lugares com ícones para os próximos cinco dias'
+  ja: Lightvaneのホーム画面。レーヌで明日20:00からオーロラの可能性が高く、その下に6つの場所と5日間のアイコンが並ぶ
+  zh-Hans: Lightvane 主屏幕：雷讷明天 20:00 起很可能出现极光，下方是六个地点和未来五天的图标
 add:
   en: 'Adding a place: a search for Tromsø shows results with the next chance there, above the list of your places'
   de: 'Einen Ort hinzufügen: Die Suche nach Tromsø zeigt Ergebnisse mit der nächsten Chance dort, darunter deine Orte'
@@ -50,15 +50,15 @@ widget:
   ja: 保存した場所の次のチャンスを示すLightvaneのウィジェット
   zh-Hans: Lightvane 小组件，显示已保存地点的下一次机会
 place:
-  en: 'The page of Reine for tomorrow: aurora likely from 16:00 to 08:00, clear night likely from 18:00 to 07:00, then the times of high and low water'
-  de: 'Die Seite von Reine für morgen: Polarlicht wahrscheinlich von 16:00 bis 08:00 Uhr, klare Nacht wahrscheinlich von 18:00 bis 07:00 Uhr, darunter die Zeiten für Hoch- und Niedrigwasser'
-  es: 'La página de Reine para mañana: aurora probable de 16:00 a 08:00, noche despejada probable de 18:00 a 07:00 y debajo las horas de pleamar y bajamar'
-  fr: 'La page de Reine pour demain : aurore probable de 16:00 à 08:00, nuit claire probable de 18:00 à 07:00, puis les heures de pleine et de basse mer'
-  it: 'La pagina di Reine per domani: aurora probabile dalle 16:00 alle 08:00, notte serena probabile dalle 18:00 alle 07:00, poi gli orari di alta e bassa marea'
-  nl: 'De pagina van Reine voor morgen: poollicht waarschijnlijk van 16:00 tot 08:00 uur, heldere nacht waarschijnlijk van 18:00 tot 07:00 uur, daaronder de tijden van hoog en laag water'
-  pt-BR: 'A página de Reine para amanhã: aurora provável das 16:00 às 08:00, noite limpa provável das 18:00 às 07:00 e, abaixo, os horários da maré alta e da maré baixa'
-  ja: レーヌの明日のページ。オーロラは16:00から08:00、澄んだ夜空は18:00から07:00に可能性が高く、その下に満潮と干潮の時刻が並ぶ
-  zh-Hans: 雷讷明天的页面：极光很可能在 16:00 至 08:00 出现，晴夜很可能在 18:00 至 07:00 出现，下方是高潮和低潮的时间
+  en: 'The page of Reine for tomorrow: aurora likely from 20:00 to 06:00, clear night likely from 21:00 to 05:00, then the times of high and low water'
+  de: 'Die Seite von Reine für morgen: Polarlicht wahrscheinlich von 20:00 bis 06:00 Uhr, klare Nacht wahrscheinlich von 21:00 bis 05:00 Uhr, darunter die Zeiten für Hoch- und Niedrigwasser'
+  es: 'La página de Reine para mañana: aurora probable de 20:00 a 06:00, noche despejada probable de 21:00 a 05:00 y debajo las horas de pleamar y bajamar'
+  fr: 'La page de Reine pour demain : aurore probable de 20:00 à 06:00, nuit claire probable de 21:00 à 05:00, puis les heures de pleine et de basse mer'
+  it: 'La pagina di Reine per domani: aurora probabile dalle 20:00 alle 06:00, notte serena probabile dalle 21:00 alle 05:00, poi gli orari di alta e bassa marea'
+  nl: 'De pagina van Reine voor morgen: poollicht waarschijnlijk van 20:00 tot 06:00 uur, heldere nacht waarschijnlijk van 21:00 tot 05:00 uur, daaronder de tijden van hoog en laag water'
+  pt-BR: 'A página de Reine para amanhã: aurora provável das 20:00 às 06:00, noite limpa provável das 21:00 às 05:00 e, abaixo, os horários da maré alta e da maré baixa'
+  ja: レーヌの明日のページ。オーロラは20:00から06:00、澄んだ夜空は21:00から05:00に可能性が高く、その下に満潮と干潮の時刻が並ぶ
+  zh-Hans: 雷讷明天的页面：极光很可能在 20:00 至 06:00 出现，晴夜很可能在 21:00 至 05:00 出现，下方是高潮和低潮的时间
 order:
   en: The list of places with a switch between Best chance first and My order, and a handle at the end of each row
   de: Die Liste der Orte mit einem Umschalter zwischen bester Chance und eigener Reihenfolge und einem Griff am Ende jeder Zeile

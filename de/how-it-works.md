@@ -3,7 +3,7 @@ layout: lightvane
 lang: de
 title: "So benutzt du Lightvane: Orte, Chancen und Wecker"
 description: "Orte hinzufügen, auswählen, wofür du hinfährst, Chancen lesen und dich wecken lassen. Was Lightvane heute kann und woran noch gebaut wird."
-updated: "2027-01-01T22:00:00+00:00"
+updated: "2027-01-01T22:30:00+00:00"
 permalink: /de/how-it-works/
 key: how
 ---
@@ -24,17 +24,15 @@ Tippe auf **Meinen Standort verwenden** oder suche nach einer Stadt, einem See o
 
 Alles, was es an einem Ort geben kann, ist zuerst eingeschaltet: Nebel, goldene Wolken, Dämmerungsrot, klare Nächte, Polarlicht, Schnee und Gewitterlicht, an der Küste auch Gezeiten und Wellen. Öffne den Ort, tippe auf **Was hier zählt** und schalte ab, wofür du nicht kommst. Was es dort nicht geben kann, wird gar nicht angeboten.
 
-{% include lightvane/screens.html a="add-iphone" b="choose-android" hero=true %}
+{% include lightvane/screens.html a="add" b="choose" hero=true %}
 
 ## 3. Lies die Chancen
 
 Oben auf dem Startbildschirm steht die beste Chance: wo, wann und wie sicher sie ist. Zieh darunter durch die Stunden und sieh, wie sich Temperatur, Wind und Sicht ändern. Darunter hat jeder deiner Orte seine nächsten fünf Tage. Ein Symbol steht für eine Chance, und „+2“ heißt, dass es an dem Tag noch zwei weitere gibt.
 
-{% include lightvane/screens.html a="home-iphone" b="home-android" %}
+{% include lightvane/screens.html a="home" b="place" %}
 
 Tippe auf den Namen eines Ortes, um seine Seite zu öffnen. Sie zeigt immer einen Tag: was möglich ist, von wann bis wann, wie sicher es ist und warum. Dazu siehst du, wann die Sonne auf- und untergeht, und an der Küste auch Gezeiten und Wellen. Tippe oben auf einen anderen Tag, um durch die Woche zu gehen.
-
-{% include lightvane/screens.html a="place-iphone" b="place-android" %}
 
 | Du liest | Es bedeutet |
 |---|---|
@@ -45,13 +43,13 @@ Tippe auf den Namen eines Ortes, um seine Seite zu öffnen. Sie zeigt immer eine
 
 ## 4. Ordne deine Orte
 
-Der Ort mit der besten Chance steht zuerst. Wenn dir deine eigene Reihenfolge lieber ist, halte auf dem Startbildschirm eine Zeile kurz gedrückt und zieh sie an ihren Platz. Unter **Orte hinzufügen oder entfernen** kannst du am Griff rechts ziehen oder ihn antippen und die Tasten **Hoch** und **Runter** benutzen. Dort wechselst du auch zwischen **Beste Chance zuerst** und **Meine Reihenfolge**. Lightvane öffnet in beiden Fällen mit der besten Chance.
+Der Ort mit der besten Chance steht zuerst. Wenn dir deine eigene Reihenfolge lieber ist, halte auf dem Startbildschirm eine Zeile kurz gedrückt und zieh sie an ihren Platz. Das Plus neben **Deine Orte** öffnet **Orte hinzufügen oder entfernen**. Dort kannst du am Griff rechts ziehen oder ihn antippen und die Tasten **Hoch** und **Runter** benutzen. Dort wechselst du auch zwischen **Beste Chance zuerst** und **Meine Reihenfolge**. Lightvane öffnet in beiden Fällen mit der besten Chance.
 
-{% include lightvane/screens.html a="order-iphone" b="order-android" %}
+{% include lightvane/screens.html a="order" %}
 
 ## 5. Lass dich wecken
 
-1. Tippe auf den Wecker neben den Stunden.
+1. Tippe auf den Wecker neben den Stunden oder, auf der Seite eines Ortes, neben einer Chance.
 2. Gib an, wie lange du dorthin brauchst, von 10 Minuten bis 4 Stunden. Lightvane merkt sich das für jeden Ort.
 3. Tippe auf **Weck mich**. Vor 10:00 Uhr klingelt es wie ein Wecker. Später am Tag heißt die Taste **Erinnere mich**, und du bekommst eine Mitteilung.
 4. Schlaf. In den letzten drei Stunden vor dem Wecken sieht sich Lightvane die Vorhersage noch einmal an. Ist die Chance weg, bleibt es still. Bekommt es keine Vorhersage, klingelt es.

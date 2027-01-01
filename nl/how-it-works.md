@@ -3,7 +3,7 @@ layout: lightvane
 lang: nl
 title: "Lightvane gebruiken: plekken, kansen en wekkers"
 description: "Voeg je plekken toe, kies waarvoor je er komt, lees de kansen en laat je wekken door Lightvane. Wat het nu al doet en waar nog aan wordt gebouwd."
-updated: "2027-01-01T22:00:00+00:00"
+updated: "2027-01-01T22:30:00+00:00"
 permalink: /nl/how-it-works/
 key: how
 ---
@@ -24,17 +24,15 @@ Tik op **Mijn locatie gebruiken** of zoek een stad, meer of berg. De eerste zoek
 
 Alles wat op een plek kan gebeuren, staat eerst aan: mist, gouden wolken, avondrood, heldere nachten, poollicht, sneeuw en onweerslicht, en aan de kust ook getij en golven. Open de plek, tik op **Wat hier telt** en zet uit waar je niet voor komt. Wat er niet kan gebeuren, wordt niet aangeboden.
 
-{% include lightvane/screens.html a="add-iphone" b="choose-android" hero=true %}
+{% include lightvane/screens.html a="add" b="choose" hero=true %}
 
 ## 3. Lees de kansen
 
 Bovenaan het beginscherm staat de beste kans: waar, wanneer en hoe zeker. Sleep door de uren eronder en zie hoe de temperatuur, de wind en het zicht veranderen. Daaronder heeft elke plek de komende vijf dagen. Een pictogram is een kans, en ‘+2’ betekent dat er die dag nog twee zijn.
 
-{% include lightvane/screens.html a="home-iphone" b="home-android" %}
+{% include lightvane/screens.html a="home" b="place" %}
 
 Tik op de naam van een plek om de pagina ervan te openen. Die toont één dag tegelijk: wat er kan gebeuren, van hoe laat tot hoe laat, hoe zeker het is en waarom. Je ziet er ook hoe laat de zon opkomt en ondergaat en, aan de kust, het getij en de golven. Tik bovenaan op een andere dag om door de week te gaan.
-
-{% include lightvane/screens.html a="place-iphone" b="place-android" %}
 
 | Je leest | Het betekent |
 |---|---|
@@ -45,13 +43,13 @@ Tik op de naam van een plek om de pagina ervan te openen. Die toont één dag te
 
 ## 4. Zet je plekken op volgorde
 
-De plek met de beste kans staat bovenaan. Heb je liever je eigen volgorde, houd dan op het beginscherm een rij even vast en sleep hem naar zijn plaats. Onder **Plekken toevoegen of weghalen** kun je aan de greep rechts slepen, of erop tikken en de knoppen **Omhoog** en **Omlaag** gebruiken. Daar wissel je ook tussen **Beste kans eerst** en **Mijn volgorde**. In beide gevallen opent Lightvane met de beste kans.
+De plek met de beste kans staat bovenaan. Heb je liever je eigen volgorde, houd dan op het beginscherm een rij even vast en sleep hem naar zijn plaats. De plus naast **Jouw plekken** opent **Plekken toevoegen of weghalen**. Daar kun je aan de greep rechts slepen, of erop tikken en de knoppen **Omhoog** en **Omlaag** gebruiken. Daar wissel je ook tussen **Beste kans eerst** en **Mijn volgorde**. In beide gevallen opent Lightvane met de beste kans.
 
-{% include lightvane/screens.html a="order-iphone" b="order-android" %}
+{% include lightvane/screens.html a="order" %}
 
 ## 5. Laat je wekken
 
-1. Tik op de wekker naast de uren.
+1. Tik op de wekker naast de uren of, op de pagina van een plek, naast een kans.
 2. Geef aan hoelang je erover doet, van 10 minuten tot 4 uur. Lightvane onthoudt dat per plek.
 3. Tik op **Maak me wakker**. Voor 10:00 uur gaat er een wekker. Later op de dag staat er **Herinner me** op de knop en krijg je een melding.
 4. Ga slapen. In de laatste drie uur voor de wekker kijkt Lightvane nog eens naar de verwachting. Is de kans verkeken, dan blijft het stil. Kan het geen verwachting ophalen, dan gaat de wekker.

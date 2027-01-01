@@ -2,7 +2,7 @@
 layout: lightvane
 title: "How to use Lightvane: places, chances and alarms"
 description: "Add your places, choose what you go there for, read the chances and let Lightvane wake you. What it does today, and what is still being built."
-updated: "2027-01-01T22:00:00+00:00"
+updated: "2027-01-01T22:30:00+00:00"
 permalink: /how-it-works/
 key: how
 ---
@@ -23,17 +23,15 @@ Tap **Use my location**, or search for a town, a lake or a mountain. The first s
 
 Everything that can happen at a place starts switched on: fog, golden clouds, afterglow, clear nights, aurora, snow and storm light, and tide and waves on the coast. Open the place, tap **What matters here** and switch off what you don’t come for. What can’t happen there isn’t offered.
 
-{% include lightvane/screens.html a="add-iphone" b="choose-android" hero=true %}
+{% include lightvane/screens.html a="add" b="choose" hero=true %}
 
 ## 3. Read the chances
 
 The top of the home screen shows the best chance: where, when and how sure it is. Drag through the hours below it to see the temperature, the wind and the visibility change. Under that, each of your places has its next five days. An icon stands for a chance, and “+2” means there are two more that day.
 
-{% include lightvane/screens.html a="home-iphone" b="home-android" %}
+{% include lightvane/screens.html a="home" b="place" %}
 
 Tap the name of a place to open its page. It shows one day at a time: what can happen, from when to when, how sure it is and why. You also see when the sun rises and sets, and the tide and waves on the coast. Tap another day at the top to go through the week.
-
-{% include lightvane/screens.html a="place-iphone" b="place-android" %}
 
 | You read | It means |
 |---|---|
@@ -44,13 +42,13 @@ Tap the name of a place to open its page. It shows one day at a time: what can h
 
 ## 4. Put your places in order
 
-The place with the best chance comes first. If you prefer your own order, hold a row on the home screen for a moment and drag it. Under **Add or remove places** you can drag the handle on the right, or tap it and use the **Up** and **Down** buttons. There you also switch between **Best chance first** and **My order**. Either way, Lightvane opens with the best chance.
+The place with the best chance comes first. If you prefer your own order, hold a row on the home screen for a moment and drag it. Tap the plus beside **Your places** to open **Add or remove places**. There you can drag the handle on the right, or tap it and use the **Up** and **Down** buttons. There you also switch between **Best chance first** and **My order**. Either way, Lightvane opens with the best chance.
 
-{% include lightvane/screens.html a="order-iphone" b="order-android" %}
+{% include lightvane/screens.html a="order" %}
 
 ## 5. Let it wake you
 
-1. Tap the alarm clock beside the hours.
+1. Tap the alarm clock beside the hours, or beside a chance on the page of a place.
 2. Say how long you need to get there, from 10 minutes to 4 hours. Lightvane remembers it for each place.
 3. Tap **Wake me**. Before 10:00 it rings like an alarm clock. Later in the day the button says **Remind me**, and you get a notification.
 4. Sleep. In the last three hours before the alarm, Lightvane looks at the forecast again. If the chance is gone, it stays silent. If it can’t get a forecast, it rings.
