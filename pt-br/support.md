@@ -9,7 +9,7 @@ key: support
 
 # Ajuda do Lightvane
 
-Escreva para **[{{ site.data.lightvane_site.email }}](mailto:{{ site.data.lightvane_site.email }})**. Faço o Lightvane sozinho, então quem responde sou eu.
+Escreva para **[{{ site.data.lightvane_site.email }}](mailto:{{ site.data.lightvane_site.email }})**. O Lightvane é feito por uma pessoa só, então quem responde sou eu.
 
 Ajuda se você contar:
 

@@ -10,7 +10,7 @@ guide: true
 
 # Puis-je voir une aurore cette nuit ?
 
-Oui, si trois choses sont réunies : une activité assez forte pour atteindre votre latitude, un ciel sombre et peu de nuages. S’il en manque une, il n’y a rien à voir, aussi excitantes que soient les nouvelles.
+Oui, si trois choses sont réunies : une activité assez forte pour atteindre votre latitude, un ciel sombre et peu de nuages. S’il en manque une, il n’y a rien à voir, aussi enthousiasmantes que soient les nouvelles.
 
 ## 1. Quel Kp faut-il pour votre lieu ?
 

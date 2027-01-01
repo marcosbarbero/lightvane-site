@@ -33,7 +33,7 @@ Vorhersagen rechnen mit Mittelwerten für Quadrate, die oft mehrere Kilometer br
 
 ## Was Lightvane macht
 
-Lightvane betrachtet an jedem deiner Orte die Stunden um Sonnenaufgang und Sonnenuntergang, denn Nebel mitten in der Nacht ergibt kein Bild. Eine Stunde zählt, wenn die Vorhersage selbst Nebel meldet oder wenn die Sicht in ruhiger, gesättigter Luft ohne Regen unter 3 Kilometer sinkt. Dann nennt es dir die Chance in Zehnteln und kann dich so wecken, dass du rechtzeitig dort bist. Vor dem Wecken prüft es die neueste Vorhersage und bleibt still, wenn die Chance weg ist.
+Lightvane betrachtet an jedem deiner Orte die Stunden um Sonnenaufgang und Sonnenuntergang, denn Nebel mitten in der Nacht ergibt kein Bild. Eine Stunde zählt, wenn die Vorhersage selbst Nebel meldet oder wenn die Sicht in ruhiger, gesättigter Luft ohne Regen unter 3 Kilometer sinkt. Dann sagt es dir, in wie vielen von zehn Fällen er kommt, und kann dich so wecken, dass du rechtzeitig dort bist. Vor dem Wecken prüft es die neueste Vorhersage und bleibt still, wenn die Chance weg ist.
 
 {% include lightvane/get.html %}
 

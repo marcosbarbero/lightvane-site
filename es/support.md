@@ -2,14 +2,14 @@
 layout: lightvane
 lang: es
 title: "Ayuda de Lightvane: alarmas, probabilidades y notificaciones"
-description: "Ayuda con Lightvane: por qué sonó o no sonó una alarma, qué significan las probabilidades, notificaciones que no llegan y cómo escribir al desarrollador."
+description: "Ayuda con Lightvane: por qué sonó o no sonó una alarma, qué significan las probabilidades, notificaciones que no llegan y dónde escribirnos."
 permalink: /es/support/
 key: support
 ---
 
 # Ayuda de Lightvane
 
-Escribe a **[{{ site.data.lightvane_site.email }}](mailto:{{ site.data.lightvane_site.email }})**. Hago Lightvane yo solo, así que quien responde soy yo.
+Escribe a **[{{ site.data.lightvane_site.email }}](mailto:{{ site.data.lightvane_site.email }})**. Lightvane lo hace una sola persona, así que quien responde soy yo.
 
 Me ayuda que me digas:
 

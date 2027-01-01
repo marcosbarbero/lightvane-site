@@ -2,14 +2,14 @@
 layout: lightvane
 lang: it
 title: "Assistenza Lightvane: sveglie, probabilità e notifiche"
-description: "Assistenza per Lightvane: perché una sveglia ha suonato o no, che cosa significano le probabilità, notifiche che mancano e come scrivere allo sviluppatore."
+description: "Assistenza per Lightvane: perché una sveglia ha suonato o no, che cosa significano le probabilità, notifiche che mancano e dove scriverci."
 permalink: /it/support/
 key: support
 ---
 
 # Assistenza Lightvane
 
-Scrivi a **[{{ site.data.lightvane_site.email }}](mailto:{{ site.data.lightvane_site.email }})**. Sviluppo Lightvane da solo, quindi a rispondere sono io.
+Scrivi a **[{{ site.data.lightvane_site.email }}](mailto:{{ site.data.lightvane_site.email }})**. Lightvane è fatta da una sola persona, quindi a rispondere sono io.
 
 Mi aiuta sapere:
 

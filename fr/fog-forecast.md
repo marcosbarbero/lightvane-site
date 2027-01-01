@@ -2,7 +2,7 @@
 layout: lightvane
 lang: fr
 title: "Y aura-t-il du brouillard demain matin ? Les signes"
-description: "Du brouillard demain matin ? Vérifiez quatre points la veille : nuit claire, presque pas de vent, air humide, terrain bas. Et la confiance à accorder à la prévision."
+description: "Du brouillard demain matin ? Quatre points à vérifier la veille : nuit claire, vent presque nul, air humide, terrain bas. Et la fiabilité de la prévision."
 permalink: /fr/fog-forecast/
 key: fog
 guide: true

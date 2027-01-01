@@ -2,7 +2,7 @@ name: Français
 path: /fr/
 og_locale: fr_FR
 title: 'Lightvane : brouillard, couchers de soleil et aurores en photo'
-description: Lightvane surveille vos lieux de photo et vous dit jusqu’à cinq jours à l’avance quand le brouillard, des nuages dorés, une nuit claire ou une aurore valent le déplacement.
+description: Lightvane surveille vos lieux de photo et vous dit jusqu’à cinq jours avant si brouillard, nuages dorés, nuit claire ou aurore valent le déplacement.
 nav:
   support: Aide
   privacy: Confidentialité

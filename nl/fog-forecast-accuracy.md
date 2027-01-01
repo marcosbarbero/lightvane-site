@@ -2,7 +2,7 @@
 layout: lightvane
 lang: nl
 title: "Hoe vaak klopt een mistverwachting? We gingen het na"
-description: "We vergeleken mistverwachtingen met meldingen van 26 luchthavens, oktober tot en met december 2026. Gaf de verwachting mist, dan kwam die ongeveer 4 op de 10 keer."
+description: "We vergeleken mistverwachtingen met meldingen van 26 luchthavens, oktober tot december 2026. Werd er mist verwacht, dan kwam die ongeveer 4 op de 10 keer."
 permalink: /nl/fog-forecast-accuracy/
 key: accuracy
 guide: true

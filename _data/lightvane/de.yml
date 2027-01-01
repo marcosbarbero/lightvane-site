@@ -19,7 +19,7 @@ conditions:
   items:
   - name: Nebel
     color: '#9FC3E6'
-    body: Dunst über Wasser und Talböden, mit der Chance in Zehnteln.
+    body: Dunst über Wasser und Talböden, und in wie vielen von zehn Fällen er kommt.
     icon: M7 11a5 5 0 0 1 9.7-1.5A3.7 3.7 0 1 1 17.5 14H7.5M3 14h1M6 17.5h13M3 21h11
   - name: Goldene Wolken
     color: '#F2B65A'

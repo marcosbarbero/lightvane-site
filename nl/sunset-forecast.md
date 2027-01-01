@@ -28,7 +28,7 @@ Kijk daarna richting de zon. Het licht komt van ver voorbij je horizon, dus een 
 
 **Gouden wolken** zie je als de zon nog net boven de horizon staat. Het licht raakt de wolken van opzij, en de kleuren zijn geel en oranje.
 
-**Avondrood** komt als de zon weg is. Hij verlicht de wolken nu van onderen, en het rood is op zijn diepst. Veel mensen hebben dan al ingepakt. Blijf na zonsondergang nog minstens 20 minuten staan. In de ochtend gaat het andersom: dan komt het rood vóór de zon.
+**Avondrood** komt als de zon weg is. Hij verlicht de wolken nu van onderen, en het rood is op zijn diepst. Veel mensen hebben dan al ingepakt. Blijf na zonsondergang nog minstens 20 minuten staan.
 
 Een avond kan het een hebben zonder het ander. Een fletse zonsondergang is dus nog niet het einde.
 

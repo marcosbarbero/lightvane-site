@@ -11,7 +11,7 @@ key: privacy
 
 **Última actualización:** 1 de enero de 2027
 
-Lightvane es una aplicación para iPhone y Android de Marcos Barbero, desarrollador independiente con sede en los Países Bajos y responsable de los datos que se describen aquí. Preguntas y solicitudes: **[{{ site.data.lightvane_site.email }}](mailto:{{ site.data.lightvane_site.email }})**.
+Lightvane es una aplicación para iPhone y Android que Marcos Barbero desarrolla de forma independiente en los Países Bajos. Marcos Barbero es responsable de los datos que se describen aquí. Preguntas y solicitudes: **[{{ site.data.lightvane_site.email }}](mailto:{{ site.data.lightvane_site.email }})**.
 
 ## En pocas palabras
 

@@ -71,3 +71,10 @@ footer a{display:inline-block;padding:.35rem 0}
 
 @media (max-width:60rem){.conditions,.places,.plain{grid-template-columns:minmax(0,1fr)}.places{justify-items:center}.phone{max-width:20rem}}
 @media (max-width:44rem){.doc .stack,.doc .stack tbody,.doc .stack tr,.doc .stack td{display:block}.doc .stack thead{display:none}.doc .stack tr{padding:1rem 0;border-bottom:1px solid var(--line)}.doc .stack td{border:0;padding:0 0 .4rem}.doc .stack td:first-child{font-weight:700}.doc th,.doc td{padding-right:.8rem}.hero{grid-template-columns:minmax(0,1fr);min-height:0;padding-top:6.5rem}.hero>div{padding-bottom:0}.rooster{width:78%;justify-self:end;margin-right:calc(var(--edge)*-1)}.conditions ul,.guides ul{grid-template-columns:minmax(0,1fr);gap:1.75rem}}
+/* Long words on small phones: German compounds hyphenate, Japanese breaks between phrases. */
+h1,h2{hyphens:auto;hyphenate-limit-chars:14 6 6;overflow-wrap:break-word}
+.bar{flex-wrap:wrap}
+.bar nav a{white-space:nowrap}
+@media (max-width:26rem){:lang(ja) .bar nav{font-size:.875rem;gap:.75rem}}
+:lang(ja) h1{word-break:keep-all;overflow-wrap:anywhere}
+:lang(ja) .doc h1,:lang(ja) h2{word-break:auto-phrase}

@@ -2,7 +2,7 @@
 layout: lightvane
 lang: pt-BR
 title: "A previsão de neblina acerta quantas vezes? Conferimos"
-description: "Comparamos previsões de neblina com os registros de 26 aeroportos, de outubro a dezembro de 2026. Quando a previsão dizia neblina, ela veio cerca de 4 vezes em 10."
+description: "Comparamos previsões de neblina com os registros de 26 aeroportos, de outubro a dezembro de 2026. Quando prevista, a neblina veio cerca de 4 vezes em 10."
 permalink: /pt-br/fog-forecast-accuracy/
 key: accuracy
 guide: true
@@ -36,7 +36,7 @@ Também depende do lugar. Em Fresno, na Califórnia, a neblina veio em 13 das 18
 
 - Um aeroporto é plano e aberto. O seu vale ou lago pode se sair melhor ou pior.
 - As previsões tinham no máximo um dia. Com três ou quatro dias de antecedência, espere menos.
-- Foi um único outono do hemisfério norte. Outra estação pode ser diferente.
+- Foi um único outono. Outra estação pode ser diferente.
 - Escolhemos os limites da névoa com esses mesmos registros, então o resultado talvez nos favoreça um pouco.
 
 Quando tivermos mais manhãs, vamos contar de novo e mudar os números aqui e no app. As outras condições, como a [cor do pôr do sol]({{ site.baseurl }}/pt-br/sunset-forecast/) e a [aurora]({{ site.baseurl }}/pt-br/aurora-forecast/), só terão um número quando alguém também as tiver contado.

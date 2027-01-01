@@ -2,14 +2,14 @@
 layout: lightvane
 lang: fr
 title: "Aide Lightvane : alarmes, chances et notifications"
-description: "De l’aide pour Lightvane : pourquoi une alarme a sonné ou non, ce que veulent dire les chances, les notifications absentes, et comment écrire au développeur."
+description: "De l’aide pour Lightvane : pourquoi une alarme a sonné ou non, ce que veulent dire les chances, les notifications absentes, et où nous écrire."
 permalink: /fr/support/
 key: support
 ---
 
 # Aide Lightvane
 
-Écrivez à **[{{ site.data.lightvane_site.email }}](mailto:{{ site.data.lightvane_site.email }})**. Je développe Lightvane seul, c’est donc moi qui réponds.
+Écrivez à **[{{ site.data.lightvane_site.email }}](mailto:{{ site.data.lightvane_site.email }})**. Lightvane est l’œuvre d’une seule personne, c’est donc moi qui réponds.
 
 Pour m’aider, indiquez :
 
@@ -29,7 +29,7 @@ Soit la prévision y croyait encore, soit votre téléphone n’a pas pu en obte
 
 ### Puis-je m’en servir pour me lever et aller travailler ?
 
-Non, s’il vous plaît. Elle est faite pour se taire quand le ciel n’en vaut pas la peine.
+Mieux vaut éviter. Elle est faite pour se taire quand le ciel n’en vaut pas la peine.
 
 ### Pourquoi une notification plutôt qu’une alarme ?
 

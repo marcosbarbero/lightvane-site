@@ -2,7 +2,7 @@
 layout: lightvane
 lang: de
 title: "Hilfe zu Lightvane: Wecker, Chancen und Mitteilungen"
-description: "Hilfe zu Lightvane: warum ein Wecker klingelte oder still blieb, was die Chancen bedeuten, fehlende Mitteilungen, und wie du den Entwickler erreichst."
+description: "Hilfe zu Lightvane: warum ein Wecker klingelte oder still blieb, was die Chancen bedeuten, fehlende Mitteilungen, und wohin du schreiben kannst."
 permalink: /de/support/
 key: support
 ---

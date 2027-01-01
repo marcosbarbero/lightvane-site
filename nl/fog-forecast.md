@@ -2,7 +2,7 @@
 layout: lightvane
 lang: nl
 title: "Is er morgenochtend mist? Zo zie je het aankomen"
-description: "Morgenochtend mist? Kijk de avond ervoor vier dingen na: een heldere nacht, amper wind, vochtige lucht en laag terrein. En hoe ver je de verwachting vertrouwt."
+description: "Morgenochtend mist? Check de avond ervoor: een heldere nacht, amper wind, vochtige lucht en laag terrein. En hoe betrouwbaar de verwachting is."
 permalink: /nl/fog-forecast/
 key: fog
 guide: true
