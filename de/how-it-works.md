@@ -3,7 +3,7 @@ layout: lightvane
 lang: de
 title: "So benutzt du Lightvane: Orte, Chancen und Wecker"
 description: "Orte hinzufügen, auswählen, wofür du hinfährst, Chancen lesen und dich wecken lassen. Was Lightvane heute kann und woran noch gebaut wird."
-updated: "2027-01-01T21:45:00+00:00"
+updated: "2027-01-01T23:38:00+00:00"
 permalink: /de/how-it-works/
 key: how
 ---
@@ -18,7 +18,7 @@ Wenn Lightvane in die Stores kommt, öffnet es mit Beispielorten. Ihr Wetter ist
 
 ## 1. Füge deine Orte hinzu
 
-Tippe auf **Meinen Standort verwenden** oder suche nach einer Stadt, einem See oder einem Berg. Die ersten Suchergebnisse zeigen schon, was dort zu erwarten ist. Den falschen Ort erwischt? **Rückgängig** nimmt ihn wieder weg. Unter Android braucht die Suche die Google-Dienste.
+Tippe auf **Meinen Standort verwenden** oder suche nach einer Stadt, einem See oder einem Berg. Der Ort steht sofort in deiner Liste. Den falschen erwischt? **Rückgängig** nimmt ihn wieder weg. Später öffnet das Plus neben **Deine Orte** die Suche nach dem nächsten. Unter Android braucht die Suche die Google-Dienste.
 
 ## 2. Wähle, wofür du hinfährst
 
@@ -41,9 +41,13 @@ Tippe auf den Namen eines Ortes, um seine Seite zu öffnen. Sie zeigt immer eine
 | Geringe Chance | Bei Nebel etwa 3 von 10 |
 | Ich kann den Himmel gerade nicht beurteilen | In der Vorhersage fehlen Werte, die nötig sind. Geraten wird nicht |
 
-## 4. Ordne deine Orte
+Die **Karte** zeigt, wo deine Orte liegen. Tippe auf einen, um zu sehen, was dort kommt.
 
-Der Ort mit der besten Chance steht zuerst. Wenn dir deine eigene Reihenfolge lieber ist, halte auf dem Startbildschirm eine Zeile kurz gedrückt und zieh sie an ihren Platz. Das Plus neben **Deine Orte** öffnet **Orte hinzufügen oder entfernen**. Dort kannst du am Griff rechts ziehen oder ihn antippen und die Tasten **Hoch** und **Runter** benutzen. Dort wechselst du auch zwischen **Beste Chance zuerst** und **Meine Reihenfolge**. Lightvane öffnet in beiden Fällen mit der besten Chance.
+## 4. Sortiere und entferne Orte
+
+Der Ort mit der besten Chance steht zuerst. Wenn du das ändern möchtest, tippe unter **Deine Orte** auf **Beste Chance zuerst**. Jetzt kannst du einen Ort am Griff verschieben oder den Griff antippen und die Tasten **Hoch** und **Runter** benutzen. So entsteht **Meine Reihenfolge**. Du kannst jederzeit zurückwechseln, und Lightvane merkt sich deine Reihenfolge. Das Minus entfernt einen Ort, fragt aber vorher nach. Tippe auf **Fertig**, wenn alles passt.
+
+Es geht auch ohne diesen Schritt: Halte auf dem Startbildschirm eine Zeile kurz gedrückt und zieh sie an ihren Platz. Lightvane öffnet in beiden Fällen mit der besten Chance.
 
 {% include lightvane/screens.html a="order" %}
 
@@ -80,7 +84,7 @@ Ein iPhone mit iOS 18 oder neuer oder ein Telefon mit Android 13 oder neuer. Kei
 
 ## Daran wird noch gebaut
 
-- **Eine Karte**, auf der du auch ein Gebiet zum Beobachten einzeichnen kannst
+- **Eine Fläche auf der Karte einzeichnen**, die Lightvane als Ganzes beobachtet
 - **Eine Frage, wenn du an einem neuen Ort ankommst**: Soll Lightvane auch hier aufpassen?
 
 {% include lightvane/get.html %}

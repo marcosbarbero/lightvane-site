@@ -5,7 +5,7 @@ title: "Hilfe zu Lightvane: Wecker, Chancen und Mitteilungen"
 description: "Hilfe zu Lightvane: warum ein Wecker klingelte oder still blieb, was die Chancen bedeuten, fehlende Mitteilungen, und wohin du schreiben kannst."
 permalink: /de/support/
 key: support
-updated: "2027-01-01T19:00:00+00:00"
+updated: "2027-01-01T23:38:00+00:00"
 ---
 
 # Hilfe zu Lightvane
@@ -62,11 +62,13 @@ Prüfe zuerst deine Verbindung. Wenn andere Apps funktionieren, ist der Vorhersa
 
 ### Wie füge ich einen hinzu oder entferne ihn?
 
-Tippe auf dem Startbildschirm auf **Orte hinzufügen oder entfernen** und suche nach einer Stadt, einem See oder einem Berg, oder nimm deinen jetzigen Standort. Unter Android braucht die Suche die Google-Dienste.
+Tippe auf dem Startbildschirm auf das Plus neben **Deine Orte** und suche nach einer Stadt, einem See oder einem Berg, oder nimm deinen jetzigen Standort. Unter Android braucht die Suche die Google-Dienste.
+
+Um einen Ort zu entfernen, tippe unter **Deine Orte** auf **Beste Chance zuerst** oder **Meine Reihenfolge** und dann auf das Minus neben dem Ort. Ein Ort bleibt immer.
 
 ### Verfolgt Lightvane meinen Standort?
 
-Nein. Es fragt deinen ungefähren Standort nur ab, wenn du auf **Meinen Standort verwenden** tippst.
+Nein. Es fragt deinen ungefähren Standort nur ab, wenn du auf **Meinen Standort verwenden** tippst oder auf die Taste der Karte, die zeigt, wo du bist.
 
 ## Mitteilungen
 

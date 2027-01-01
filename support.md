@@ -4,7 +4,7 @@ title: "Lightvane support: alarms, odds and notifications"
 description: Get help with Lightvane. Why an alarm rang or stayed silent, what the odds mean, missing notifications, and how to reach the developer by email.
 permalink: /support/
 key: support
-updated: "2027-01-01T19:00:00+00:00"
+updated: "2027-01-01T23:38:00+00:00"
 ---
 
 # Lightvane support
@@ -61,11 +61,13 @@ Check your connection first. If other apps work, the forecast service may be dow
 
 ### How do I add or remove one?
 
-Tap **Add or remove places** on the home screen, then search for a town, lake or mountain, or use where you are now. On Android the search needs Google's services.
+Tap the plus beside **Your places** on the home screen, then search for a town, lake or mountain, or use where you are now. On Android the search needs Google's services.
+
+To remove a place, tap **Best chance first** or **My order** below **Your places**, then the minus beside the place. One place always stays.
 
 ### Does Lightvane follow my location?
 
-No. It looks up your approximate location only when you tap **Use my location**.
+No. It looks up your approximate location only when you tap **Use my location** or the button on the map that shows where you are.
 
 ## Notifications
 

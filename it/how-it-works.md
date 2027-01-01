@@ -3,7 +3,7 @@ layout: lightvane
 lang: it
 title: "Come usare Lightvane: luoghi, probabilità e sveglie"
 description: "Aggiungi i tuoi luoghi, scegli che cosa cerchi, leggi le probabilità e fatti svegliare da Lightvane. Che cosa fa oggi e che cosa è ancora in lavorazione."
-updated: "2027-01-01T21:45:00+00:00"
+updated: "2027-01-01T23:38:00+00:00"
 permalink: /it/how-it-works/
 key: how
 ---
@@ -18,7 +18,7 @@ Quando Lightvane arriverà negli store, si aprirà con luoghi di esempio. Il lor
 
 ## 1. Aggiungi i tuoi luoghi
 
-Tocca **Usa la mia posizione** oppure cerca una città, un lago o una montagna. I primi risultati mostrano già che cosa aspettarsi lì. Hai scelto il luogo sbagliato? **Annulla** lo toglie. Su Android la ricerca richiede i servizi Google.
+Tocca **Usa la mia posizione** oppure cerca una città, un lago o una montagna. Il luogo è subito nella tua lista. Hai scelto quello sbagliato? **Annulla** lo toglie. Più avanti, il più accanto a **I tuoi luoghi** apre la ricerca per aggiungerne un altro. Su Android la ricerca richiede i servizi Google.
 
 ## 2. Scegli che cosa cerchi lì
 
@@ -41,9 +41,13 @@ Tocca il nome di un luogo per aprire la sua pagina. Mostra un giorno alla volta:
 | Poco probabile | Per la nebbia, circa 3 su 10 |
 | Ora non riesco a valutare il cielo | Alla previsione mancano i dati che servono. Lightvane non tira a indovinare |
 
-## 4. Metti in ordine i tuoi luoghi
+La **Mappa** mostra dove sono i tuoi luoghi. Toccane uno per vedere che cosa è in arrivo lì.
 
-Il luogo con l’occasione migliore viene per primo. Se preferisci un ordine tuo, tieni premuta per un attimo una riga nella schermata iniziale e trascinala. Il più accanto a **I tuoi luoghi** apre **Aggiungi o togli luoghi**. Lì puoi trascinare la maniglia a destra, oppure toccarla e usare i pulsanti **Su** e **Giù**. Lì passi anche da **Prima il meglio** a **Il mio ordine**. In entrambi i casi Lightvane si apre con l’occasione migliore.
+## 4. Ordina e rimuovi luoghi
+
+Il luogo con l’occasione migliore viene per primo. Per cambiare, tocca **Prima il meglio** sotto **I tuoi luoghi**. Ora puoi trascinare un luogo per la maniglia, oppure toccare la maniglia e usare i pulsanti **Su** e **Giù**. Così passi a **Il mio ordine**. Puoi tornare indietro quando vuoi, e Lightvane ricorda il tuo ordine. Il meno rimuove un luogo, ma prima ti chiede conferma. Tocca **Fine** quando hai finito.
+
+Puoi anche farne a meno: tieni premuta per un attimo una riga nella schermata iniziale e trascinala. In entrambi i casi Lightvane si apre con l’occasione migliore.
 
 {% include lightvane/screens.html a="order" %}
 
@@ -80,7 +84,7 @@ Un iPhone con iOS 18 o successivo, oppure un telefono con Android 13 o successiv
 
 ## Ancora in lavorazione
 
-- **Una mappa**, su cui potrai anche disegnare una zona da tenere d’occhio
+- **Disegnare una zona sulla mappa**, che Lightvane terrà d’occhio per intero
 - **Una domanda quando arrivi in un posto nuovo**: Lightvane deve tenere d’occhio anche questo?
 
 {% include lightvane/get.html %}

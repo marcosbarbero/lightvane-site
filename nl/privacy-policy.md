@@ -3,7 +3,7 @@ layout: lightvane
 lang: nl
 title: "Privacybeleid van Lightvane"
 description: "Wat Lightvane op je telefoon bewaart, wat het verstuurt voor een verwachting, wat de server voor meldingen bewaart en hoe je dat verwijdert."
-updated: "2027-01-01T21:55:00+00:00"
+updated: "2027-01-01T23:38:00+00:00"
 permalink: /nl/privacy-policy/
 key: privacy
 ---
@@ -30,7 +30,7 @@ Verwijder je de app, dan is dit ook weg. Maak je een reservekopie van je telefoo
 
 ## Je locatie
 
-Lightvane vraagt je globale locatie alleen als je op **Mijn locatie gebruiken** tikt, en alleen terwijl je de app gebruikt. Het wordt een van je plekken. Lightvane volgt je niet.
+Lightvane vraagt je globale locatie alleen als je op **Mijn locatie gebruiken** tikt of op de knop van de kaart die laat zien waar je bent, en alleen terwijl je de app gebruikt. Met **Mijn locatie gebruiken** wordt het een van je plekken. De kaart laat hem alleen zien. Lightvane volgt je niet.
 
 Om de naam van die plek te vinden en andere te zoeken, gebruikt de app de dienst van je telefoon: die van Apple op de iPhone, die van Google op Android. Apple of Google krijgt dan de coördinaten of de woorden die je typt. Onze server krijgt nooit wat je typt.
 
@@ -66,11 +66,9 @@ In reservekopieën van de database kan het nog ongeveer twee weken langer staan.
 
 Het bericht dat op je telefoon aankomt, bevat de omstandigheid, het tijdstip en het willekeurige nummer van de plek. Je telefoon voegt de naam toe.
 
-## De kaart, die nog komt
+## De kaart
 
-Lightvane heeft nog geen kaart. We werken eraan, en dit gaat die versturen zodra hij er is.
-
-Telkens als de app de kaart laat zien, haalt je telefoon de stukken rechtstreeks op bij twee diensten: de kaart zelf bij OpenFreeMap, met gegevens van OpenStreetMap, en de bergen uit de Terrain Tiles van Mapzen, die bij Amazon Web Services staan. Beide zien dan je IP-adres en welk deel van de kaart open is. Dat kan de omgeving van je plekken zijn. De plekken zelf en hun namen krijgen ze niet. Deze stukken lopen niet via onze server.
+Telkens als de app de kaart laat zien, haalt je telefoon de stukken rechtstreeks op bij twee diensten: de kaart zelf bij OpenFreeMap, met gegevens van OpenStreetMap, en de bergen uit de Terrain Tiles van Mapzen, die bij Amazon Web Services staan. Beide zien dan je IP-adres en welk deel van de kaart open is. Dat kan de omgeving van je plekken zijn, of die van jou. De plekken zelf en hun namen krijgen ze niet. Deze stukken lopen niet via onze server.
 
 Meer hierover staat in het privacybeleid van [OpenFreeMap](https://openfreemap.org/privacy/) en [Amazon Web Services](https://aws.amazon.com/privacy/).
 
@@ -82,8 +80,8 @@ Meer hierover staat in het privacybeleid van [OpenFreeMap](https://openfreemap.o
 | Apple (iPhone) | Het bewijs van een echte app, zoekopdrachten naar plekken, meldingen | Dit zijn diensten van je telefoon |
 | Google (Android) | Het bewijs van een echte app, zoekopdrachten naar plekken, meldingen via Firebase Cloud Messaging | Dit zijn diensten van je telefoon |
 | Cloudflare | De verbinding tussen de app en onze server loopt erdoorheen, met je IP-adres | Bescherming en versleuteling |
-| OpenFreeMap (zodra de kaart er is) | Je IP-adres en welk deel van de kaart open is | De kaart |
-| Amazon Web Services (zodra de kaart er is) | Je IP-adres en welk deel van de kaart open is | De bergen op de kaart |
+| OpenFreeMap | Je IP-adres en welk deel van de kaart open is | De kaart |
+| Amazon Web Services | Je IP-adres en welk deel van de kaart open is | De bergen op de kaart |
 | GitHub | Je IP-adres als je deze website opent | Daar staan deze pagina’s |
 {: .stack}
 

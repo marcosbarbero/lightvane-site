@@ -20,15 +20,15 @@ home:
   ja: Lightvaneのホーム画面。レーヌで明日20:00からオーロラの可能性が高く、その下に6つの場所と5日間のアイコンが並ぶ
   zh-Hans: Lightvane 主屏幕：雷讷明天 20:00 起很可能出现极光，下方是六个地点和未来五天的图标
 add:
-  en: 'Adding a place: a search for Tromsø shows results with the next chance there, above the list of your places'
-  de: 'Einen Ort hinzufügen: Die Suche nach Tromsø zeigt Ergebnisse mit der nächsten Chance dort, darunter deine Orte'
-  es: 'Añadir un lugar: la búsqueda de Tromsø muestra resultados con la próxima oportunidad allí, sobre la lista de tus lugares'
-  fr: 'Ajouter un lieu : la recherche de Tromsø montre des résultats avec la prochaine chance sur place, au-dessus de la liste de vos lieux'
-  it: 'Aggiungere un luogo: la ricerca di Tromsø mostra i risultati con la prossima occasione lì, sopra l’elenco dei tuoi luoghi'
-  nl: 'Een plek toevoegen: zoeken naar Tromsø geeft resultaten met de volgende kans daar, boven de lijst met je plekken'
-  pt-BR: 'Adicionar um lugar: a busca por Tromsø mostra resultados com a próxima chance ali, acima da lista dos seus lugares'
-  ja: 場所の追加画面。トロムソを検索すると、そこで次に来るチャンスが結果に表示され、その下に登録した場所が並ぶ
-  zh-Hans: 添加地点：搜索特罗姆瑟，结果会显示那里的下一次机会，下方是已添加的地点
+  en: 'Just added: Tromsø, with Undo beside it, everything that can happen there switched on, and the switch for notifications'
+  de: 'Gerade hinzugefügt: Tromsø, daneben Rückgängig, darunter alles, was dort möglich ist, eingeschaltet, und der Schalter für Mitteilungen'
+  es: 'Recién añadido: Tromsø, con Deshacer al lado, todo lo que puede ocurrir allí activado y el interruptor de las notificaciones'
+  fr: 'Tromsø vient d’être ajouté : Annuler à côté, tout ce qui peut s’y produire activé, et l’interrupteur des notifications'
+  it: 'Tromsø appena aggiunta: accanto c’è Annulla, sotto tutto ciò che può succedere lì è attivo, poi l’interruttore delle notifiche'
+  nl: 'Net toegevoegd: Tromsø, met Ongedaan maken ernaast, alles wat er mogelijk is staat aan, en de schakelaar voor meldingen'
+  pt-BR: 'Tromsø acabou de ser adicionado: Desfazer ao lado, tudo o que pode acontecer ali ativado e a chave das notificações'
+  ja: '追加したばかりのトロムソ。横に「元に戻す」があり、そこで期待できるものがすべてオンになっていて、その下に通知のスイッチがある'
+  zh-Hans: '刚添加的特罗姆瑟：旁边是“撤销”，那里可能出现的景象全部开启，下方是通知开关'
 choose:
   en: 'Choosing what matters at a place: storm light is switched off, everything else that can happen there is on'
   de: 'Auswählen, was an einem Ort zählt: Gewitterlicht ist ausgeschaltet, alles andere, was es dort geben kann, ist an'
@@ -60,12 +60,12 @@ place:
   ja: レーヌの明日のページ。オーロラは20:00から06:00、澄んだ夜空は21:00から05:00に可能性が高く、その下に満潮と干潮の時刻が並ぶ
   zh-Hans: 雷讷明天的页面：极光很可能在 20:00 至 06:00 出现，晴夜很可能在 21:00 至 05:00 出现，下方是高潮和低潮的时间
 order:
-  en: The list of places with a switch between Best chance first and My order, and a handle at the end of each row
-  de: Die Liste der Orte mit einem Umschalter zwischen bester Chance und eigener Reihenfolge und einem Griff am Ende jeder Zeile
-  es: La lista de lugares con un selector entre la mejor oportunidad y el orden propio, y un control para arrastrar al final de cada fila
-  fr: La liste des lieux avec un sélecteur entre la meilleure chance et votre propre ordre, et une poignée au bout de chaque ligne
-  it: L’elenco dei luoghi con un selettore tra occasione migliore e ordine personale, e una maniglia alla fine di ogni riga
-  nl: De lijst met plekken, met een schakelaar tussen beste kans en eigen volgorde en een greep aan het eind van elke rij
-  pt-BR: A lista de lugares com um seletor entre a melhor chance e a ordem própria, e uma alça no fim de cada linha
-  ja: 場所の一覧。チャンス順と自分の順番を切り替えるスイッチがあり、各行の端につまみがある
-  zh-Hans: 地点列表：可切换按机会排列或按自己的顺序排列，每行末尾有一个手柄
+  en: 'Sorting the list on the home screen: a choice between Best chance first and My order, and a minus and a handle beside each place'
+  de: 'Die Liste auf dem Startbildschirm sortieren: oben die Wahl zwischen bester Chance und eigener Reihenfolge, neben jedem Ort ein Minus und ein Griff'
+  es: 'Ordenar la lista en la pantalla de inicio: arriba se elige entre la mejor oportunidad y el orden propio, y junto a cada lugar hay un signo menos y un control para arrastrar'
+  fr: 'Trier la liste sur l’écran d’accueil : en haut, le choix entre la meilleure chance et votre propre ordre ; à côté de chaque lieu, un moins et une poignée'
+  it: 'Ordinare la lista nella schermata iniziale: in alto la scelta tra occasione migliore e ordine personale, accanto a ogni luogo un meno e una maniglia'
+  nl: 'De lijst op het beginscherm sorteren: bovenaan de keuze tussen beste kans en eigen volgorde, naast elke plek een min en een greep'
+  pt-BR: 'Ordenar a lista na tela inicial: no alto, a escolha entre a melhor chance e a ordem própria; ao lado de cada lugar, um sinal de menos e uma alça'
+  ja: 'ホーム画面でリストを並べ替えるところ。上でチャンス順と自分の順番を選べ、各場所の横にマイナスとつまみがある'
+  zh-Hans: '在主屏幕上给列表排序：上方可选择按机会排列或按自己的顺序排列，每个地点旁有减号和手柄'

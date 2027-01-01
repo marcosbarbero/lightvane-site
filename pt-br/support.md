@@ -5,7 +5,7 @@ title: "Ajuda do Lightvane: alarmes, chances e notificações"
 description: "Ajuda com o Lightvane: por que um alarme tocou ou ficou em silêncio, o que as chances significam, notificações que não chegam e como falar com o desenvolvedor."
 permalink: /pt-br/support/
 key: support
-updated: "2027-01-01T19:00:00+00:00"
+updated: "2027-01-01T23:38:00+00:00"
 ---
 
 # Ajuda do Lightvane
@@ -62,11 +62,13 @@ Confira primeiro a sua conexão. Se outros apps funcionam, o serviço de previs�
 
 ### Como adiciono ou removo um?
 
-Toque em **Adicionar ou remover lugares** na tela inicial e busque uma cidade, um lago ou uma montanha, ou use o lugar onde você está. No Android, a busca precisa dos serviços do Google.
+Toque no sinal de mais ao lado de **Seus lugares** na tela inicial e busque uma cidade, um lago ou uma montanha, ou use o lugar onde você está. No Android, a busca precisa dos serviços do Google.
+
+Para remover um lugar, toque em **Melhor chance primeiro** ou **Minha ordem**, abaixo de **Seus lugares**, e depois no sinal de menos ao lado do lugar. Sempre fica pelo menos um.
 
 ### O Lightvane acompanha a minha localização?
 
-Não. Ele só consulta a sua localização aproximada quando você toca em **Usar minha localização**.
+Não. Ele só consulta a sua localização aproximada quando você toca em **Usar minha localização** ou no botão do mapa que mostra onde você está.
 
 ## Notificações
 

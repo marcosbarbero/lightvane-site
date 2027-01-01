@@ -3,7 +3,7 @@ layout: lightvane
 lang: pt-BR
 title: "Como usar o Lightvane: lugares, chances e alarmes"
 description: "Adicione seus lugares, escolha o que você busca, leia as chances e deixe o Lightvane acordar você. O que ele já faz hoje e o que ainda está em construção."
-updated: "2027-01-01T21:45:00+00:00"
+updated: "2027-01-01T23:38:00+00:00"
 permalink: /pt-br/how-it-works/
 key: how
 ---
@@ -18,7 +18,7 @@ Quando o Lightvane chegar às lojas, ele vai abrir com lugares de exemplo. O tem
 
 ## 1. Adicione seus lugares
 
-Toque em **Usar minha localização** ou busque uma cidade, um lago ou uma montanha. Os primeiros resultados já mostram o que esperar ali. Escolheu o lugar errado? **Desfazer** tira ele da lista. No Android, a busca precisa dos serviços do Google.
+Toque em **Usar minha localização** ou busque uma cidade, um lago ou uma montanha. O lugar entra na hora na sua lista. Escolheu o errado? **Desfazer** tira ele da lista. Depois, o sinal de mais ao lado de **Seus lugares** abre a busca para adicionar outro. No Android, a busca precisa dos serviços do Google.
 
 ## 2. Escolha o que você busca ali
 
@@ -41,9 +41,13 @@ Toque no nome de um lugar para abrir a página dele. Ela mostra um dia por vez: 
 | Pouco provável | Para a neblina, cerca de 3 em 10 |
 | Não consigo avaliar o céu agora | Faltam na previsão os dados necessários. O Lightvane não chuta |
 
-## 4. Coloque seus lugares em ordem
+O **Mapa** mostra onde ficam os seus lugares. Toque em um para ver o que vem por aí.
 
-O lugar com a melhor chance vem primeiro. Se preferir a sua própria ordem, segure por um instante uma linha na tela inicial e arraste. O sinal de mais ao lado de **Seus lugares** abre **Adicionar ou remover lugares**. Nessa tela, você pode arrastar a alça à direita, ou tocar nela e usar os botões **Subir** e **Descer**. Ali você também alterna entre **Melhor chance primeiro** e **Minha ordem**. Nos dois casos, o Lightvane abre com a melhor chance.
+## 4. Ordene e remova lugares
+
+O lugar com a melhor chance vem primeiro. Para mudar isso, toque em **Melhor chance primeiro**, abaixo de **Seus lugares**. Agora você pode arrastar um lugar pela alça, ou tocar na alça e usar os botões **Subir** e **Descer**. Assim você passa para **Minha ordem**. Dá para voltar quando quiser, e o Lightvane guarda a sua ordem. O sinal de menos remove um lugar, mas pergunta antes. Toque em **Pronto** quando terminar.
+
+Também dá para fazer direto: segure por um instante uma linha na tela inicial e arraste. Nos dois casos, o Lightvane abre com a melhor chance.
 
 {% include lightvane/screens.html a="order" %}
 
@@ -80,7 +84,7 @@ Um iPhone com iOS 18 ou mais recente, ou um celular com Android 13 ou mais recen
 
 ## Ainda em construção
 
-- **Um mapa**, em que você também vai poder desenhar uma área para acompanhar
+- **Desenhar uma área no mapa**, para o Lightvane acompanhar por inteiro
 - **Uma pergunta quando você chegar a um lugar novo**: o Lightvane deve acompanhar este também?
 
 {% include lightvane/get.html %}

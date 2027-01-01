@@ -3,7 +3,7 @@ layout: lightvane
 lang: pt-BR
 title: "Política de privacidade do Lightvane"
 description: "O que o Lightvane guarda no seu celular, o que envia para buscar uma previsão, o que o servidor guarda para as notificações e como apagar tudo."
-updated: "2027-01-01T21:55:00+00:00"
+updated: "2027-01-01T23:38:00+00:00"
 permalink: /pt-br/privacy-policy/
 key: privacy
 ---
@@ -30,7 +30,7 @@ Apagar o app apaga tudo isso. Se você faz backup do celular, a Apple ou o Googl
 
 ## A sua localização
 
-O Lightvane só pede a sua localização aproximada quando você toca em **Usar minha localização**, e só enquanto você usa o app. Ela vira um dos seus lugares. O Lightvane não segue você.
+O Lightvane só pede a sua localização aproximada quando você toca em **Usar minha localização** ou no botão do mapa que mostra onde você está, e só enquanto você usa o app. Com **Usar minha localização**, ela vira um dos seus lugares. O mapa apenas mostra a localização. O Lightvane não segue você.
 
 Para achar o nome desse lugar e para buscar outros, o app usa o serviço do próprio celular: o da Apple no iPhone, o do Google no Android. A Apple ou o Google recebe então as coordenadas ou as palavras que você digitou. O nosso servidor nunca recebe o que você digita.
 
@@ -66,11 +66,9 @@ Cópias de segurança do banco de dados podem guardar isso por cerca de mais dua
 
 A mensagem que chega ao seu celular traz a condição, a hora e o número aleatório do lugar. Quem acrescenta o nome é o seu celular.
 
-## O mapa, que ainda vai chegar
+## O mapa
 
-O Lightvane ainda não tem mapa. Ele está sendo criado, e isto é o que vai enviar quando estiver disponível.
-
-Sempre que o app mostrar o mapa, o seu celular vai baixar as partes diretamente de dois serviços: o mapa em si, do OpenFreeMap, com dados do OpenStreetMap, e o relevo, dos Terrain Tiles da Mapzen, hospedados pela Amazon Web Services. Os dois passam a ver o seu endereço IP e qual parte do mapa está aberta. Pode ser a região dos seus lugares. Eles não recebem os lugares em si nem os nomes deles. Essas partes não passam pelo nosso servidor.
+Sempre que o app mostra o mapa, o seu celular baixa as partes diretamente de dois serviços: o mapa em si, do OpenFreeMap, com dados do OpenStreetMap, e o relevo, dos Terrain Tiles da Mapzen, hospedados pela Amazon Web Services. Os dois passam a ver o seu endereço IP e qual parte do mapa está aberta. Pode ser a região dos seus lugares ou aquela onde você está. Eles não recebem os lugares em si nem os nomes deles. Essas partes não passam pelo nosso servidor.
 
 Saiba mais nas políticas de privacidade do [OpenFreeMap](https://openfreemap.org/privacy/) e da [Amazon Web Services](https://aws.amazon.com/privacy/).
 
@@ -82,8 +80,8 @@ Saiba mais nas políticas de privacidade do [OpenFreeMap](https://openfreemap.or
 | Apple (iPhone) | A prova de app autêntico, as buscas de lugares, as notificações | São serviços do seu celular |
 | Google (Android) | A prova de app autêntico, as buscas de lugares, as notificações pelo Firebase Cloud Messaging | São serviços do seu celular |
 | Cloudflare | A conexão entre o app e o nosso servidor passa por ela, com o seu endereço IP | Proteção e criptografia |
-| OpenFreeMap (quando houver mapa) | O seu endereço IP e qual parte do mapa está aberta | O mapa |
-| Amazon Web Services (quando houver mapa) | O seu endereço IP e qual parte do mapa está aberta | O relevo do mapa |
+| OpenFreeMap | O seu endereço IP e qual parte do mapa está aberta | O mapa |
+| Amazon Web Services | O seu endereço IP e qual parte do mapa está aberta | O relevo do mapa |
 | GitHub | O seu endereço IP quando você abre este site | Hospeda estas páginas |
 {: .stack}
 

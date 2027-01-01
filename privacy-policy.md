@@ -2,7 +2,7 @@
 layout: lightvane
 title: Lightvane privacy policy
 description: What Lightvane keeps on your phone, what it sends to get a forecast, what the server keeps for notifications, and how to delete it.
-updated: "2027-01-01T21:55:00+00:00"
+updated: "2027-01-01T23:38:00+00:00"
 permalink: /privacy-policy/
 key: privacy
 ---
@@ -29,7 +29,7 @@ Deleting the app deletes this. If you back up your phone, Apple or Google may in
 
 ## Your location
 
-Lightvane asks for your approximate location only when you tap **Use my location**, and only while you use the app. It becomes one of your places. Lightvane doesn't follow you.
+Lightvane asks for your approximate location only when you tap **Use my location** or the button on the map that shows where you are, and only while you use the app. With **Use my location** it becomes one of your places. The map only shows it. Lightvane doesn't follow you.
 
 To find the name of that place, and to search for others, the app uses your phone's own service: Apple's on iPhone, Google's on Android. Apple or Google then receives the coordinates or the words you typed. Our server never gets what you type.
 
@@ -65,11 +65,9 @@ Backup copies of the database can hold it for about two more weeks.
 
 The message that reaches your phone holds the condition, the time and the random number of the place. Your phone adds the name.
 
-## The map, still to come
+## The map
 
-Lightvane doesn't have a map yet. We are building one, and this is what it will send once it is there.
-
-Whenever the app shows the map, your phone fetches the pieces directly from two services: the map itself from OpenFreeMap, with data from OpenStreetMap, and the hills from Mapzen's Terrain Tiles, which Amazon Web Services hosts. Both then see your IP address and which part of the map is open. That can be the area around your places. They don't get the places themselves or their names. These pieces don't pass through our server.
+Whenever the app shows the map, your phone fetches the pieces directly from two services: the map itself from OpenFreeMap, with data from OpenStreetMap, and the hills from Mapzen's Terrain Tiles, which Amazon Web Services hosts. Both then see your IP address and which part of the map is open. That can be the area around your places or around you. They don't get the places themselves or their names. These pieces don't pass through our server.
 
 More in the privacy policies of [OpenFreeMap](https://openfreemap.org/privacy/) and [Amazon Web Services](https://aws.amazon.com/privacy/).
 
@@ -81,8 +79,8 @@ More in the privacy policies of [OpenFreeMap](https://openfreemap.org/privacy/) 
 | Apple (iPhone) | The proof of a genuine app, place searches, notifications | These are services of your phone |
 | Google (Android) | The proof of a genuine app, place searches, notifications through Firebase Cloud Messaging | These are services of your phone |
 | Cloudflare | The connection between the app and our server passes through it, with your IP address | Protection and encryption |
-| OpenFreeMap (once the map is there) | Your IP address and which part of the map is open | The map |
-| Amazon Web Services (once the map is there) | Your IP address and which part of the map is open | The hills on the map |
+| OpenFreeMap | Your IP address and which part of the map is open | The map |
+| Amazon Web Services | Your IP address and which part of the map is open | The hills on the map |
 | GitHub | Your IP address when you open this website | It hosts these pages |
 {: .stack}
 

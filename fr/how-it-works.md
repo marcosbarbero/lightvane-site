@@ -3,7 +3,7 @@ layout: lightvane
 lang: fr
 title: "Utiliser Lightvane : lieux, chances et alarmes"
 description: "Ajoutez vos lieux, choisissez ce que vous y cherchez, lisez les chances et laissez Lightvane vous réveiller. Ce qu’elle fait aujourd’hui, et la suite."
-updated: "2027-01-01T21:45:00+00:00"
+updated: "2027-01-01T23:38:00+00:00"
 permalink: /fr/how-it-works/
 key: how
 ---
@@ -18,7 +18,7 @@ Quand Lightvane arrivera dans les stores, elle s’ouvrira avec des lieux d’ex
 
 ## 1. Ajoutez vos lieux
 
-Touchez **Utiliser ma position**, ou cherchez une ville, un lac ou une montagne. Les premiers résultats montrent déjà à quoi s’attendre sur place. Mauvais lieu ? **Annuler** le retire. Sur Android, la recherche a besoin des services Google.
+Touchez **Utiliser ma position**, ou cherchez une ville, un lac ou une montagne. Le lieu est aussitôt dans votre liste. Mauvais lieu ? **Annuler** le retire. Plus tard, le plus à côté de **Vos lieux** ouvre la recherche pour en ajouter un autre. Sur Android, la recherche a besoin des services Google.
 
 ## 2. Choisissez ce que vous y cherchez
 
@@ -41,9 +41,13 @@ Touchez le nom d’un lieu pour ouvrir sa page. Elle montre un jour à la fois :
 | Peu probable | Pour le brouillard, environ 3 fois sur 10 |
 | Je ne peux pas évaluer le ciel pour le moment | Il manque à la prévision des données nécessaires. L’app ne devine pas |
 
-## 4. Classez vos lieux
+La **Carte** montre où se trouvent vos lieux. Touchez-en un pour voir ce qui s’y prépare.
 
-Le lieu qui a la meilleure chance vient en premier. Si vous préférez votre propre ordre, maintenez un instant le doigt sur une ligne de l’écran d’accueil, puis faites-la glisser. Le plus à côté de **Vos lieux** ouvre **Ajouter ou retirer des lieux**. Là, faites glisser la poignée à droite, ou touchez-la pour utiliser les boutons **Monter** et **Descendre**. Vous y passez aussi de **Meilleure chance d’abord** à **Mon ordre**. Dans les deux cas, Lightvane s’ouvre sur la meilleure chance.
+## 4. Triez et retirez des lieux
+
+Le lieu qui a la meilleure chance vient en premier. Pour changer cela, touchez **Meilleure chance d’abord** sous **Vos lieux**. Vous pouvez alors faire glisser un lieu par sa poignée, ou toucher la poignée et utiliser les boutons **Monter** et **Descendre**. Vous passez ainsi à **Mon ordre**. Vous pouvez revenir en arrière à tout moment, et Lightvane garde votre ordre en mémoire. Le moins retire un lieu, après vous avoir demandé confirmation. Touchez **Terminé** quand vous avez fini.
+
+Vous pouvez aussi vous en passer : maintenez un instant le doigt sur une ligne de l’écran d’accueil, puis faites-la glisser. Dans les deux cas, Lightvane s’ouvre sur la meilleure chance.
 
 {% include lightvane/screens.html a="order" %}
 
@@ -80,7 +84,7 @@ Un iPhone avec iOS 18 ou plus récent, ou un téléphone avec Android 13 ou plus
 
 ## Encore en chantier
 
-- **Une carte**, sur laquelle vous pourrez aussi dessiner une zone à surveiller
+- **Dessiner une zone sur la carte**, que Lightvane surveillera en entier
 - **Une question quand vous arrivez dans un endroit nouveau** : Lightvane doit-elle aussi le surveiller ?
 
 {% include lightvane/get.html %}

@@ -3,7 +3,7 @@ layout: lightvane
 lang: nl
 title: "Lightvane gebruiken: plekken, kansen en wekkers"
 description: "Voeg je plekken toe, kies waarvoor je er komt, lees de kansen en laat je wekken door Lightvane. Wat het nu al doet en waar nog aan wordt gebouwd."
-updated: "2027-01-01T21:45:00+00:00"
+updated: "2027-01-01T23:38:00+00:00"
 permalink: /nl/how-it-works/
 key: how
 ---
@@ -18,7 +18,7 @@ Als Lightvane in de appwinkels komt, opent het met voorbeeldplekken. Hun weer is
 
 ## 1. Voeg je plekken toe
 
-Tik op **Mijn locatie gebruiken** of zoek een stad, meer of berg. De eerste zoekresultaten laten al zien wat je er kunt verwachten. Verkeerde plek gekozen? **Ongedaan maken** haalt hem weer weg. Op Android heeft het zoeken de diensten van Google nodig.
+Tik op **Mijn locatie gebruiken** of zoek een stad, meer of berg. De plek staat meteen in je lijst. Verkeerde gekozen? **Ongedaan maken** haalt hem weer weg. Later opent de plus naast **Jouw plekken** het zoeken naar de volgende. Op Android heeft het zoeken de diensten van Google nodig.
 
 ## 2. Kies waarvoor je er komt
 
@@ -41,9 +41,13 @@ Tik op de naam van een plek om de pagina ervan te openen. Die toont één dag te
 | Kleine kans | Bij mist ongeveer 3 op 10 |
 | Ik kan de lucht nu niet beoordelen | In de verwachting ontbreken gegevens die nodig zijn. Lightvane gokt niet |
 
-## 4. Zet je plekken op volgorde
+De **Kaart** laat zien waar je plekken liggen. Tik er een aan om te zien wat er aankomt.
 
-De plek met de beste kans staat bovenaan. Heb je liever je eigen volgorde, houd dan op het beginscherm een rij even vast en sleep hem naar zijn plaats. De plus naast **Jouw plekken** opent **Plekken toevoegen of weghalen**. Daar kun je aan de greep rechts slepen, of erop tikken en de knoppen **Omhoog** en **Omlaag** gebruiken. Daar wissel je ook tussen **Beste kans eerst** en **Mijn volgorde**. In beide gevallen opent Lightvane met de beste kans.
+## 4. Sorteer en verwijder plekken
+
+De plek met de beste kans staat bovenaan. Wil je dat veranderen, tik dan onder **Jouw plekken** op **Beste kans eerst**. Nu kun je een plek aan de greep verslepen, of op de greep tikken en de knoppen **Omhoog** en **Omlaag** gebruiken. Zo krijg je **Mijn volgorde**. Je kunt altijd terug, en Lightvane onthoudt je volgorde. De min verwijdert een plek, maar vraagt het eerst. Tik op **Klaar** als je klaar bent.
+
+Het kan ook zonder: houd op het beginscherm een rij even vast en sleep hem naar zijn plaats. In beide gevallen opent Lightvane met de beste kans.
 
 {% include lightvane/screens.html a="order" %}
 
@@ -80,7 +84,7 @@ Een iPhone met iOS 18 of nieuwer, of een telefoon met Android 13 of nieuwer. Gee
 
 ## Hier wordt nog aan gebouwd
 
-- **Een kaart**, waarop je ook een gebied kunt tekenen om in de gaten te houden
+- **Een gebied op de kaart tekenen**, dat Lightvane in zijn geheel in de gaten houdt
 - **Een vraag als je ergens voor het eerst komt**: moet Lightvane hier ook op letten?
 
 {% include lightvane/get.html %}

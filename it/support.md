@@ -5,7 +5,7 @@ title: "Assistenza Lightvane: sveglie, probabilità e notifiche"
 description: "Assistenza per Lightvane: perché una sveglia ha suonato o no, che cosa significano le probabilità, notifiche che mancano e dove scriverci."
 permalink: /it/support/
 key: support
-updated: "2027-01-01T19:00:00+00:00"
+updated: "2027-01-01T23:38:00+00:00"
 ---
 
 # Assistenza Lightvane
@@ -62,11 +62,13 @@ Controlla prima la connessione. Se le altre app funzionano, il servizio di previ
 
 ### Come ne aggiungo o tolgo uno?
 
-Tocca **Aggiungi o togli luoghi** nella schermata iniziale, poi cerca una città, un lago o una montagna, oppure usa il punto in cui ti trovi. Su Android la ricerca richiede i servizi Google.
+Tocca il più accanto a **I tuoi luoghi** nella schermata iniziale, poi cerca una città, un lago o una montagna, oppure usa il punto in cui ti trovi. Su Android la ricerca richiede i servizi Google.
+
+Per rimuovere un luogo, tocca **Prima il meglio** o **Il mio ordine** sotto **I tuoi luoghi**, poi il meno accanto al luogo. Ne resta sempre almeno uno.
 
 ### Lightvane segue la mia posizione?
 
-No. Legge la tua posizione approssimativa solo quando tocchi **Usa la mia posizione**.
+No. Legge la tua posizione approssimativa solo quando tocchi **Usa la mia posizione** o il pulsante della mappa che mostra dove sei.
 
 ## Notifiche
 

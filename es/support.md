@@ -5,7 +5,7 @@ title: "Ayuda de Lightvane: alarmas, probabilidades y notificaciones"
 description: "Ayuda con Lightvane: por qué sonó o no sonó una alarma, qué significan las probabilidades, notificaciones que no llegan y dónde escribirnos."
 permalink: /es/support/
 key: support
-updated: "2027-01-01T19:00:00+00:00"
+updated: "2027-01-01T23:38:00+00:00"
 ---
 
 # Ayuda de Lightvane
@@ -62,11 +62,13 @@ Comprueba primero tu conexión. Si otras aplicaciones funcionan, puede que el se
 
 ### ¿Cómo añado o quito uno?
 
-Toca **Añadir o quitar lugares** en la pantalla de inicio y busca una ciudad, un lago o una montaña, o usa el sitio en el que estás. En Android, la búsqueda necesita los servicios de Google.
+Toca el signo más junto a **Tus lugares** en la pantalla de inicio y busca una ciudad, un lago o una montaña, o usa el sitio en el que estás. En Android, la búsqueda necesita los servicios de Google.
+
+Para quitar un lugar, toca **Primero lo mejor** o **Mi orden** debajo de **Tus lugares** y después el signo menos junto al lugar. Siempre queda al menos uno.
 
 ### ¿Lightvane sigue mi ubicación?
 
-No. Solo consulta tu ubicación aproximada cuando tocas **Usar mi ubicación**.
+No. Solo consulta tu ubicación aproximada cuando tocas **Usar mi ubicación** o el botón del mapa que muestra dónde estás.
 
 ## Notificaciones
 

@@ -5,7 +5,7 @@ title: "Hulp bij Lightvane: wekkers, kansen en meldingen"
 description: "Hulp bij Lightvane: waarom een wekker ging of stil bleef, wat de kansen betekenen, meldingen die niet komen, en hoe je de ontwikkelaar bereikt."
 permalink: /nl/support/
 key: support
-updated: "2027-01-01T19:00:00+00:00"
+updated: "2027-01-01T23:38:00+00:00"
 ---
 
 # Hulp bij Lightvane
@@ -62,11 +62,13 @@ Controleer eerst je verbinding. Werken andere apps wel, dan ligt de dienst met d
 
 ### Hoe voeg ik er een toe of haal ik er een weg?
 
-Tik op het beginscherm op **Plekken toevoegen of weghalen** en zoek een stad, meer of berg, of gebruik waar je nu bent. Op Android heeft het zoeken de diensten van Google nodig.
+Tik op het beginscherm op de plus naast **Jouw plekken** en zoek een stad, meer of berg, of gebruik waar je nu bent. Op Android heeft het zoeken de diensten van Google nodig.
+
+Om een plek te verwijderen, tik je onder **Jouw plekken** op **Beste kans eerst** of **Mijn volgorde** en daarna op de min naast de plek. Eén plek blijft altijd staan.
 
 ### Volgt Lightvane mijn locatie?
 
-Nee. Het vraagt je globale locatie alleen op als je op **Mijn locatie gebruiken** tikt.
+Nee. Het vraagt je globale locatie alleen op als je op **Mijn locatie gebruiken** tikt of op de knop van de kaart die laat zien waar je bent.
 
 ## Meldingen
 

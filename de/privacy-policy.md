@@ -3,7 +3,7 @@ layout: lightvane
 lang: de
 title: "Datenschutzerklärung von Lightvane"
 description: "Was Lightvane auf deinem Telefon speichert, was es für eine Vorhersage sendet, was der Server für Mitteilungen aufbewahrt und wie du es löschst."
-updated: "2027-01-01T21:55:00+00:00"
+updated: "2027-01-01T23:38:00+00:00"
 permalink: /de/privacy-policy/
 key: privacy
 ---
@@ -30,7 +30,7 @@ Wenn du die App löschst, wird das gelöscht. Wenn du dein Telefon sicherst, kö
 
 ## Dein Standort
 
-Lightvane fragt nur nach deinem ungefähren Standort, wenn du auf **Meinen Standort verwenden** tippst, und nur, während du die App benutzt. Er wird einer deiner Orte. Lightvane verfolgt dich nicht.
+Lightvane fragt nur nach deinem ungefähren Standort, wenn du auf **Meinen Standort verwenden** tippst oder auf die Taste der Karte, die zeigt, wo du bist, und nur, während du die App benutzt. Mit **Meinen Standort verwenden** wird er einer deiner Orte. Die Karte zeigt ihn nur an. Lightvane verfolgt dich nicht.
 
 Um den Namen dieses Ortes zu finden und nach anderen zu suchen, nutzt die App den Dienst deines Telefons: den von Apple auf dem iPhone, den von Google unter Android. Apple oder Google erhält dann die Koordinaten oder die Wörter, die du eingegeben hast. Unser Server bekommt nie, was du eingibst.
 
@@ -66,11 +66,9 @@ Sicherungskopien der Datenbank können es noch etwa zwei Wochen länger enthalte
 
 Die Nachricht, die dein Telefon erreicht, enthält die Bedingung, die Uhrzeit und die Zufallszahl des Ortes. Den Namen ergänzt dein Telefon.
 
-## Die Karte, die noch kommt
+## Die Karte
 
-Lightvane hat noch keine Karte. Sie ist in Arbeit, und das wird sie übertragen, sobald es sie gibt.
-
-Immer wenn die App die Karte zeigt, lädt dein Telefon die Kartenteile direkt von zwei Diensten: die Karte selbst von OpenFreeMap, mit Daten von OpenStreetMap, und die Berge aus den Terrain Tiles von Mapzen, die bei Amazon Web Services liegen. Beide sehen dann deine IP-Adresse und welcher Teil der Karte geöffnet ist. Das kann die Gegend um deine Orte sein. Die Orte selbst und ihre Namen bekommen sie nicht. Die Kartenteile laufen nicht über unseren Server.
+Immer wenn die App die Karte zeigt, lädt dein Telefon die Kartenteile direkt von zwei Diensten: die Karte selbst von OpenFreeMap, mit Daten von OpenStreetMap, und die Berge aus den Terrain Tiles von Mapzen, die bei Amazon Web Services liegen. Beide sehen dann deine IP-Adresse und welcher Teil der Karte geöffnet ist. Das kann die Gegend um deine Orte oder um dich sein. Die Orte selbst und ihre Namen bekommen sie nicht. Die Kartenteile laufen nicht über unseren Server.
 
 Mehr dazu in den Datenschutzerklärungen von [OpenFreeMap](https://openfreemap.org/privacy/) und [Amazon Web Services](https://aws.amazon.com/privacy/).
 
@@ -82,8 +80,8 @@ Mehr dazu in den Datenschutzerklärungen von [OpenFreeMap](https://openfreemap.o
 | Apple (iPhone) | Den Nachweis einer echten App, die Ortssuche, Mitteilungen | Das sind Dienste deines Telefons |
 | Google (Android) | Den Nachweis einer echten App, die Ortssuche, Mitteilungen über Firebase Cloud Messaging | Das sind Dienste deines Telefons |
 | Cloudflare | Die Verbindung zwischen App und Server läuft hindurch, mit deiner IP-Adresse | Schutz und Verschlüsselung |
-| OpenFreeMap (sobald es die Karte gibt) | Deine IP-Adresse und welcher Teil der Karte geöffnet ist | Die Karte |
-| Amazon Web Services (sobald es die Karte gibt) | Deine IP-Adresse und welcher Teil der Karte geöffnet ist | Die Berge auf der Karte |
+| OpenFreeMap | Deine IP-Adresse und welcher Teil der Karte geöffnet ist | Die Karte |
+| Amazon Web Services | Deine IP-Adresse und welcher Teil der Karte geöffnet ist | Die Berge auf der Karte |
 | GitHub | Deine IP-Adresse, wenn du diese Website öffnest | Dort liegen diese Seiten |
 {: .stack}
 

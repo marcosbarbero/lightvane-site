@@ -2,7 +2,7 @@
 layout: lightvane
 title: "How to use Lightvane: places, chances and alarms"
 description: "Add your places, choose what you go there for, read the chances and let Lightvane wake you. What it does today, and what is still being built."
-updated: "2027-01-01T21:45:00+00:00"
+updated: "2027-01-01T23:38:00+00:00"
 permalink: /how-it-works/
 key: how
 ---
@@ -17,7 +17,7 @@ When Lightvane comes to the stores, it opens with example places. Their weather 
 
 ## 1. Add your places
 
-Tap **Use my location**, or search for a town, a lake or a mountain. The first search results already show what to expect there. Tapped the wrong one? **Undo** takes it away again. On Android, searching needs Google’s services.
+Tap **Use my location**, or search for a town, a lake or a mountain. The place is in your list at once. Tapped the wrong one? **Undo** takes it away again. Later, the plus beside **Your places** opens the search for the next one. On Android, searching needs Google’s services.
 
 ## 2. Choose what you go there for
 
@@ -40,9 +40,13 @@ Tap the name of a place to open its page. It shows one day at a time: what can h
 | Slim chance | For fog, about 3 in 10 |
 | I can’t judge the sky right now | The forecast came without the readings it needs. It doesn’t guess |
 
-## 4. Put your places in order
+**Map** shows where your places are. Tap one to see what is coming there.
 
-The place with the best chance comes first. If you prefer your own order, hold a row on the home screen for a moment and drag it. Tap the plus beside **Your places** to open **Add or remove places**. There you can drag the handle on the right, or tap it and use the **Up** and **Down** buttons. There you also switch between **Best chance first** and **My order**. Either way, Lightvane opens with the best chance.
+## 4. Sort and remove places
+
+The place with the best chance comes first. To change that, tap **Best chance first** below **Your places**. Now you can drag a place by its handle, or tap the handle and use the **Up** and **Down** buttons. That gives you **My order**. You can switch back at any time, and Lightvane remembers your order. The minus removes a place, after asking you first. Tap **Done** when you’re finished.
+
+It also works without that: hold a row on the home screen for a moment and drag it. Either way, Lightvane opens with the best chance.
 
 {% include lightvane/screens.html a="order" %}
 
@@ -79,7 +83,7 @@ An iPhone with iOS 18 or later, or a phone with Android 13 or later. No account.
 
 ## Still being built
 
-- **A map**, on which you can also draw an area to watch
+- **Drawing an area on the map**, for Lightvane to watch all of it
 - **A question when you arrive somewhere new**: should Lightvane watch this place too?
 
 {% include lightvane/get.html %}

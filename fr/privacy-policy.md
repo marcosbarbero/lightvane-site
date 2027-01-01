@@ -3,7 +3,7 @@ layout: lightvane
 lang: fr
 title: "Politique de confidentialité de Lightvane"
 description: "Ce que Lightvane garde sur votre téléphone, ce qu’elle envoie pour une prévision, ce que le serveur garde pour les notifications, et comment l’effacer."
-updated: "2027-01-01T21:55:00+00:00"
+updated: "2027-01-01T23:38:00+00:00"
 permalink: /fr/privacy-policy/
 key: privacy
 ---
@@ -30,7 +30,7 @@ Supprimer l’app efface tout cela. Si vous sauvegardez votre téléphone, Apple
 
 ## Votre position
 
-Lightvane ne demande votre position approximative que lorsque vous touchez **Utiliser ma position**, et seulement pendant que vous utilisez l’app. Elle devient l’un de vos lieux. Lightvane ne vous suit pas.
+Lightvane ne demande votre position approximative que lorsque vous touchez **Utiliser ma position** ou le bouton de la carte qui montre où vous êtes, et seulement pendant que vous utilisez l’app. Avec **Utiliser ma position**, elle devient l’un de vos lieux. La carte ne fait que l’afficher. Lightvane ne vous suit pas.
 
 Pour trouver le nom de ce lieu et pour en chercher d’autres, l’app utilise le service de votre téléphone : celui d’Apple sur iPhone, celui de Google sur Android. Apple ou Google reçoit alors les coordonnées ou les mots que vous avez saisis. Notre serveur ne reçoit jamais ce que vous saisissez.
 
@@ -66,11 +66,9 @@ Les copies de sauvegarde de la base de données peuvent les contenir environ deu
 
 Le message qui arrive sur votre téléphone contient la condition, l’heure et le numéro aléatoire du lieu. C’est votre téléphone qui ajoute le nom.
 
-## La carte, encore à venir
+## La carte
 
-Lightvane n’a pas encore de carte. Elle est en préparation, et voici ce qu’elle enverra dès qu’elle sera là.
-
-Chaque fois que l’app affichera la carte, votre téléphone en chargera les morceaux directement auprès de deux services : la carte elle-même chez OpenFreeMap, avec des données d’OpenStreetMap, et le relief à partir des Terrain Tiles de Mapzen, hébergées par Amazon Web Services. Les deux voient alors votre adresse IP et la partie de la carte qui est ouverte. Cela peut être la région de vos lieux. Ils ne reçoivent ni les lieux eux-mêmes ni leurs noms. Ces morceaux ne passent pas par notre serveur.
+Chaque fois que l’app affiche la carte, votre téléphone en charge les morceaux directement auprès de deux services : la carte elle-même chez OpenFreeMap, avec des données d’OpenStreetMap, et le relief à partir des Terrain Tiles de Mapzen, hébergées par Amazon Web Services. Les deux voient alors votre adresse IP et la partie de la carte qui est ouverte. Cela peut être la région de vos lieux ou l’endroit où vous êtes. Ils ne reçoivent ni les lieux eux-mêmes ni leurs noms. Ces morceaux ne passent pas par notre serveur.
 
 Pour en savoir plus, consultez les politiques de confidentialité d’[OpenFreeMap](https://openfreemap.org/privacy/) et d’[Amazon Web Services](https://aws.amazon.com/privacy/).
 
@@ -82,8 +80,8 @@ Pour en savoir plus, consultez les politiques de confidentialité d’[OpenFreeM
 | Apple (iPhone) | La preuve d’une app authentique, les recherches de lieux, les notifications | Ce sont des services de votre téléphone |
 | Google (Android) | La preuve d’une app authentique, les recherches de lieux, les notifications via Firebase Cloud Messaging | Ce sont des services de votre téléphone |
 | Cloudflare | La connexion entre l’app et notre serveur y passe, avec votre adresse IP | Protection et chiffrement |
-| OpenFreeMap (dès que la carte sera là) | Votre adresse IP et la partie de la carte qui est ouverte | La carte |
-| Amazon Web Services (dès que la carte sera là) | Votre adresse IP et la partie de la carte qui est ouverte | Le relief de la carte |
+| OpenFreeMap | Votre adresse IP et la partie de la carte qui est ouverte | La carte |
+| Amazon Web Services | Votre adresse IP et la partie de la carte qui est ouverte | Le relief de la carte |
 | GitHub | Votre adresse IP quand vous ouvrez ce site | Il héberge ces pages |
 {: .stack}
 
