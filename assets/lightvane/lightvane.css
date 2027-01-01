@@ -1,0 +1,66 @@
+/* Lightvane pages. The hero is the sky of the app's icon. No JavaScript and no third-party requests. */
+@font-face{font-family:Nunito;src:url(fonts/nunito-latin-ext-wght-normal.woff2) format("woff2");font-weight:200 1000;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Nunito;src:url(fonts/nunito-latin-wght-normal.woff2) format("woff2");font-weight:200 1000;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+:root{color-scheme:light dark;--ground:#fff;--ink:#141b33;--quiet:#56607c;--line:#d9deea;--panel:#edf0f8;--link:#24468f;--edge:clamp(1.25rem,6vw,6rem);--gap:clamp(4.5rem,9vw,8.5rem);--round:ui-rounded,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+@media (prefers-color-scheme:dark){:root{--ground:#131a30;--ink:#fff;--quiet:#b4bdd6;--line:#33406a;--panel:#1d2644;--link:#b9c4ff}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ground);color:var(--ink);font:400 1.125rem/1.6 var(--round)}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:Nunito,var(--round);text-wrap:balance;margin:0}
+p{margin:0;text-wrap:pretty}
+h1{font-size:clamp(3.1rem,8.4vw,7.75rem);font-weight:900;line-height:.96;letter-spacing:-.035em}
+h2{font-size:clamp(2rem,3.8vw,3.25rem);font-weight:850;line-height:1.08;letter-spacing:-.025em}
+h3{font-size:1.375rem;font-weight:800;line-height:1.2}
+a{color:var(--link);text-underline-offset:.18em}
+:focus-visible{outline:3px solid #ff5a36;outline-offset:4px;border-radius:6px}
+
+.bar{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.1rem var(--edge)}
+.brand{display:flex;align-items:center;gap:.65rem;color:inherit;font:750 1.25rem Nunito,var(--round);text-decoration:none}
+.brand img{border-radius:9px}
+.bar nav{display:flex;gap:clamp(1rem,2.5vw,2.25rem);font-size:1rem}
+.bar nav a{color:inherit;text-decoration:none;padding:.6rem 0}
+.bar nav a:hover{text-decoration:underline}
+.landing .bar{position:absolute;inset:0 0 auto;z-index:1;color:#fff}
+
+.hero{background:linear-gradient(#1c3a7c,#24468f 18%,#5d6db4 62%,#8a92d2 78%,#ffc296);color:#fff;min-height:min(100svh,54rem);padding:7rem var(--edge) 0;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:2rem clamp(1rem,4vw,4rem)}
+.hero>div{align-self:center;padding-bottom:5rem}
+.lead{font-size:clamp(1.2rem,1.7vw,1.5rem);line-height:1.45;max-width:32rem;margin:1.75rem 0}
+.soon{font-weight:650}
+.get{display:flex;flex-wrap:wrap;gap:.75rem}
+.get a{background:#ff5a36;color:#1a0b08;font-weight:700;text-decoration:none;padding:.85rem 1.5rem;border-radius:99px}
+.rooster{align-self:end;width:100%;transform:scaleX(-1)}
+
+.conditions{padding:var(--gap) var(--edge) 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);gap:2.5rem clamp(2rem,6vw,6rem)}
+.intro p{margin-top:1.25rem;color:var(--quiet)}
+.conditions ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:2.25rem clamp(1.5rem,3vw,3rem)}
+.conditions li{display:flex;gap:1.1rem}
+.conditions li p{margin-top:.3rem;color:var(--quiet);font-size:1.0625rem;line-height:1.5}
+.conditions span{flex:none;width:56px;height:56px;border-radius:50%;display:grid;place-items:center}
+.conditions svg{width:30px;fill:none;stroke:#141b33;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+.places{margin-top:var(--gap);background:#101a30;color:#fff;padding:var(--gap) var(--edge);display:grid;grid-template-columns:minmax(0,24rem) minmax(0,36rem);gap:clamp(2.5rem,8vw,8rem);align-items:center;justify-content:center}
+.phone{width:100%;border-radius:15.5%/7.2%;box-shadow:0 0 0 9px #05070f,0 0 0 11px #59648a}
+.places p{margin-top:1.25rem;color:#d5dcf0}
+.places p+h2{margin-top:clamp(3rem,5vw,4.5rem)}
+.places .note{font-size:1rem;color:#b4bdd6}
+
+.plain{padding:var(--gap) var(--edge);display:grid;grid-template-columns:1fr 1fr;gap:3.5rem clamp(2rem,8vw,8rem)}
+.plain p{margin-top:1.25rem;max-width:34rem}
+
+footer{padding:2.25rem var(--edge) 3rem;border-top:1px solid var(--line);color:var(--quiet);font-size:1rem}
+footer ul{display:flex;flex-wrap:wrap;gap:.25rem 2rem;margin:0 0 1rem;padding:0;list-style:none}
+footer a{display:inline-block;padding:.35rem 0}
+
+.doc{max-width:calc(44rem + 2*var(--edge));margin:auto;padding:clamp(2rem,5vw,4rem) var(--edge) var(--gap)}
+.doc h1{font-size:clamp(2.6rem,6vw,4.25rem);line-height:1;margin-bottom:1.75rem}
+.doc h2{font-size:1.875rem;line-height:1.15;margin:3rem 0 .9rem}
+.doc h3{margin:1.9rem 0 .5rem}
+.doc p,.doc ul{margin:0 0 1.1rem}
+.doc li{margin:.45rem 0}
+.doc a{overflow-wrap:anywhere}
+.doc table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:1.0625rem;line-height:1.45}
+.doc th,.doc td{text-align:left;vertical-align:top;padding:.75rem 1.25rem .75rem 0;border-bottom:1px solid var(--line)}
+
+@media (max-width:60rem){.conditions,.places,.plain{grid-template-columns:minmax(0,1fr)}.places{justify-items:center}.phone{max-width:20rem}}
+@media (max-width:44rem){.doc table,.doc tbody,.doc tr,.doc td{display:block}.doc thead{display:none}.doc tr{padding:1rem 0;border-bottom:1px solid var(--line)}.doc td{border:0;padding:0 0 .4rem}.doc td:first-child{font-weight:700}.hero{grid-template-columns:minmax(0,1fr);min-height:0;padding-top:6.5rem}.hero>div{padding-bottom:0}.rooster{width:78%;justify-self:end;margin-right:calc(var(--edge)*-1)}.conditions ul{grid-template-columns:minmax(0,1fr);gap:1.75rem}}

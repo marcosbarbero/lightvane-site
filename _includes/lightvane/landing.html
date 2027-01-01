@@ -1,0 +1,35 @@
+{%- assign lang = page.lang | default: "en" -%}
+{%- assign t = site.data.lightvane[lang] -%}
+{%- assign img = site.baseurl | append: "/assets/lightvane/img" -%}
+<section class="hero">
+  <div>
+    <h1>{{ t.hero.h1 }}</h1>
+    <p class="lead">{{ t.hero.lead }}</p>
+    {% include lightvane/get.html %}
+  </div>
+  <img class="rooster" src="{{ img }}/rooster.svg" alt="" width="1160" height="1180">
+</section>
+
+<section class="conditions">
+  <div class="intro"><h2>{{ t.conditions.h2 }}</h2><p>{{ t.conditions.lead }}</p></div>
+  <ul>{% for c in t.conditions.items %}
+    <li><span style="background:{{ c.color }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="{{ c.icon }}"/></svg></span><div><h3>{{ c.name }}</h3><p>{{ c.body }}</p></div></li>{% endfor %}
+  </ul>
+</section>
+
+<section class="places">
+  <img class="phone" src="{{ img }}/home-{{ lang }}.webp" alt="{{ t.places.alt }}" width="780" height="1688" loading="lazy">
+  <div>
+    <h2>{{ t.places.h2 }}</h2>
+    <p>{{ t.places.body }}</p>
+    <p>{{ t.places.more }}</p>
+    <h2>{{ t.wake.h2 }}</h2>
+    <p>{{ t.wake.body }}</p>
+    <p class="note">{{ t.wake.note }}</p>
+  </div>
+</section>
+
+<section class="plain">
+  <div><h2>{{ t.honest.h2 }}</h2><p>{{ t.honest.body }}</p></div>
+  <div><h2>{{ t.private.h2 }}</h2><p>{{ t.private.body }}</p><p><a href="{{ site.baseurl }}{{ t.path }}privacy-policy/">{{ t.private.link }}</a></p></div>
+</section>

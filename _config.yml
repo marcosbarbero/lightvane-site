@@ -1,0 +1,6 @@
+title: Lightvane
+url: "https://lightvane.app"
+baseurl: ""
+plugins:
+  - jekyll-sitemap
+exclude: [README.md, Gemfile, Gemfile.lock]

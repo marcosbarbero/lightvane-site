@@ -1,0 +1,77 @@
+---
+layout: lightvane
+title: Lightvane support
+description: Get help with Lightvane. Why an alarm rang or stayed silent, what the odds mean, missing notifications, and how to reach the developer by email.
+permalink: /support/
+key: support
+---
+
+# Lightvane support
+
+Write to **[{{ site.data.lightvane_site.email }}](mailto:{{ site.data.lightvane_site.email }})**. I make Lightvane on my own, so I'm the one who answers.
+
+It helps if you tell me:
+
+- your phone's model and its iOS or Android version
+- the place, the day and the condition it is about
+- what you expected, and what happened instead. A screenshot is welcome.
+
+## Alarms
+
+### Why did my alarm stay silent?
+
+Lightvane looks at the newest forecast before it wakes you. If the chance is gone, it lets you sleep, and your list of places says at what time it stayed silent. If there was still a chance and it didn't ring, please write to me.
+
+### Why did it ring when there was nothing to see?
+
+Either the forecast still gave it a chance, or your phone couldn't get a new one in time. In doubt Lightvane rings, because a missed morning is worse than a short night.
+
+### Can I use it to get up for work?
+
+Please don't. It is made to stay silent when the sky isn't worth it.
+
+### Why do I get a notification instead of an alarm?
+
+Alarms on iPhone need iOS 26 or later. On older versions you get a notification called Alert me, which may not wake you. On any phone, check that Lightvane is allowed to set alarms and send notifications in your phone's settings.
+
+## Forecasts
+
+### What do “possible” and “likely” mean?
+
+They say how sure the forecast is. Only fog comes with a number, because only fog has been checked against enough real mornings. “About 4 in 10” means that such a forecast came true about four times out of ten.
+
+### Lightvane was wrong. Do you want to know?
+
+Yes. Tell me the place, the day and what the sky did. That is how the forecasts get better.
+
+### Why is there no aurora at my place?
+
+Lightvane only offers what can happen at a place. Too far from the magnetic poles there is no aurora to wait for.
+
+### Can I rely on it for my safety?
+
+No. Storm light, tide and waves are there for planning a photo. They are no warning and not for navigation. Check your local weather and coast services before you go.
+
+### It says it can't get the forecast
+
+Check your connection first. If other apps work, the forecast service may be down for a while. The last forecast stays on screen with its age.
+
+## Places
+
+### How do I add or remove one?
+
+Tap **Add or remove places** on the home screen, then search for a town, lake or mountain, or use where you are now. On Android the search needs Google's services.
+
+### Does Lightvane follow my location?
+
+No. It looks up your approximate location only when you tap **Use my location**.
+
+## Notifications
+
+### Why don't I get any?
+
+Most days bring none, because nothing is worth telling. If you think you missed one, check that your phone allows notifications for Lightvane and that the bell is on for that place.
+
+## Privacy
+
+Lightvane has no accounts and doesn't track you. The [privacy policy]({{ site.baseurl }}/privacy-policy/) says what leaves your phone. When you email me, I use your message only to help you, and delete it when it is no longer needed for that.
