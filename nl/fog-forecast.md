@@ -3,7 +3,7 @@ layout: lightvane
 lang: nl
 title: "Is er morgenochtend mist? Zo zie je het aankomen"
 description: "Morgenochtend mist? Check de avond ervoor: een heldere nacht, amper wind, vochtige lucht en laag terrein. En hoe betrouwbaar de verwachting is."
-updated: "2027-01-01T22:00:00+00:00"
+updated: "2027-01-01T21:45:00+00:00"
 permalink: /nl/fog-forecast/
 key: fog
 guide: true

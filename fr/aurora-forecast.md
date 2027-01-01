@@ -3,7 +3,7 @@ layout: lightvane
 lang: fr
 title: "Puis-je voir une aurore cette nuit ? Kp, nuages, nuit"
 description: "Une aurore cette nuit ? Il faut assez d’activité pour votre latitude, un ciel sombre et peu de nuages. Le Kp nécessaire à Tromsø, Skye, Chicago ou Amsterdam."
-updated: "2027-01-01T22:00:00+00:00"
+updated: "2027-01-01T21:45:00+00:00"
 permalink: /fr/aurora-forecast/
 key: aurora
 guide: true

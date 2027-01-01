@@ -3,7 +3,7 @@ layout: lightvane
 lang: de
 title: "Wird der Sonnenuntergang heute farbig?"
 description: "Für Abendrot braucht es Wolken weit oben und wenig tief unten. So liest du die Wolkenvorhersage am Nachmittag, und darum lohnt es sich, danach zu bleiben."
-updated: "2027-01-01T22:00:00+00:00"
+updated: "2027-01-01T21:45:00+00:00"
 permalink: /de/sunset-forecast/
 key: sunset
 guide: true

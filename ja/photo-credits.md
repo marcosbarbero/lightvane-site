@@ -3,7 +3,7 @@ layout: lightvane
 lang: ja
 title: "写真のクレジットとライセンス"
 description: "lightvane.appの写真の撮影者と撮影地、写真を使いたいときの問い合わせ方法を紹介します。1枚を除き、すべてMarcos Barberoが撮影したものです。"
-updated: "2027-01-01T22:00:00+00:00"
+updated: "2027-01-01T21:45:00+00:00"
 permalink: /ja/photo-credits/
 key: credits
 ---

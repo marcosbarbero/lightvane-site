@@ -2,7 +2,7 @@
 layout: lightvane
 title: "Photo credits and licensing"
 description: "Who took the photos on lightvane.app, where they were taken, and how to ask if you would like to use one. All but one are by Marcos Barbero."
-updated: "2027-01-01T22:00:00+00:00"
+updated: "2027-01-01T21:45:00+00:00"
 permalink: /photo-credits/
 key: credits
 ---

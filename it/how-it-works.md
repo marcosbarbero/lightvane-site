@@ -3,7 +3,7 @@ layout: lightvane
 lang: it
 title: "Come usare Lightvane: luoghi, probabilità e sveglie"
 description: "Aggiungi i tuoi luoghi, scegli che cosa cerchi, leggi le probabilità e fatti svegliare da Lightvane. Che cosa fa oggi e che cosa è ancora in lavorazione."
-updated: "2027-01-01T22:30:00+00:00"
+updated: "2027-01-01T21:45:00+00:00"
 permalink: /it/how-it-works/
 key: how
 ---

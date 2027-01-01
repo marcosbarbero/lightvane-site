@@ -3,7 +3,7 @@ layout: lightvane
 lang: pt-BR
 title: "O pôr do sol de hoje vai ter cor? Como saber"
 description: "Um pôr do sol colorido precisa de nuvens altas e poucas nuvens baixas. Como ler a previsão de nuvens à tarde, quando estar lá e por que ficar depois."
-updated: "2027-01-01T22:00:00+00:00"
+updated: "2027-01-01T21:45:00+00:00"
 permalink: /pt-br/sunset-forecast/
 key: sunset
 guide: true

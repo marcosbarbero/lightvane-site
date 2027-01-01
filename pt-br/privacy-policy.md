@@ -3,6 +3,7 @@ layout: lightvane
 lang: pt-BR
 title: "Política de privacidade do Lightvane"
 description: "O que o Lightvane guarda no seu celular, o que envia para buscar uma previsão, o que o servidor guarda para as notificações e como apagar tudo."
+updated: "2027-01-01T21:55:00+00:00"
 permalink: /pt-br/privacy-policy/
 key: privacy
 ---
@@ -65,6 +66,14 @@ Cópias de segurança do banco de dados podem guardar isso por cerca de mais dua
 
 A mensagem que chega ao seu celular traz a condição, a hora e o número aleatório do lugar. Quem acrescenta o nome é o seu celular.
 
+## O mapa, que ainda vai chegar
+
+O Lightvane ainda não tem mapa. Ele está sendo criado, e isto é o que vai enviar quando estiver disponível.
+
+Sempre que o app mostrar o mapa, o seu celular vai baixar as partes diretamente de dois serviços: o mapa em si, do OpenFreeMap, com dados do OpenStreetMap, e o relevo, dos Terrain Tiles da Mapzen, hospedados pela Amazon Web Services. Os dois passam a ver o seu endereço IP e qual parte do mapa está aberta. Pode ser a região dos seus lugares. Eles não recebem os lugares em si nem os nomes deles. Essas partes não passam pelo nosso servidor.
+
+Saiba mais nas políticas de privacidade do [OpenFreeMap](https://openfreemap.org/privacy/) e da [Amazon Web Services](https://aws.amazon.com/privacy/).
+
 ## Quem mais recebe alguma coisa
 
 | Quem | O quê | Por quê |
@@ -73,10 +82,12 @@ A mensagem que chega ao seu celular traz a condição, a hora e o número aleat�
 | Apple (iPhone) | A prova de app autêntico, as buscas de lugares, as notificações | São serviços do seu celular |
 | Google (Android) | A prova de app autêntico, as buscas de lugares, as notificações pelo Firebase Cloud Messaging | São serviços do seu celular |
 | Cloudflare | A conexão entre o app e o nosso servidor passa por ela, com o seu endereço IP | Proteção e criptografia |
+| OpenFreeMap (quando houver mapa) | O seu endereço IP e qual parte do mapa está aberta | O mapa |
+| Amazon Web Services (quando houver mapa) | O seu endereço IP e qual parte do mapa está aberta | O relevo do mapa |
 | GitHub | O seu endereço IP quando você abre este site | Hospeda estas páginas |
 {: .stack}
 
-Apple, Google, Cloudflare e GitHub podem tratar esses dados fora da UE, de acordo com as próprias políticas de privacidade.
+Apple, Google, Cloudflare, GitHub e Amazon podem tratar esses dados fora da UE, de acordo com as próprias políticas de privacidade.
 
 Se você permitir nos ajustes do celular, a Apple ou o Google também nos envia relatórios quando o app trava. O Lightvane não acrescenta nada a eles.
 

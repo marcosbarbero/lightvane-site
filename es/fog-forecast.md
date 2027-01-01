@@ -3,7 +3,7 @@ layout: lightvane
 lang: es
 title: "¿Habrá niebla mañana por la mañana? Cómo saberlo"
 description: "¿Niebla mañana? Comprueba cuatro cosas la tarde anterior: noche despejada, casi sin viento, aire húmedo y terreno bajo. Y hasta dónde fiarte del pronóstico."
-updated: "2027-01-01T22:00:00+00:00"
+updated: "2027-01-01T21:45:00+00:00"
 permalink: /es/fog-forecast/
 key: fog
 guide: true

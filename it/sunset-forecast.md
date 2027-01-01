@@ -3,7 +3,7 @@ layout: lightvane
 lang: it
 title: "Stasera il tramonto avrà colore? Come capirlo"
 description: "Per un tramonto colorato servono nuvole in alto e poche nubi basse. Come leggere la previsione delle nuvole nel pomeriggio, quando esserci e perché restare dopo."
-updated: "2027-01-01T22:00:00+00:00"
+updated: "2027-01-01T21:45:00+00:00"
 permalink: /it/sunset-forecast/
 key: sunset
 guide: true

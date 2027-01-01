@@ -3,7 +3,7 @@ layout: lightvane
 lang: de
 title: "Gibt es morgen früh Nebel? So erkennst du es"
 description: "Nebel morgen früh? Prüfe am Abend vorher vier Dinge: klare Nacht, kaum Wind, feuchte Luft und tiefes Gelände. Und wie weit du der Vorhersage trauen kannst."
-updated: "2027-01-01T22:00:00+00:00"
+updated: "2027-01-01T21:45:00+00:00"
 permalink: /de/fog-forecast/
 key: fog
 guide: true

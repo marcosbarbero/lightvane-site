@@ -3,7 +3,7 @@ layout: lightvane
 lang: pt-BR
 title: "Como usar o Lightvane: lugares, chances e alarmes"
 description: "Adicione seus lugares, escolha o que você busca, leia as chances e deixe o Lightvane acordar você. O que ele já faz hoje e o que ainda está em construção."
-updated: "2027-01-01T22:30:00+00:00"
+updated: "2027-01-01T21:45:00+00:00"
 permalink: /pt-br/how-it-works/
 key: how
 ---

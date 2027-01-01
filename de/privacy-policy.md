@@ -3,6 +3,7 @@ layout: lightvane
 lang: de
 title: "Datenschutzerklärung von Lightvane"
 description: "Was Lightvane auf deinem Telefon speichert, was es für eine Vorhersage sendet, was der Server für Mitteilungen aufbewahrt und wie du es löschst."
+updated: "2027-01-01T21:55:00+00:00"
 permalink: /de/privacy-policy/
 key: privacy
 ---
@@ -65,6 +66,14 @@ Sicherungskopien der Datenbank können es noch etwa zwei Wochen länger enthalte
 
 Die Nachricht, die dein Telefon erreicht, enthält die Bedingung, die Uhrzeit und die Zufallszahl des Ortes. Den Namen ergänzt dein Telefon.
 
+## Die Karte, die noch kommt
+
+Lightvane hat noch keine Karte. Sie ist in Arbeit, und das wird sie übertragen, sobald es sie gibt.
+
+Immer wenn die App die Karte zeigt, lädt dein Telefon die Kartenteile direkt von zwei Diensten: die Karte selbst von OpenFreeMap, mit Daten von OpenStreetMap, und die Berge aus den Terrain Tiles von Mapzen, die bei Amazon Web Services liegen. Beide sehen dann deine IP-Adresse und welcher Teil der Karte geöffnet ist. Das kann die Gegend um deine Orte sein. Die Orte selbst und ihre Namen bekommen sie nicht. Die Kartenteile laufen nicht über unseren Server.
+
+Mehr dazu in den Datenschutzerklärungen von [OpenFreeMap](https://openfreemap.org/privacy/) und [Amazon Web Services](https://aws.amazon.com/privacy/).
+
 ## Wer sonst noch etwas erhält
 
 | Wer | Was | Warum |
@@ -73,10 +82,12 @@ Die Nachricht, die dein Telefon erreicht, enthält die Bedingung, die Uhrzeit un
 | Apple (iPhone) | Den Nachweis einer echten App, die Ortssuche, Mitteilungen | Das sind Dienste deines Telefons |
 | Google (Android) | Den Nachweis einer echten App, die Ortssuche, Mitteilungen über Firebase Cloud Messaging | Das sind Dienste deines Telefons |
 | Cloudflare | Die Verbindung zwischen App und Server läuft hindurch, mit deiner IP-Adresse | Schutz und Verschlüsselung |
+| OpenFreeMap (sobald es die Karte gibt) | Deine IP-Adresse und welcher Teil der Karte geöffnet ist | Die Karte |
+| Amazon Web Services (sobald es die Karte gibt) | Deine IP-Adresse und welcher Teil der Karte geöffnet ist | Die Berge auf der Karte |
 | GitHub | Deine IP-Adresse, wenn du diese Website öffnest | Dort liegen diese Seiten |
 {: .stack}
 
-Apple, Google, Cloudflare und GitHub können diese Daten außerhalb der EU verarbeiten, nach ihren eigenen Datenschutzerklärungen.
+Apple, Google, Cloudflare, GitHub und Amazon können diese Daten außerhalb der EU verarbeiten, nach ihren eigenen Datenschutzerklärungen.
 
 Wenn du es in den Einstellungen deines Telefons erlaubst, senden uns Apple oder Google auch Berichte, wenn die App abstürzt. Lightvane fügt ihnen nichts hinzu.
 

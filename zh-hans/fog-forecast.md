@@ -3,7 +3,7 @@ layout: lightvane
 lang: zh-Hans
 title: "明天早上会有雾吗？前一晚这样判断"
 description: "明天早上会不会起雾？前一晚看四件事：晴朗的夜空、微弱的风、潮湿的空气、低洼的地形。也说说雾的预报到底有多可信。"
-updated: "2027-01-01T22:00:00+00:00"
+updated: "2027-01-01T21:45:00+00:00"
 permalink: /zh-hans/fog-forecast/
 key: fog
 guide: true

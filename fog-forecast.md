@@ -2,7 +2,7 @@
 layout: lightvane
 title: "Will there be fog tomorrow morning? How to tell"
 description: "Fog tomorrow morning? Check four things the evening before: a clear night, hardly any wind, damp air and low ground. And see how far a forecast can be trusted."
-updated: "2027-01-01T22:00:00+00:00"
+updated: "2027-01-01T21:45:00+00:00"
 permalink: /fog-forecast/
 key: fog
 guide: true

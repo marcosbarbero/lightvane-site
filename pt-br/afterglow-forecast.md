@@ -8,8 +8,8 @@ key: afterglow
 guide: true
 condition: afterglow
 photo: afterglow
-first_published: "2027-01-01T22:00:00+00:00"
-updated: "2027-01-01T22:00:00+00:00"
+first_published: "2027-01-01T21:45:00+00:00"
+updated: "2027-01-01T21:45:00+00:00"
 ---
 
 # Céu avermelhado: a cor que vem quando o sol se foi

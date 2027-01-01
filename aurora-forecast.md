@@ -2,7 +2,7 @@
 layout: lightvane
 title: "Can I see the aurora tonight? Kp, cloud and darkness"
 description: "Can you see the aurora tonight? It takes enough activity for your latitude, a dark sky and little cloud. Which Kp you need in Tromsø, Skye, Chicago or Hobart."
-updated: "2027-01-01T22:00:00+00:00"
+updated: "2027-01-01T21:45:00+00:00"
 permalink: /aurora-forecast/
 key: aurora
 guide: true

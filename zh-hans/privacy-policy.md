@@ -3,6 +3,7 @@ layout: lightvane
 lang: zh-Hans
 title: "Lightvane 隐私政策"
 description: "Lightvane 在手机上保存什么，为获取预报发送什么，服务器为通知保存什么，以及如何全部删除。"
+updated: "2027-01-01T21:55:00+00:00"
 permalink: /zh-hans/privacy-policy/
 key: privacy
 ---
@@ -65,6 +66,14 @@ Lightvane 是 Marcos Barbero 开发的 iPhone 和 Android App。Marcos Barbero �
 
 发送到手机的消息包含现象、时间和地点的随机编号。名称由手机自行补上。
 
+## 地图（尚未推出）
+
+Lightvane 目前还没有地图，我们正在开发。推出之后，它会发送以下信息。
+
+App 每次显示地图时，手机会直接从两项服务下载内容：地图本身来自 OpenFreeMap，使用 OpenStreetMap 的数据；山脉等地形来自 Mapzen 的 Terrain Tiles，由 Amazon Web Services 托管。这两项服务会看到你的 IP 地址，以及打开的是地图的哪一部分，可能就是你的地点周围的区域。它们不会收到地点本身，也不会收到地点名称。这些地图内容不经过我们的服务器。
+
+详情请参阅 [OpenFreeMap](https://openfreemap.org/privacy/) 和 [Amazon Web Services](https://aws.amazon.com/privacy/) 的隐私政策。
+
 ## 还有谁会收到信息
 
 | 谁 | 什么 | 为什么 |
@@ -73,10 +82,12 @@ Lightvane 是 Marcos Barbero 开发的 iPhone 和 Android App。Marcos Barbero �
 | Apple (iPhone) | 正版证明、地点搜索、通知 | 这些是手机自带的服务 |
 | Google (Android) | 正版证明、地点搜索、通过 Firebase Cloud Messaging 发送的通知 | 这些是手机自带的服务 |
 | Cloudflare | App 与服务器之间的连接经由它传输，包含 IP 地址 | 防护和加密 |
+| OpenFreeMap（地图推出后） | IP 地址，以及打开的是地图的哪一部分 | 地图 |
+| Amazon Web Services（地图推出后） | IP 地址，以及打开的是地图的哪一部分 | 地图上的地形 |
 | GitHub | 打开本网站时的 IP 地址 | 托管这些网页 |
 {: .stack}
 
-Apple、Google、Cloudflare 和 GitHub 可能依据各自的隐私政策，在欧盟以外处理这些数据。
+Apple、Google、Cloudflare、GitHub 和 Amazon 可能依据各自的隐私政策，在欧盟以外处理这些数据。
 
 如果在手机设置中允许，App 崩溃时 Apple 或 Google 也会向我们发送报告。Lightvane 不会往报告里添加任何内容。
 

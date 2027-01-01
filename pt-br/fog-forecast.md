@@ -3,7 +3,7 @@ layout: lightvane
 lang: pt-BR
 title: "Vai ter neblina amanhã de manhã? Como saber"
 description: "Neblina amanhã de manhã? Confira quatro coisas na noite anterior: céu limpo, quase sem vento, ar úmido e terreno baixo. E até onde confiar na previsão."
-updated: "2027-01-01T22:00:00+00:00"
+updated: "2027-01-01T21:45:00+00:00"
 permalink: /pt-br/fog-forecast/
 key: fog
 guide: true

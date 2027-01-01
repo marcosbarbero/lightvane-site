@@ -3,7 +3,7 @@ layout: lightvane
 lang: zh-Hans
 title: "今晚能看到极光吗？看懂 Kp、云量和黑暗时段"
 description: "今晚能不能看到极光？需要活动强度够得到当地纬度、足够黑的天空，还有少云。附特罗姆瑟、斯凯岛、芝加哥等地所需的 Kp 值。"
-updated: "2027-01-01T22:00:00+00:00"
+updated: "2027-01-01T21:45:00+00:00"
 permalink: /zh-hans/aurora-forecast/
 key: aurora
 guide: true

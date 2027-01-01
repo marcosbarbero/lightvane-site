@@ -3,7 +3,7 @@ layout: lightvane
 lang: nl
 title: "Kan ik vannacht poollicht zien? Kp, wolken en donker"
 description: "Vannacht noorderlicht of poollicht zien? Je hebt genoeg activiteit nodig, een donkere lucht en weinig wolken. Welke Kp is nodig in Amsterdam, Skye of Tromsø?"
-updated: "2027-01-01T22:00:00+00:00"
+updated: "2027-01-01T21:45:00+00:00"
 permalink: /nl/aurora-forecast/
 key: aurora
 guide: true

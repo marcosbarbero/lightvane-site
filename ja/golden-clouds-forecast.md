@@ -8,8 +8,8 @@ key: golden
 guide: true
 condition: golden
 photo: golden
-first_published: "2027-01-01T22:00:00+00:00"
-updated: "2027-01-01T22:00:00+00:00"
+first_published: "2027-01-01T21:45:00+00:00"
+updated: "2027-01-01T21:45:00+00:00"
 ---
 
 # 金色の雲：低い太陽と、ちょうどよい雲

@@ -3,7 +3,7 @@ layout: lightvane
 lang: ja
 title: "Lightvaneの使い方：場所、可能性、アラーム"
 description: "場所を追加し、狙う現象を選び、可能性を読み、Lightvaneに起こしてもらう。今できることと、開発中の機能をまとめて紹介します。"
-updated: "2027-01-01T22:30:00+00:00"
+updated: "2027-01-01T21:45:00+00:00"
 permalink: /ja/how-it-works/
 key: how
 ---

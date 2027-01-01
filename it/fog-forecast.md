@@ -3,7 +3,7 @@ layout: lightvane
 lang: it
 title: "Domani mattina ci sarà nebbia? Come capirlo"
 description: "Nebbia domani mattina? Controlla quattro cose la sera prima: notte serena, quasi niente vento, aria umida, terreno basso. E quanto fidarti della previsione."
-updated: "2027-01-01T22:00:00+00:00"
+updated: "2027-01-01T21:45:00+00:00"
 permalink: /it/fog-forecast/
 key: fog
 guide: true

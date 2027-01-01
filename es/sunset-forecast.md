@@ -3,7 +3,7 @@ layout: lightvane
 lang: es
 title: "¿Tendrá color el atardecer de hoy? Cómo saberlo"
 description: "Un atardecer con color necesita nubes altas y pocas nubes bajas. Cómo leer el pronóstico de nubes por la tarde, cuándo estar allí y por qué quedarse después."
-updated: "2027-01-01T22:00:00+00:00"
+updated: "2027-01-01T21:45:00+00:00"
 permalink: /es/sunset-forecast/
 key: sunset
 guide: true

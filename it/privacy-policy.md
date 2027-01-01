@@ -3,6 +3,7 @@ layout: lightvane
 lang: it
 title: "Informativa sulla privacy di Lightvane"
 description: "Che cosa conserva Lightvane sul telefono, che cosa invia per una previsione, che cosa tiene il server per le notifiche e come eliminarlo."
+updated: "2027-01-01T21:55:00+00:00"
 permalink: /it/privacy-policy/
 key: privacy
 ---
@@ -65,6 +66,14 @@ Le copie di backup del database possono contenerlo per altre due settimane circa
 
 Il messaggio che arriva sul telefono contiene la condizione, l’ora e il numero casuale del luogo. Il nome lo aggiunge il telefono.
 
+## La mappa, ancora in arrivo
+
+Lightvane non ha ancora una mappa. È in preparazione, e questo è ciò che invierà quando ci sarà.
+
+Ogni volta che l’app mostrerà la mappa, il tuo telefono ne scaricherà le parti direttamente da due servizi: la mappa vera e propria da OpenFreeMap, con dati di OpenStreetMap, e i rilievi dai Terrain Tiles di Mapzen, ospitati da Amazon Web Services. Entrambi vedono allora il tuo indirizzo IP e quale parte della mappa è aperta. Può essere la zona dei tuoi luoghi. Non ricevono i luoghi stessi né i loro nomi. Queste parti non passano dal nostro server.
+
+Maggiori dettagli nelle informative sulla privacy di [OpenFreeMap](https://openfreemap.org/privacy/) e [Amazon Web Services](https://aws.amazon.com/privacy/).
+
 ## Chi altro riceve qualcosa
 
 | Chi | Che cosa | Perché |
@@ -73,10 +82,12 @@ Il messaggio che arriva sul telefono contiene la condizione, l’ora e il numero
 | Apple (iPhone) | La prova che l’app è autentica, le ricerche di luoghi, le notifiche | Sono servizi del telefono |
 | Google (Android) | La prova che l’app è autentica, le ricerche di luoghi, le notifiche tramite Firebase Cloud Messaging | Sono servizi del telefono |
 | Cloudflare | La connessione tra l’app e il nostro server passa da qui, con il tuo indirizzo IP | Protezione e cifratura |
+| OpenFreeMap (quando ci sarà la mappa) | Il tuo indirizzo IP e quale parte della mappa è aperta | La mappa |
+| Amazon Web Services (quando ci sarà la mappa) | Il tuo indirizzo IP e quale parte della mappa è aperta | I rilievi sulla mappa |
 | GitHub | Il tuo indirizzo IP quando apri questo sito | Ospita queste pagine |
 {: .stack}
 
-Apple, Google, Cloudflare e GitHub possono trattare questi dati fuori dall’UE, secondo le proprie informative sulla privacy.
+Apple, Google, Cloudflare, GitHub e Amazon possono trattare questi dati fuori dall’UE, secondo le proprie informative sulla privacy.
 
 Se lo consenti nelle impostazioni del telefono, Apple o Google ci inviano anche i rapporti quando l’app si blocca. Lightvane non vi aggiunge nulla.
 

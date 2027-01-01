@@ -3,7 +3,7 @@ layout: lightvane
 lang: de
 title: "Sehe ich heute Nacht Polarlicht? Kp, Wolken, Dunkelheit"
 description: "Polarlicht heute Nacht? Es braucht genug Aktivität für deinen Breitengrad, Dunkelheit und wenig Wolken. Welchen Kp-Wert Tromsø, Skye oder Amsterdam brauchen."
-updated: "2027-01-01T22:00:00+00:00"
+updated: "2027-01-01T21:45:00+00:00"
 permalink: /de/aurora-forecast/
 key: aurora
 guide: true

@@ -3,7 +3,7 @@ layout: lightvane
 lang: nl
 title: "Krijgt de zonsondergang vanavond kleur?"
 description: "Voor een kleurrijke zonsondergang heb je hoge wolken nodig en weinig lage. Zo lees je de verwachting in de middag, en daarom blijf je nog even staan."
-updated: "2027-01-01T22:00:00+00:00"
+updated: "2027-01-01T21:45:00+00:00"
 permalink: /nl/sunset-forecast/
 key: sunset
 guide: true

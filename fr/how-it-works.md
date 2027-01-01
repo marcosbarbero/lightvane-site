@@ -3,7 +3,7 @@ layout: lightvane
 lang: fr
 title: "Utiliser Lightvane : lieux, chances et alarmes"
 description: "Ajoutez vos lieux, choisissez ce que vous y cherchez, lisez les chances et laissez Lightvane vous réveiller. Ce qu’elle fait aujourd’hui, et la suite."
-updated: "2027-01-01T22:30:00+00:00"
+updated: "2027-01-01T21:45:00+00:00"
 permalink: /fr/how-it-works/
 key: how
 ---

@@ -3,7 +3,7 @@ layout: lightvane
 lang: zh-Hans
 title: "今天的日落会有霞光吗？看懂云的预报"
 description: "想要绚丽的日落，需要高处有云、低处少云。下午怎样看懂云的预报，什么时候到场，以及为什么日落后要多留一会儿。"
-updated: "2027-01-01T22:00:00+00:00"
+updated: "2027-01-01T21:45:00+00:00"
 permalink: /zh-hans/sunset-forecast/
 key: sunset
 guide: true

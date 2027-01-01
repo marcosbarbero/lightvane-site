@@ -3,7 +3,7 @@ layout: lightvane
 lang: zh-Hans
 title: "照片署名与授权"
 description: "lightvane.app 上的照片由谁拍摄、在哪里拍摄，以及想使用照片时如何联系。除一张外，所有照片均由 Marcos Barbero 拍摄。"
-updated: "2027-01-01T22:00:00+00:00"
+updated: "2027-01-01T21:45:00+00:00"
 permalink: /zh-hans/photo-credits/
 key: credits
 ---

@@ -3,7 +3,7 @@ layout: lightvane
 lang: ja
 title: "明日の朝、霧は出る？前の晩に見分ける方法"
 description: "明日の朝に霧は出るのか。前の晩に確かめたいのは、晴れた夜空、弱い風、湿った空気、低い土地の4つ。霧の予報をどこまで信じてよいかも解説します。"
-updated: "2027-01-01T22:00:00+00:00"
+updated: "2027-01-01T21:45:00+00:00"
 permalink: /ja/fog-forecast/
 key: fog
 guide: true

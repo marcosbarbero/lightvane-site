@@ -3,7 +3,7 @@ layout: lightvane
 lang: zh-Hans
 title: "Lightvane 使用方法：地点、可能性与闹钟"
 description: "添加地点，选择想拍什么，看懂可能性，再让 Lightvane 叫醒你。这里介绍它现在能做什么，以及哪些功能还在开发中。"
-updated: "2027-01-01T22:30:00+00:00"
+updated: "2027-01-01T21:45:00+00:00"
 permalink: /zh-hans/how-it-works/
 key: how
 ---

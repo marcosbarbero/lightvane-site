@@ -2,7 +2,7 @@
 layout: lightvane
 title: "Will tonight's sunset have colour? How to tell"
 description: "A colourful sunset needs cloud high up and a clear gap low down. How to read the cloud forecast in the afternoon, when to be there, and why to stay after sunset."
-updated: "2027-01-01T22:00:00+00:00"
+updated: "2027-01-01T21:45:00+00:00"
 permalink: /sunset-forecast/
 key: sunset
 guide: true

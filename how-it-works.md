@@ -2,7 +2,7 @@
 layout: lightvane
 title: "How to use Lightvane: places, chances and alarms"
 description: "Add your places, choose what you go there for, read the chances and let Lightvane wake you. What it does today, and what is still being built."
-updated: "2027-01-01T22:30:00+00:00"
+updated: "2027-01-01T21:45:00+00:00"
 permalink: /how-it-works/
 key: how
 ---

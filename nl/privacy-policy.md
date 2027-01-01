@@ -3,6 +3,7 @@ layout: lightvane
 lang: nl
 title: "Privacybeleid van Lightvane"
 description: "Wat Lightvane op je telefoon bewaart, wat het verstuurt voor een verwachting, wat de server voor meldingen bewaart en hoe je dat verwijdert."
+updated: "2027-01-01T21:55:00+00:00"
 permalink: /nl/privacy-policy/
 key: privacy
 ---
@@ -65,6 +66,14 @@ In reservekopieën van de database kan het nog ongeveer twee weken langer staan.
 
 Het bericht dat op je telefoon aankomt, bevat de omstandigheid, het tijdstip en het willekeurige nummer van de plek. Je telefoon voegt de naam toe.
 
+## De kaart, die nog komt
+
+Lightvane heeft nog geen kaart. We werken eraan, en dit gaat die versturen zodra hij er is.
+
+Telkens als de app de kaart laat zien, haalt je telefoon de stukken rechtstreeks op bij twee diensten: de kaart zelf bij OpenFreeMap, met gegevens van OpenStreetMap, en de bergen uit de Terrain Tiles van Mapzen, die bij Amazon Web Services staan. Beide zien dan je IP-adres en welk deel van de kaart open is. Dat kan de omgeving van je plekken zijn. De plekken zelf en hun namen krijgen ze niet. Deze stukken lopen niet via onze server.
+
+Meer hierover staat in het privacybeleid van [OpenFreeMap](https://openfreemap.org/privacy/) en [Amazon Web Services](https://aws.amazon.com/privacy/).
+
 ## Wie er nog meer iets krijgt
 
 | Wie | Wat | Waarom |
@@ -73,10 +82,12 @@ Het bericht dat op je telefoon aankomt, bevat de omstandigheid, het tijdstip en 
 | Apple (iPhone) | Het bewijs van een echte app, zoekopdrachten naar plekken, meldingen | Dit zijn diensten van je telefoon |
 | Google (Android) | Het bewijs van een echte app, zoekopdrachten naar plekken, meldingen via Firebase Cloud Messaging | Dit zijn diensten van je telefoon |
 | Cloudflare | De verbinding tussen de app en onze server loopt erdoorheen, met je IP-adres | Bescherming en versleuteling |
+| OpenFreeMap (zodra de kaart er is) | Je IP-adres en welk deel van de kaart open is | De kaart |
+| Amazon Web Services (zodra de kaart er is) | Je IP-adres en welk deel van de kaart open is | De bergen op de kaart |
 | GitHub | Je IP-adres als je deze website opent | Daar staan deze pagina’s |
 {: .stack}
 
-Apple, Google, Cloudflare en GitHub kunnen deze gegevens buiten de EU verwerken, volgens hun eigen privacybeleid.
+Apple, Google, Cloudflare, GitHub en Amazon kunnen deze gegevens buiten de EU verwerken, volgens hun eigen privacybeleid.
 
 Als je dat in de instellingen van je telefoon toestaat, stuurt Apple of Google ons ook een rapport als de app crasht. Lightvane voegt daar niets aan toe.
 

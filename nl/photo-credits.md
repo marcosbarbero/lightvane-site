@@ -3,7 +3,7 @@ layout: lightvane
 lang: nl
 title: "Fotoverantwoording en licenties"
 description: "Wie de foto’s op lightvane.app heeft gemaakt, waar ze zijn genomen en hoe je vraagt of je er een mag gebruiken. Op één na zijn ze van Marcos Barbero."
-updated: "2027-01-01T22:00:00+00:00"
+updated: "2027-01-01T21:45:00+00:00"
 permalink: /nl/photo-credits/
 key: credits
 ---

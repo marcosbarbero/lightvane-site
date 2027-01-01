@@ -3,7 +3,7 @@ layout: lightvane
 lang: de
 title: "So benutzt du Lightvane: Orte, Chancen und Wecker"
 description: "Orte hinzufügen, auswählen, wofür du hinfährst, Chancen lesen und dich wecken lassen. Was Lightvane heute kann und woran noch gebaut wird."
-updated: "2027-01-01T22:30:00+00:00"
+updated: "2027-01-01T21:45:00+00:00"
 permalink: /de/how-it-works/
 key: how
 ---

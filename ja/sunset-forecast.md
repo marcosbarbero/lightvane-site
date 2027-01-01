@@ -3,7 +3,7 @@ layout: lightvane
 lang: ja
 title: "今日の夕焼けは色づく？雲の予報の見方"
 description: "夕焼けが色づくには、高い雲があり、低い雲が少ないことが大切です。午後に雲の予報を読む方法、現地にいたい時間、日の入り後も残る理由を解説します。"
-updated: "2027-01-01T22:00:00+00:00"
+updated: "2027-01-01T21:45:00+00:00"
 permalink: /ja/sunset-forecast/
 key: sunset
 guide: true

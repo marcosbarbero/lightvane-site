@@ -3,7 +3,7 @@ layout: lightvane
 lang: nl
 title: "Lightvane gebruiken: plekken, kansen en wekkers"
 description: "Voeg je plekken toe, kies waarvoor je er komt, lees de kansen en laat je wekken door Lightvane. Wat het nu al doet en waar nog aan wordt gebouwd."
-updated: "2027-01-01T22:30:00+00:00"
+updated: "2027-01-01T21:45:00+00:00"
 permalink: /nl/how-it-works/
 key: how
 ---

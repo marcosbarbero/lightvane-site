@@ -8,8 +8,8 @@ key: storm
 guide: true
 condition: storm
 photo: storm
-first_published: "2027-01-01T22:00:00+00:00"
-updated: "2027-01-01T22:00:00+00:00"
+first_published: "2027-01-01T21:45:00+00:00"
+updated: "2027-01-01T21:45:00+00:00"
 ---
 
 # Luz de tormenta: sol bajo y cielo oscuro

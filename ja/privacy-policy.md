@@ -3,6 +3,7 @@ layout: lightvane
 lang: ja
 title: "Lightvaneプライバシーポリシー"
 description: "Lightvaneが端末に保存するもの、予報のために送るもの、通知のためにサーバーが保存するもの、そしてその削除方法について説明します。"
+updated: "2027-01-01T21:55:00+00:00"
 permalink: /ja/privacy-policy/
 key: privacy
 ---
@@ -65,6 +66,14 @@ Lightvaneがおおよその位置情報を求めるのは、**現在地を使う
 
 端末に届くメッセージに含まれるのは、現象、時刻、場所のランダムな番号です。名前は端末が付け加えます。
 
+## 地図（開発中）
+
+Lightvaneにはまだ地図がありません。現在開発中で、公開後は次の情報が送られます。
+
+アプリが地図を表示するたびに、スマートフォンは2つのサービスから直接データを読み込みます。地図そのものはOpenFreeMap（OpenStreetMapのデータを使用）から、山などの地形はAmazon Web Servicesに置かれたMapzenのTerrain Tilesからです。このとき両方のサービスに、IPアドレスと、地図のどの部分を開いているかが伝わります。登録した場所の周辺である場合もあります。場所そのものや名前は伝わりません。地図のデータはLightvaneのサーバーを通りません。
+
+詳しくは、[OpenFreeMap](https://openfreemap.org/privacy/)と[Amazon Web Services](https://aws.amazon.com/privacy/)のプライバシーポリシーをご覧ください。
+
 ## ほかに情報を受け取る相手
 
 | 相手 | 内容 | 理由 |
@@ -73,10 +82,12 @@ Lightvaneがおおよその位置情報を求めるのは、**現在地を使う
 | Apple（iPhone） | 正規アプリの証明、場所の検索、通知 | 端末のサービスのため |
 | Google（Android） | 正規アプリの証明、場所の検索、Firebase Cloud Messagingによる通知 | 端末のサービスのため |
 | Cloudflare | アプリとサーバーの間の通信が経由します。IPアドレスを含みます | 保護と暗号化 |
+| OpenFreeMap（地図の公開後） | IPアドレスと、地図のどの部分を開いているか | 地図 |
+| Amazon Web Services（地図の公開後） | IPアドレスと、地図のどの部分を開いているか | 地図の地形 |
 | GitHub | このウェブサイトを開いたときのIPアドレス | ページを公開しているため |
 {: .stack}
 
-Apple、Google、Cloudflare、GitHubは、それぞれのプライバシーポリシーに従い、これらのデータをEU域外で扱うことがあります。
+Apple、Google、Cloudflare、GitHub、Amazonは、それぞれのプライバシーポリシーに従い、これらのデータをEU域外で扱うことがあります。
 
 端末の設定で許可している場合、アプリがクラッシュしたときにAppleまたはGoogleから報告が届きます。Lightvaneがそこに情報を加えることはありません。
 

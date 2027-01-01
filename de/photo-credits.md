@@ -3,7 +3,7 @@ layout: lightvane
 lang: de
 title: "Bildnachweise und Lizenzen"
 description: "Wer die Fotos auf lightvane.app gemacht hat, wo das war und wie du fragst, wenn du eines verwenden möchtest. Alle bis auf eines sind von Marcos Barbero."
-updated: "2027-01-01T22:00:00+00:00"
+updated: "2027-01-01T21:45:00+00:00"
 permalink: /de/photo-credits/
 key: credits
 ---

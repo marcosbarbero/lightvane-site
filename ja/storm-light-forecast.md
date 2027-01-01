@@ -8,8 +8,8 @@ key: storm
 guide: true
 condition: storm
 photo: storm
-first_published: "2027-01-01T22:00:00+00:00"
-updated: "2027-01-01T22:00:00+00:00"
+first_published: "2027-01-01T21:45:00+00:00"
+updated: "2027-01-01T21:45:00+00:00"
 ---
 
 # 嵐の光：暗い空の下に差す低い太陽

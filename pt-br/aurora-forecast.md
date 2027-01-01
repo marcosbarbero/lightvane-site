@@ -3,7 +3,7 @@ layout: lightvane
 lang: pt-BR
 title: "Dá para ver a aurora hoje à noite? Kp, nuvens e escuridão"
 description: "Vai dar para ver a aurora hoje? É preciso atividade para a sua latitude, escuridão e poucas nuvens. O Kp necessário em Tromsø, Skye, Chicago ou Hobart."
-updated: "2027-01-01T22:00:00+00:00"
+updated: "2027-01-01T21:45:00+00:00"
 permalink: /pt-br/aurora-forecast/
 key: aurora
 guide: true

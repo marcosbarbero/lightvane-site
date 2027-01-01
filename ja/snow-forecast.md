@@ -8,8 +8,8 @@ key: snow
 guide: true
 condition: snow
 photo: snow
-first_published: "2027-01-01T22:00:00+00:00"
-updated: "2027-01-01T22:00:00+00:00"
+first_published: "2027-01-01T21:45:00+00:00"
+updated: "2027-01-01T21:45:00+00:00"
 ---
 
 # 雪：足跡がつく前に

@@ -3,7 +3,7 @@ layout: lightvane
 lang: it
 title: "Stanotte si vede l’aurora? Kp, nuvole e buio"
 description: "Si vedrà l’aurora stanotte? Serve attività sufficiente per la tua latitudine, un cielo buio e poche nuvole. Il Kp che serve a Tromsø, Skye, Chicago o Hobart."
-updated: "2027-01-01T22:00:00+00:00"
+updated: "2027-01-01T21:45:00+00:00"
 permalink: /it/aurora-forecast/
 key: aurora
 guide: true

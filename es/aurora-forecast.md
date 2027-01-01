@@ -3,7 +3,7 @@ layout: lightvane
 lang: es
 title: "¿Puedo ver la aurora esta noche? Kp, nubes y oscuridad"
 description: "¿Se verá la aurora esta noche? Hace falta actividad suficiente para tu latitud, oscuridad y pocas nubes. Qué Kp necesitan Tromsø, Skye, Chicago o Madrid."
-updated: "2027-01-01T22:00:00+00:00"
+updated: "2027-01-01T21:45:00+00:00"
 permalink: /es/aurora-forecast/
 key: aurora
 guide: true

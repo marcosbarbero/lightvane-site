@@ -3,7 +3,7 @@ layout: lightvane
 lang: ja
 title: "今夜、オーロラは見える？Kp指数・雲・暗さの見方"
 description: "今夜オーロラは見えるのか。必要なのは、その緯度まで届く活動、暗い空、少ない雲です。トロムソ、スカイ島、シカゴなどで必要なKp指数も紹介します。"
-updated: "2027-01-01T22:00:00+00:00"
+updated: "2027-01-01T21:45:00+00:00"
 permalink: /ja/aurora-forecast/
 key: aurora
 guide: true

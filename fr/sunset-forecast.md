@@ -3,7 +3,7 @@ layout: lightvane
 lang: fr
 title: "Le coucher de soleil sera-t-il coloré ce soir ?"
 description: "Un coucher de soleil coloré demande des nuages en altitude et peu de nuages bas. Comment lire la prévision l’après-midi, quand y être et pourquoi rester après."
-updated: "2027-01-01T22:00:00+00:00"
+updated: "2027-01-01T21:45:00+00:00"
 permalink: /fr/sunset-forecast/
 key: sunset
 guide: true
