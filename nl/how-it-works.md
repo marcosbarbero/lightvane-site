@@ -19,6 +19,8 @@ Tik op **Mijn locatie gebruiken** of zoek een stad, meer of berg. De eerste zoek
 
 Alles wat op een plek kan gebeuren, staat eerst aan: mist, gouden wolken, avondrood, heldere nachten, poollicht, sneeuw en onweerslicht, en aan de kust ook getij en golven. Open de plek en zet uit waar je niet voor komt. Wat er niet kan gebeuren, wordt niet aangeboden.
 
+{% include lightvane/screens.html a="add-iphone" b="choose-android" %}
+
 ## 3. Lees de kansen
 
 Bovenaan het beginscherm staat de beste kans: waar, wanneer en hoe zeker. Sleep door de uren eronder en zie hoe de temperatuur, de wind en het zicht veranderen. Daaronder heeft elke plek de komende vijf dagen. Een pictogram is een kans, en ‘+2’ betekent dat er die dag nog twee zijn.
@@ -31,6 +33,8 @@ Tik op de naam van een plek om te zien waarom er een kans is, hoe laat de zon op
 | Mogelijk | Het kan gebeuren, maar iets kan in de weg zitten. Bij mist staat er ‘ongeveer 4 op 10’, [zo vaak kwam het uit toen we telden]({{ site.baseurl }}/nl/fog-forecast-accuracy/) |
 | Kleine kans | Bij mist ongeveer 3 op 10 |
 | Ik kan de lucht nu niet beoordelen | In de verwachting ontbreken gegevens die nodig zijn. Lightvane gokt niet |
+
+{% include lightvane/screens.html a="home-iphone" b="home-android" %}
 
 ## 4. Laat je wekken
 
@@ -45,6 +49,8 @@ Op de iPhone werkt de wekker met iOS 26 of nieuwer. Op oudere versies staat er *
 ## 5. Zet het op je beginscherm
 
 Widgets laten de volgende kans en de komende dagen op je plekken zien, op iPhone en Android. Op de iPhone zijn er ook voor het toegangsscherm. Ze lopen zonder verbinding gewoon met de klok mee. Is de verwachting ouder dan zes uur, dan staat erbij hoe oud.
+
+{% include lightvane/screens.html a="widget-iphone" b="widget-android" %}
 
 ## Wat je nodig hebt
 

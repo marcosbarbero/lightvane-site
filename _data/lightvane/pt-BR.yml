@@ -9,7 +9,7 @@ nav:
   home: Início
 hero:
   h1: Vale a pena levantar?
-  lead: O Lightvane acompanha os lugares que você fotografa e diz, com até cinco dias de antecedência, quando o céu vale a viagem.
+  lead: O Lightvane é um app de previsões para fotografia. Ele acompanha seus lugares e diz, com até cinco dias de antecedência, quando o céu vale a viagem.
   soon: Em breve para iPhone e Android.
   app_store: Baixar na App Store
   google_play: Baixar no Google Play
@@ -53,7 +53,6 @@ places:
   h2: Todos os seus lugares, a melhor chance primeiro
   body: O topo da tela mostra aonde ir agora e a que horas estar lá. Abaixo, cada lugar que você adicionou mostra os próximos cinco dias.
   more: Deslize pelas horas para ver como o céu, o vento e a visibilidade mudam.
-  alt: Desenho da tela inicial do Lightvane, em inglês. Em Reine, há chance de aurora na segunda-feira das 21:00 às 02:00, acima de uma lista de cinco lugares com ícones para os próximos cinco dias.
 wake:
   h2: Ele confere de novo antes de acordar você
   body: Toque em “Me acorde” e diga quanto tempo leva para chegar lá. O Lightvane confere a previsão mais recente antes do alarme. Se a chance sumiu, ele fica em silêncio e você continua dormindo.

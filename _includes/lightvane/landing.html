@@ -2,7 +2,7 @@
 {%- assign t = site.data.lightvane[lang] -%}
 {%- assign img = site.baseurl | append: "/assets/lightvane/img" -%}
 <section class="hero">
-  <picture><source media="(max-width:44rem)" srcset="{{ img }}/fog-zaanse-schans-netherlands-phone.webp">{% include lightvane/photo.html key="fog" sizes="100vw" first=true %}</picture>
+  <picture><source media="(max-width:44rem)" srcset="{{ img }}/fog-zaanse-schans-netherlands-phone.webp">{% include lightvane/photo.html key="fog" sizes="100vw" hero=true %}</picture>
   <div>
     <h1>{{ t.hero.h1 }}</h1>
     <p class="lead">{{ t.hero.lead }}</p>
@@ -26,8 +26,8 @@
 
 <section class="places">
   <figure>
-    <img class="phone" src="{{ img }}/{{ t.places.image | default: "home-en.webp" }}" alt="{{ t.places.alt }}" width="780" height="1688" loading="lazy">
-    {% if site.data.lightvane_site.drawing %}<figcaption>{{ site.data.lightvane_site.drawing[lang] }}</figcaption>{% endif %}
+    {% include lightvane/screen.html shot="home-iphone" sizes="(max-width:60rem) 20rem, 24rem" %}
+    <figcaption>{{ site.data.screens.caption[lang] }}</figcaption>
   </figure>
   <div>
     <h2>{{ t.places.h2 }}</h2>

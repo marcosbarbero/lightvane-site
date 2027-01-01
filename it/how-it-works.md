@@ -19,6 +19,8 @@ Tocca **Usa la mia posizione** oppure cerca una città, un lago o una montagna. 
 
 Tutto quello che in un luogo può succedere all’inizio è attivo: nebbia, nuvole dorate, cielo infuocato, notti serene, aurora, neve e luce di temporale, e sulla costa anche marea e onde. Apri il luogo e disattiva quello che non ti interessa. Quello che lì non può succedere non viene proposto.
 
+{% include lightvane/screens.html a="add-iphone" b="choose-android" %}
+
 ## 3. Leggi le probabilità
 
 In alto nella schermata iniziale c’è l’occasione migliore: dove, quando e quanto è sicura. Scorri le ore qui sotto per vedere come cambiano la temperatura, il vento e la visibilità. Più in basso, ogni luogo mostra i suoi prossimi cinque giorni. Un’icona è un’occasione, e «+2» vuol dire che quel giorno ce ne sono altre due.
@@ -31,6 +33,8 @@ Tocca il nome di un luogo per vedere perché c’è un’occasione, a che ora so
 | Possibile | Può succedere, ma qualcosa potrebbe disturbare. Per la nebbia dice «circa 4 su 10», [la frequenza che abbiamo misurato]({{ site.baseurl }}/it/fog-forecast-accuracy/) |
 | Poco probabile | Per la nebbia, circa 3 su 10 |
 | Ora non riesco a valutare il cielo | Alla previsione mancano i dati che servono. Lightvane non tira a indovinare |
+
+{% include lightvane/screens.html a="home-iphone" b="home-android" %}
 
 ## 4. Fatti svegliare
 
@@ -45,6 +49,8 @@ Su iPhone le sveglie richiedono iOS 26 o successivo. Con le versioni precedenti 
 ## 5. Mettila nella schermata Home
 
 I widget mostrano la prossima occasione e i giorni seguenti nei tuoi luoghi, su iPhone e su Android. Su iPhone ce ne sono anche per la schermata di blocco. Seguono l’orologio anche senza connessione. Se la previsione ha più di sei ore, ne mostrano l’età.
+
+{% include lightvane/screens.html a="widget-iphone" b="widget-android" %}
 
 ## Che cosa ti serve
 

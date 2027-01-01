@@ -13,7 +13,7 @@ photo: aurora
 
 Sí, si coinciden tres cosas: actividad suficiente para llegar a tu latitud, un cielo oscuro y pocas nubes. Si falta una, no hay nada que ver, por muy emocionantes que suenen las noticias.
 
-## 1. ¿Qué Kp necesita tu lugar?
+## 1. El índice Kp explicado: ¿cuál necesita tu lugar?
 
 El Kp es una escala de 0 a 9 que indica cuánto se altera el campo magnético de la Tierra. Cuanto más sube, más se aleja la aurora de los polos. Lo que cuenta es tu latitud magnética, que no es la misma que la del mapa. Por eso es más fácil ver una aurora en Chicago que en Viena, aunque Viena está más al norte.
 

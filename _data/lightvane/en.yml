@@ -6,7 +6,7 @@ description: "Lightvane watches the places you photograph and tells you up to fi
 nav: {support: Support, privacy: Privacy, home: Home}
 hero:
   h1: Is it worth getting up?
-  lead: Lightvane watches the places you photograph and tells you, up to five days ahead, when the sky is worth the trip.
+  lead: Lightvane is a forecast app for photographers. It watches your places and tells you, up to five days ahead, when the sky is worth the trip.
   soon: Coming to iPhone and Android.
   app_store: Get it on the App Store
   google_play: Get it on Google Play
@@ -26,7 +26,6 @@ places:
   h2: All your places, best chance first
   body: The top of the screen shows where to go next and when to be there. Below it, every place you added has its next five days.
   more: Drag through the hours to see how the sky, the wind and the visibility change.
-  alt: Design drawing of Lightvane’s home screen. Aurora is possible on Monday from 21:00 to 02:00 at Reine, above a list of five places with icons for the next five days.
 wake:
   h2: It looks again before it wakes you
   body: Tap Wake me and say how long you need to get there. Lightvane checks the newest forecast before the alarm. If the chance is gone, it stays silent and you sleep on.

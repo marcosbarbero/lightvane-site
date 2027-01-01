@@ -1,0 +1,51 @@
+# Real captures of the app, lightvane-<screen>-<phone>-<width>.webp. The weather in them is made up, so the caption says so.
+caption:
+  en: The app in English, with an example forecast.
+  de: Die App auf Englisch, mit einer Beispielvorhersage.
+  es: La aplicación en inglés, con un pronóstico de ejemplo.
+  fr: L’app en anglais, avec une prévision d’exemple.
+  it: L’app in inglese, con una previsione di esempio.
+  nl: De app in het Engels, met een voorbeeldverwachting.
+  pt-BR: O app em inglês, com uma previsão de exemplo.
+  ja: 英語表示のアプリ。予報は見本です。
+  zh-Hans: App 为英文界面，预报仅为示例。
+home:
+  en: 'Lightvane’s home screen: aurora is likely at Reine tomorrow from 16:00, above a list of six places with icons for the next five days'
+  de: 'Startbildschirm von Lightvane: In Reine ist morgen ab 16:00 Uhr Polarlicht wahrscheinlich, darunter sechs Orte mit Symbolen für die nächsten fünf Tage'
+  es: 'Pantalla de inicio de Lightvane: aurora probable en Reine mañana desde las 16:00, sobre una lista de seis lugares con iconos para los próximos cinco días'
+  fr: 'Écran d’accueil de Lightvane : aurore probable à Reine demain dès 16:00, au-dessus d’une liste de six lieux avec des icônes pour les cinq prochains jours'
+  it: 'Schermata iniziale di Lightvane: aurora probabile a Reine domani dalle 16:00, sopra un elenco di sei luoghi con le icone dei prossimi cinque giorni'
+  nl: 'Beginscherm van Lightvane: in Reine is morgen vanaf 16:00 uur poollicht waarschijnlijk, boven een lijst van zes plekken met pictogrammen voor de komende vijf dagen'
+  pt-BR: 'Tela inicial do Lightvane: aurora provável em Reine amanhã a partir das 16:00, acima de uma lista de seis lugares com ícones para os próximos cinco dias'
+  ja: Lightvaneのホーム画面。レーヌで明日16:00からオーロラの可能性が高く、その下に6つの場所と5日間のアイコンが並ぶ
+  zh-Hans: Lightvane 主屏幕：雷讷明天 16:00 起很可能出现极光，下方是六个地点和未来五天的图标
+add:
+  en: 'Adding a place: a search for Tromsø shows results with the next chance there, above the list of your places'
+  de: 'Einen Ort hinzufügen: Die Suche nach Tromsø zeigt Ergebnisse mit der nächsten Chance dort, darunter deine Orte'
+  es: 'Añadir un lugar: la búsqueda de Tromsø muestra resultados con la próxima oportunidad allí, sobre la lista de tus lugares'
+  fr: 'Ajouter un lieu : la recherche de Tromsø montre des résultats avec la prochaine chance sur place, au-dessus de la liste de vos lieux'
+  it: 'Aggiungere un luogo: la ricerca di Tromsø mostra i risultati con la prossima occasione lì, sopra l’elenco dei tuoi luoghi'
+  nl: 'Een plek toevoegen: zoeken naar Tromsø geeft resultaten met de volgende kans daar, boven de lijst met je plekken'
+  pt-BR: 'Adicionar um lugar: a busca por Tromsø mostra resultados com a próxima chance ali, acima da lista dos seus lugares'
+  ja: 場所の追加画面。トロムソを検索すると、そこで次に来るチャンスが結果に表示され、その下に登録した場所が並ぶ
+  zh-Hans: 添加地点：搜索特罗姆瑟，结果会显示那里的下一次机会，下方是已添加的地点
+choose:
+  en: 'Choosing what you go to a place for: fog, golden clouds, clear night, storm light, tide and waves are on, afterglow is off'
+  de: 'Auswählen, wofür du an einen Ort fährst: Nebel, goldene Wolken, klare Nacht, Gewitterlicht, Gezeiten und Wellen sind an, Dämmerungsrot ist aus'
+  es: 'Elegir qué buscas en un lugar: niebla, nubes doradas, noche despejada, luz de tormenta, marea y olas están activadas, el arrebol no'
+  fr: 'Choisir ce que vous cherchez dans un lieu : brouillard, nuages dorés, nuit claire, lumière d’orage, marée et vagues sont activés, l’embrasement du ciel ne l’est pas'
+  it: 'Scegliere che cosa cerchi in un luogo: nebbia, nuvole dorate, notte serena, luce di temporale, marea e onde sono attive, il cielo infuocato no'
+  nl: 'Kiezen waarvoor je naar een plek gaat: mist, gouden wolken, heldere nacht, onweerslicht, getij en golven staan aan, avondrood staat uit'
+  pt-BR: 'Escolher o que você busca em um lugar: neblina, nuvens douradas, noite limpa, luz de tempestade, maré e ondas estão ativadas, céu avermelhado não'
+  ja: 場所で狙うものを選ぶ画面。霧、金色の雲、澄んだ夜空、嵐の光、潮と波がオン、朝焼け・夕焼けがオフ
+  zh-Hans: 选择去一个地点拍什么：雾、金色的云、晴夜、风暴之光、潮汐与海浪已打开，霞光已关闭
+widget:
+  en: A Lightvane widget with the next chance at a saved place
+  de: Ein Widget von Lightvane mit der nächsten Chance an einem gespeicherten Ort
+  es: Un widget de Lightvane con la próxima oportunidad en un lugar guardado
+  fr: Un widget Lightvane avec la prochaine chance dans un lieu enregistré
+  it: Un widget di Lightvane con la prossima occasione in un luogo salvato
+  nl: Een widget van Lightvane met de volgende kans op een bewaarde plek
+  pt-BR: Um widget do Lightvane com a próxima chance em um lugar salvo
+  ja: 保存した場所の次のチャンスを示すLightvaneのウィジェット
+  zh-Hans: Lightvane 小组件，显示已保存地点的下一次机会

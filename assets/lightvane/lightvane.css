@@ -49,6 +49,10 @@ figcaption{margin-top:.6rem;color:var(--quiet);font-size:1rem}
 
 .places{margin-top:var(--gap);background:#161f27;color:#fff;padding:var(--gap) var(--edge);display:grid;grid-template-columns:minmax(0,24rem) minmax(0,36rem);gap:clamp(2.5rem,8vw,8rem);align-items:center;justify-content:center}
 .phone{width:100%;border-radius:15.5%/7.2%;box-shadow:0 0 0 9px #05070f,0 0 0 11px #4a5864}
+.phone.android{border-radius:9%/4.1%}
+.widget{width:100%;border-radius:12px}
+.doc .screens{margin:2rem 0 2.5rem;display:grid;grid-template-columns:repeat(2,minmax(0,15rem));gap:1.5rem 2.75rem;align-items:start;justify-content:center;padding:0 11px}
+.screens figcaption{grid-column:1/-1;text-align:center}
 .places p{margin-top:1.25rem;color:#cfd8df}
 .places p+h2{margin-top:clamp(3rem,5vw,4.5rem)}
 .places a{color:#9ccbe6}

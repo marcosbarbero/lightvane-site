@@ -13,7 +13,7 @@ photo: aurora
 
 Oui, si trois choses sont réunies : une activité assez forte pour atteindre votre latitude, un ciel sombre et peu de nuages. S’il en manque une, il n’y a rien à voir, aussi enthousiasmantes que soient les nouvelles.
 
-## 1. Quel Kp faut-il pour votre lieu ?
+## 1. L’indice Kp expliqué : lequel faut-il pour votre lieu ?
 
 Le Kp est une échelle de 0 à 9 qui mesure la perturbation du champ magnétique terrestre. Plus il monte, plus l’aurore s’étend loin des pôles. Ce qui compte est votre latitude magnétique, différente de celle de la carte. C’est pourquoi on voit plus facilement une aurore à Chicago qu’à Vienne, pourtant située plus au nord.
 

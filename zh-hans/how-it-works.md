@@ -19,6 +19,8 @@ Lightvane 还没有在应用商店上架。本页介绍它现在能做什么。�
 
 一个地点可能出现的现象，一开始全部打开：雾、金色的云、霞光、晴夜、极光、雪和风暴之光，海边还有潮汐与海浪。打开地点，关掉不打算拍的。那里不可能出现的，不会提供。
 
+{% include lightvane/screens.html a="add-iphone" b="choose-android" %}
+
 ## 3. 看懂可能性
 
 主屏幕顶部是最好的机会：在哪里、什么时候、有多大把握。拖动下方的时间，可以看到气温、风和能见度如何变化。再往下，每个地点都有未来五天的情况。一个图标代表一次机会，“+2”表示当天还有两次。
@@ -31,6 +33,8 @@ Lightvane 还没有在应用商店上架。本页介绍它现在能做什么。�
 | 有可能 | 可能出现，但也许有什么会碍事。雾会注明“约十次中有 4 次”，这是[我们统计出的比例]({{ site.baseurl }}/zh-hans/fog-forecast-accuracy/) |
 | 可能性较小 | 对雾来说，约十次中有 3 次 |
 | 目前无法判断天空状况 | 预报缺少必要的数据。Lightvane 不会乱猜 |
+
+{% include lightvane/screens.html a="home-iphone" b="home-android" %}
 
 ## 4. 让它叫醒你
 
@@ -45,6 +49,8 @@ Lightvane 还没有在应用商店上架。本页介绍它现在能做什么。�
 ## 5. 放到主屏幕上
 
 小组件会显示各地点的下一次机会和接下来几天的情况，iPhone 和 Android 都有。iPhone 还有锁定屏幕小组件。没有网络时，它们也会随时间更新。预报超过六小时，就会显示它是多久之前的。
+
+{% include lightvane/screens.html a="widget-iphone" b="widget-android" %}
 
 ## 需要什么
 

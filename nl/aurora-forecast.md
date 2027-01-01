@@ -13,7 +13,7 @@ photo: aurora
 
 Ja, als drie dingen samenvallen: activiteit die sterk genoeg is voor jouw breedtegraad, een donkere lucht en weinig wolken. Ontbreekt er een, dan valt er niets te zien, hoe spannend het nieuws ook klinkt.
 
-## 1. Welke Kp heeft jouw plek nodig?
+## 1. De Kp-index uitgelegd: welke Kp heeft jouw plek nodig?
 
 Kp is een schaal van 0 tot 9 voor hoe verstoord het magnetisch veld van de aarde is. Hoe hoger, hoe verder het poollicht van de polen af komt. Het gaat om je magnetische breedtegraad, en die is anders dan die op de kaart. Daarom zie je in Chicago makkelijker poollicht dan in Wenen, terwijl Wenen noordelijker ligt.
 

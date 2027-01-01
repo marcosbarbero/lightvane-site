@@ -19,6 +19,8 @@ Toca **Usar mi ubicación** o busca una ciudad, un lago o una montaña. Los prim
 
 Todo lo que puede ocurrir en un lugar empieza activado: niebla, nubes doradas, arrebol, noches despejadas, aurora, nieve y luz de tormenta, y en la costa también marea y olas. Abre el lugar y desactiva lo que no vas a buscar. Lo que no puede ocurrir allí no se ofrece.
 
+{% include lightvane/screens.html a="add-iphone" b="choose-android" %}
+
 ## 3. Lee las probabilidades
 
 Arriba en la pantalla de inicio está la mejor oportunidad: dónde, cuándo y con qué seguridad. Desliza por las horas de debajo para ver cómo cambian la temperatura, el viento y la visibilidad. Más abajo, cada lugar muestra sus próximos cinco días. Un icono es una oportunidad, y «+2» significa que ese día hay dos más.
@@ -31,6 +33,8 @@ Toca el nombre de un lugar para ver por qué hay una oportunidad, a qué hora sa
 | Posible | Puede ocurrir, pero algo podría estorbar. En la niebla dice «unas 4 de cada 10», [la frecuencia que medimos]({{ site.baseurl }}/es/fog-forecast-accuracy/) |
 | Poco probable | En la niebla, unas 3 de cada 10 |
 | Ahora no puedo valorar el cielo | Al pronóstico le faltan los datos necesarios. No se inventa nada |
+
+{% include lightvane/screens.html a="home-iphone" b="home-android" %}
 
 ## 4. Deja que te despierte
 
@@ -45,6 +49,8 @@ En el iPhone, las alarmas necesitan iOS 26 o posterior. En versiones anteriores 
 ## 5. Ponlo en tu pantalla de inicio
 
 Los widgets muestran la próxima oportunidad y los días siguientes en tus lugares, en iPhone y en Android. En el iPhone también los hay para la pantalla de bloqueo. Siguen el reloj aunque no haya conexión. Si el pronóstico tiene más de seis horas, muestran su antigüedad.
+
+{% include lightvane/screens.html a="widget-iphone" b="widget-android" %}
 
 ## Qué necesitas
 

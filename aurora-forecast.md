@@ -12,7 +12,7 @@ photo: aurora
 
 You can if three things come together: activity strong enough to reach your latitude, a dark sky, and little cloud. If one is missing, there is nothing to see, however exciting the news sounds.
 
-## 1. Which Kp does your place need?
+## 1. The Kp index explained: which Kp does your place need?
 
 Kp is a scale from 0 to 9 for how disturbed the Earth's magnetic field is. The higher it goes, the farther the aurora spreads from the poles. What counts is your magnetic latitude, which differs from the one on the map. That is why Chicago can see an aurora more easily than Vienna, although Vienna lies farther north.
 

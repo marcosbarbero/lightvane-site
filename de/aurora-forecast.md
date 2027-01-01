@@ -13,7 +13,7 @@ photo: aurora
 
 Ja, wenn drei Dinge zusammenkommen: genug Aktivität für deinen Breitengrad, ein dunkler Himmel und wenig Wolken. Fehlt eines davon, gibt es nichts zu sehen, auch wenn die Nachrichten noch so aufregend klingen.
 
-## 1. Welchen Kp-Wert braucht dein Ort?
+## 1. Der Kp-Index erklärt: Welchen Wert braucht dein Ort?
 
 Kp ist eine Skala von 0 bis 9 dafür, wie stark das Magnetfeld der Erde gestört ist. Je höher der Wert, desto weiter reicht das Polarlicht von den Polen weg. Entscheidend ist deine magnetische Breite, und die ist anders als die auf der Landkarte. Deshalb sieht man in Chicago leichter Polarlicht als in Wien, obwohl Wien weiter nördlich liegt.
 

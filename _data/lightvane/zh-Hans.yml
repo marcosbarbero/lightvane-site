@@ -9,7 +9,7 @@ nav:
   home: 首页
 hero:
   h1: 值得早起吗？
-  lead: Lightvane 守望常拍的地点，最多提前五天告诉你，哪天的天空值得出门。
+  lead: Lightvane 是为摄影打造的预报 App。它守望你选择的地点，最多提前五天告诉你，哪天的天空值得出门。
   soon: 即将登陆 iPhone 和 Android。
   app_store: 在 App Store 下载
   google_play: 在 Google Play 下载
@@ -53,7 +53,6 @@ places:
   h2: 所有地点，机会最大的排在最前
   body: 屏幕顶部显示接下来该去哪里、几点到。下方是添加的每个地点未来五天的情况。
   more: 拖动时间，就能看到天空、风和能见度如何变化。
-  alt: Lightvane 主屏幕设计图，界面为英文。雷讷周一 21:00 至 2:00 可能出现极光，下方列出五个地点和未来五天的图标。
 wake:
   h2: 叫醒之前，再查一次
   body: 轻点“叫醒我”，填上到那里需要多久。闹钟响之前，Lightvane 会查看最新预报。机会没了，它就不响，让人继续睡。

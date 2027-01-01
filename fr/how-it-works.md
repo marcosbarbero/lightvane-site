@@ -19,6 +19,8 @@ Touchez **Utiliser ma position**, ou cherchez une ville, un lac ou une montagne.
 
 Tout ce qui peut se produire à un endroit est d’abord activé : brouillard, nuages dorés, embrasement du ciel, nuits claires, aurore, neige et lumière d’orage, et sur le littoral la marée et les vagues. Ouvrez le lieu et désactivez ce qui ne vous y amène pas. Ce qui ne peut pas s’y produire n’est pas proposé.
 
+{% include lightvane/screens.html a="add-iphone" b="choose-android" %}
+
 ## 3. Lisez les chances
 
 En haut de l’écran d’accueil se trouve la meilleure chance : où, quand et avec quelle certitude. Faites glisser les heures en dessous pour voir changer la température, le vent et la visibilité. Plus bas, chacun de vos lieux montre ses cinq prochains jours. Une icône représente une chance, et « +2 » veut dire qu’il y en a deux autres ce jour-là.
@@ -31,6 +33,8 @@ Touchez le nom d’un lieu pour voir pourquoi il y a une chance, les heures du l
 | Possible | Cela peut arriver, mais quelque chose pourrait gêner. Pour le brouillard, l’app dit « environ 4 fois sur 10 », [la fréquence que nous avons mesurée]({{ site.baseurl }}/fr/fog-forecast-accuracy/) |
 | Peu probable | Pour le brouillard, environ 3 fois sur 10 |
 | Je ne peux pas évaluer le ciel pour le moment | Il manque à la prévision des données nécessaires. L’app ne devine pas |
+
+{% include lightvane/screens.html a="home-iphone" b="home-android" %}
 
 ## 4. Laissez-la vous réveiller
 
@@ -45,6 +49,8 @@ Sur iPhone, les alarmes demandent iOS 26 ou plus récent. Avant cela, le bouton 
 ## 5. Posez-la sur votre écran d’accueil
 
 Les widgets montrent la prochaine chance et les jours à venir pour vos lieux, sur iPhone et sur Android. Sur iPhone, il y en a aussi pour l’écran verrouillé. Ils suivent l’heure même sans connexion. Si la prévision a plus de six heures, ils affichent son âge.
+
+{% include lightvane/screens.html a="widget-iphone" b="widget-android" %}
 
 ## Ce qu’il vous faut
 

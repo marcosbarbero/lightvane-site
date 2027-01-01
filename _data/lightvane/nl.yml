@@ -9,7 +9,7 @@ nav:
   home: Start
 hero:
   h1: Is het de wekker waard?
-  lead: Lightvane houdt de plekken waar je fotografeert in de gaten en zegt tot vijf dagen vooraf wanneer de lucht de rit waard is.
+  lead: Lightvane is een app met verwachtingen voor fotografen. Hij houdt je plekken in de gaten en zegt tot vijf dagen vooraf wanneer de lucht de rit waard is.
   soon: Binnenkort voor iPhone en Android.
   app_store: Download in de App Store
   google_play: Download via Google Play
@@ -53,7 +53,6 @@ places:
   h2: Al je plekken, de beste kans eerst
   body: Bovenaan het scherm staat waar je nu naartoe kunt en wanneer je er moet zijn. Daaronder heeft elke plek die je toevoegde de komende vijf dagen.
   more: Sleep door de uren en zie hoe de lucht, de wind en het zicht veranderen.
-  alt: Ontwerptekening van het beginscherm van Lightvane, in het Engels. In Reine is maandag van 21:00 tot 02:00 poollicht mogelijk, boven een lijst van vijf plekken met pictogrammen voor de komende vijf dagen.
 wake:
   h2: Het kijkt nog een keer voordat het je wekt
   body: Tik op ‘Maak me wakker’ en geef aan hoelang je erover doet. Voor de wekker gaat, bekijkt Lightvane de nieuwste verwachting. Is de kans verkeken, dan blijft het stil en slaap je door.

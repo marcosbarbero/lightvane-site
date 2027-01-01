@@ -19,6 +19,8 @@ Toque em **Usar minha localização** ou busque uma cidade, um lago ou uma monta
 
 Tudo o que pode acontecer em um lugar começa ativado: neblina, nuvens douradas, céu avermelhado, noites limpas, aurora, neve e luz de tempestade, e no litoral também maré e ondas. Abra o lugar e desative o que não interessa. O que não pode acontecer ali não é oferecido.
 
+{% include lightvane/screens.html a="add-iphone" b="choose-android" %}
+
 ## 3. Leia as chances
 
 No topo da tela inicial está a melhor chance: onde, quando e com que segurança. Deslize pelas horas logo abaixo para ver como a temperatura, o vento e a visibilidade mudam. Mais abaixo, cada lugar mostra os próximos cinco dias. Um ícone é uma chance, e “+2” quer dizer que há mais duas naquele dia.
@@ -31,6 +33,8 @@ Toque no nome de um lugar para ver por que há uma chance, a que horas o sol nas
 | Possível | Pode acontecer, mas algo pode atrapalhar. Para a neblina ele diz “cerca de 4 em 10”, [a frequência que medimos]({{ site.baseurl }}/pt-br/fog-forecast-accuracy/) |
 | Pouco provável | Para a neblina, cerca de 3 em 10 |
 | Não consigo avaliar o céu agora | Faltam na previsão os dados necessários. O Lightvane não chuta |
+
+{% include lightvane/screens.html a="home-iphone" b="home-android" %}
 
 ## 4. Deixe ele acordar você
 
@@ -45,6 +49,8 @@ No iPhone, os alarmes precisam do iOS 26 ou mais recente. Nas versões anteriore
 ## 5. Coloque na tela de início
 
 Os widgets mostram a próxima chance e os próximos dias nos seus lugares, no iPhone e no Android. No iPhone, há também alguns para a tela bloqueada. Eles seguem o relógio mesmo sem conexão. Se a previsão tem mais de seis horas, mostram a idade dela.
+
+{% include lightvane/screens.html a="widget-iphone" b="widget-android" %}
 
 ## Do que você precisa
 

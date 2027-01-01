@@ -18,6 +18,8 @@ Tap **Use my location**, or search for a town, a lake or a mountain. The first s
 
 Everything that can happen at a place starts switched on: fog, golden clouds, afterglow, clear nights, aurora, snow and storm light, and tide and waves on the coast. Open the place and switch off what you don’t come for. What can’t happen there isn’t offered.
 
+{% include lightvane/screens.html a="add-iphone" b="choose-android" %}
+
 ## 3. Read the chances
 
 The top of the home screen shows the best chance: where, when and how sure it is. Drag through the hours below it to see the temperature, the wind and the visibility change. Under that, each of your places has its next five days. An icon stands for a chance, and “+2” means there are two more that day.
@@ -30,6 +32,8 @@ Tap the name of a place to see why there is a chance, when the sun rises and set
 | Possible | It could happen, but something may get in the way. For fog it says “about 4 in 10”, [the odds we measured]({{ site.baseurl }}/fog-forecast-accuracy/) |
 | Slim chance | For fog, about 3 in 10 |
 | I can’t judge the sky right now | The forecast came without the readings it needs. It doesn’t guess |
+
+{% include lightvane/screens.html a="home-iphone" b="home-android" %}
 
 ## 4. Let it wake you
 
@@ -44,6 +48,8 @@ On iPhone, alarms need iOS 26 or later. Before that the button says **Alert me**
 ## 5. Put it on your Home Screen
 
 Widgets show the next chance and the days ahead for your places, on iPhone and on Android. On iPhone there are also some for the Lock Screen. They keep following the clock without a connection. If the forecast is more than six hours old, they show its age.
+
+{% include lightvane/screens.html a="widget-iphone" b="widget-android" %}
 
 ## What you need
 

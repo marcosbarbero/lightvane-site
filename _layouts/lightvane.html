@@ -59,7 +59,7 @@
 <main{% unless page.landing %} class="doc"{% endunless %}>
 {%- if page.photo %}
 {%- capture figure %}</h1>
-<figure class="photo">{% include lightvane/photo.html key=page.photo sizes="(max-width:52rem) 100vw, 44rem" first=true %}<figcaption>{{ site.data.photos.items[page.photo].place[lang] }}. <a href="{{ site.baseurl }}{{ t.path }}photo-credits/">{{ site.data.photos.credit[lang] }}</a></figcaption></figure>{% endcapture %}
+<figure class="photo">{% include lightvane/photo.html key=page.photo sizes="(max-width:52rem) 100vw, 44rem" hero=true %}<figcaption>{{ site.data.photos.items[page.photo].place[lang] }}. <a href="{{ site.baseurl }}{{ t.path }}photo-credits/">{{ site.data.photos.credit[lang] }}</a></figcaption></figure>{% endcapture %}
 {{ content | replace_first: "</h1>", figure }}
 {%- else %}
 {{ content }}
@@ -70,6 +70,7 @@
     <li><a href="{{ site.baseurl }}{{ t.path }}">{{ t.nav.home }}</a></li>
     <li><a href="{{ site.baseurl }}{{ t.path }}how-it-works/">{{ s.how[lang] }}</a></li>
     <li><a href="{{ site.baseurl }}{{ t.path }}support/">{{ t.nav.support }}</a></li>
+    <li><a href="{{ site.baseurl }}{{ t.path }}about/">{{ s.about[lang] }}</a></li>
     <li><a href="{{ site.baseurl }}{{ t.path }}privacy-policy/">{{ t.nav.privacy }}</a></li>
     <li><a href="mailto:{{ s.email }}">{{ s.email }}</a></li>
   </ul>

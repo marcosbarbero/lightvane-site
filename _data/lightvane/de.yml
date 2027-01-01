@@ -9,7 +9,7 @@ nav:
   home: Start
 hero:
   h1: Lohnt sich das Aufstehen?
-  lead: Lightvane beobachtet die Orte, an denen du fotografierst, und sagt dir bis zu fünf Tage vorher, wann der Himmel den Weg wert ist.
+  lead: Lightvane ist eine Vorhersage-App fürs Fotografieren. Sie beobachtet deine Orte und sagt dir bis zu fünf Tage vorher, wann der Himmel den Weg wert ist.
   soon: Kommt für iPhone und Android.
   app_store: Im App Store laden
   google_play: Bei Google Play laden
@@ -53,7 +53,6 @@ places:
   h2: Alle deine Orte, die beste Chance zuerst
   body: Oben auf dem Bildschirm steht, wohin du als Nächstes solltest und wann. Darunter hat jeder deiner Orte seine nächsten fünf Tage.
   more: Zieh durch die Stunden und sieh, wie sich Himmel, Wind und Sicht ändern.
-  alt: Entwurf des Startbildschirms von Lightvane, auf Englisch. In Reine ist am Montag von 21:00 bis 02:00 Uhr Polarlicht möglich, darunter eine Liste mit fünf Orten und Symbolen für die nächsten fünf Tage.
 wake:
   h2: Es schaut noch einmal nach, bevor es dich weckt
   body: Tippe auf „Weck mich“ und gib an, wie lange du dorthin brauchst. Vor dem Wecken prüft Lightvane die neueste Vorhersage. Ist die Chance weg, bleibt es still und du schläfst weiter.

@@ -13,7 +13,7 @@ photo: aurora
 
 Sì, se si verificano insieme tre cose: un’attività abbastanza forte da raggiungere la tua latitudine, un cielo buio e poche nuvole. Se ne manca una non c’è niente da vedere, per quanto entusiasmanti siano le notizie.
 
-## 1. Che Kp serve al tuo luogo?
+## 1. L’indice Kp spiegato: quale serve al tuo luogo?
 
 Il Kp è una scala da 0 a 9 che indica quanto è disturbato il campo magnetico terrestre. Più sale, più l’aurora si allontana dai poli. Quello che conta è la latitudine magnetica, diversa da quella sulla carta. Per questo è più facile vedere un’aurora a Chicago che a Vienna, anche se Vienna è più a nord.
 

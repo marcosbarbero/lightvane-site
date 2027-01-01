@@ -4,7 +4,7 @@
 {%- endcomment -%}
 {%- assign org = "/" | absolute_url | append: "#organization" -%}
 {%- assign web = "/" | absolute_url | append: "#website" -%}
-{%- capture me -%}{"@type": "Person", "name": "Marcos Barbero", "url": "https://getviewpoint.app/about/", "sameAs": ["https://www.instagram.com/by_marcosbarbero/"]}{%- endcapture -%}
+{%- capture me -%}{"@type": "Person", "name": "Marcos Barbero", "url": {{ t.path | append: "about/" | absolute_url | jsonify }}, "sameAs": ["https://www.instagram.com/by_marcosbarbero/"]}{%- endcapture -%}
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@graph": [
 {%- if page.landing %}
@@ -13,6 +13,7 @@
   {"@type": "WebSite", "@id": {{ web | jsonify }}, "name": "Lightvane", "url": {{ "/" | absolute_url | jsonify }}, "publisher": {"@id": {{ org | jsonify }}}},
   {"@type": "MobileApplication", "@id": {{ "/" | absolute_url | append: "#app" | jsonify }}, "name": "Lightvane", "applicationCategory": "WeatherApplication", "operatingSystem": "iOS 18, Android 13",
    "description": {{ t.description | jsonify }}, "inLanguage": ["en", "de", "es", "fr", "it", "ja", "nl", "pt-BR", "zh-Hans"], "url": {{ canonical | jsonify }}, "image": {{ share | absolute_url | jsonify }},
+   "screenshot": {{ "/assets/lightvane/img/lightvane-home-iphone-960.webp" | absolute_url | jsonify }},
    {% if s.app_store != "" %}"installUrl": {{ s.app_store | jsonify }}, {% endif -%}
    "author": {{ me }}, "publisher": {"@id": {{ org | jsonify }}}},
   {"@type": "WebPage", "@id": {{ canonical | append: "#webpage" | jsonify }}, "url": {{ canonical | jsonify }}, "name": {{ title | jsonify }}, "inLanguage": {{ lang | jsonify }}, "dateModified": {{ page.updated | jsonify }}, "isPartOf": {"@id": {{ web | jsonify }}}, "about": {"@id": {{ "/" | absolute_url | append: "#app" | jsonify }}},
@@ -27,7 +28,7 @@
    "datePublished": {{ page.first_published | jsonify }}, "dateModified": {{ page.updated | jsonify }}, "image": [{% include lightvane/image-object.html key=page.photo %}],
    "author": {{ me }}, "publisher": {"@type": "Organization", "@id": {{ org | jsonify }}, "name": "Lightvane", "url": {{ "/" | absolute_url | jsonify }}, "logo": {"@type": "ImageObject", "url": {{ "/assets/lightvane/img/icon-180.png" | absolute_url | jsonify }}}}}
 {%- else %}
-  {"@type": "{% if page.key == "support" %}FAQPage{% else %}WebPage{% endif %}", "@id": {{ canonical | append: "#webpage" | jsonify }}, "url": {{ canonical | jsonify }}, "name": {{ title | jsonify }}, "description": {{ description | jsonify }}, "inLanguage": {{ lang | jsonify }}, "dateModified": {{ page.updated | jsonify }}, "isPartOf": {"@type": "WebSite", "@id": {{ web | jsonify }}, "name": "Lightvane", "url": {{ "/" | absolute_url | jsonify }}}
+  {"@type": "{% if page.key == "support" %}FAQPage{% elsif page.key == "about" %}AboutPage{% else %}WebPage{% endif %}", "@id": {{ canonical | append: "#webpage" | jsonify }}, "url": {{ canonical | jsonify }}, "name": {{ title | jsonify }}, "description": {{ description | jsonify }}, "inLanguage": {{ lang | jsonify }}, "dateModified": {{ page.updated | jsonify }}, "isPartOf": {"@type": "WebSite", "@id": {{ web | jsonify }}, "name": "Lightvane", "url": {{ "/" | absolute_url | jsonify }}}
 {%- if page.key == "support" %}, "mainEntity": [
 {%- comment -%} The questions and answers are read from the page itself, so they can't differ from it. {%- endcomment -%}
 {%- assign first = true -%}{%- assign parts = content | split: "<h3" -%}
@@ -39,6 +40,7 @@
     {"@type": "Question", "name": {{ question | jsonify }}, "acceptedAnswer": {"@type": "Answer", "text": {{ answer | jsonify }}}}
 {%- assign first = false -%}
 {%- endfor %}]{% endif %}
+{%- if page.key == "about" %}, "mainEntity": {"@type": "Organization", "@id": {{ org | jsonify }}, "name": "Lightvane", "url": {{ "/" | absolute_url | jsonify }}, "founder": {{ me }}}{% endif %}
 {%- if page.key == "credits" %}, "image": [{% for i in site.data.photos.items %}{% assign k = i[0] %}{% include lightvane/image-object.html key=k %}{% unless forloop.last %}, {% endunless %}{% endfor %}]{% endif %}}
 {%- endif %}
 {%- endif %}
