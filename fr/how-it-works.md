@@ -19,7 +19,7 @@ Touchez **Utiliser ma position**, ou cherchez une ville, un lac ou une montagne.
 
 Tout ce qui peut se produire à un endroit est d’abord activé : brouillard, nuages dorés, embrasement du ciel, nuits claires, aurore, neige et lumière d’orage, et sur le littoral la marée et les vagues. Ouvrez le lieu et désactivez ce qui ne vous y amène pas. Ce qui ne peut pas s’y produire n’est pas proposé.
 
-{% include lightvane/screens.html a="add-iphone" b="choose-android" %}
+{% include lightvane/screens.html a="add-iphone" b="choose-android" hero=true %}
 
 ## 3. Lisez les chances
 

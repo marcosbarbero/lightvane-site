@@ -19,7 +19,7 @@ Tik op **Mijn locatie gebruiken** of zoek een stad, meer of berg. De eerste zoek
 
 Alles wat op een plek kan gebeuren, staat eerst aan: mist, gouden wolken, avondrood, heldere nachten, poollicht, sneeuw en onweerslicht, en aan de kust ook getij en golven. Open de plek en zet uit waar je niet voor komt. Wat er niet kan gebeuren, wordt niet aangeboden.
 
-{% include lightvane/screens.html a="add-iphone" b="choose-android" %}
+{% include lightvane/screens.html a="add-iphone" b="choose-android" hero=true %}
 
 ## 3. Lees de kansen
 

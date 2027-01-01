@@ -1,4 +1,4 @@
 {%- comment -%} One photo in two sizes, from _data/photos.yml. Usage: include lightvane/photo.html key="aurora" sizes="100vw" {%- endcomment -%}
 {%- assign p = site.data.photos.items[include.key] -%}
 {%- assign pf = site.baseurl | append: "/assets/lightvane/img/" | append: p.file -%}
-<img src="{{ pf }}-1600.webp" srcset="{{ pf }}-800.webp 800w, {{ pf }}-1600.webp 1600w" sizes="{{ include.sizes }}" alt="{{ p.alt[lang] | escape }}" width="{{ p.w }}" height="{{ p.h }}"{% if include.hero %} fetchpriority="high"{% else %} loading="lazy"{% endif %}>
+<img src="{{ pf }}-1600.webp" srcset="{{ pf }}-400.webp 400w, {{ pf }}-800.webp 800w, {{ pf }}-1600.webp 1600w" sizes="{{ include.sizes }}" alt="{{ p.alt[lang] | escape }}" width="{{ p.w }}" height="{{ p.h }}"{% if include.hero %} fetchpriority="high"{% else %} loading="lazy"{% endif %}>

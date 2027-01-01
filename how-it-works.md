@@ -18,7 +18,7 @@ Tap **Use my location**, or search for a town, a lake or a mountain. The first s
 
 Everything that can happen at a place starts switched on: fog, golden clouds, afterglow, clear nights, aurora, snow and storm light, and tide and waves on the coast. Open the place and switch off what you don’t come for. What can’t happen there isn’t offered.
 
-{% include lightvane/screens.html a="add-iphone" b="choose-android" %}
+{% include lightvane/screens.html a="add-iphone" b="choose-android" hero=true %}
 
 ## 3. Read the chances
 

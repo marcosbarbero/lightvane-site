@@ -1,2 +1,2 @@
 {%- assign lang = page.lang | default: "en" -%}
-<figure class="screens">{% include lightvane/screen.html shot=include.a %}{% include lightvane/screen.html shot=include.b %}<figcaption>{{ site.data.screens.caption[lang] }}</figcaption></figure>
+<figure class="screens">{% include lightvane/screen.html shot=include.a hero=include.hero %}{% include lightvane/screen.html shot=include.b hero=include.hero %}<figcaption>{{ site.data.screens.caption[lang] }}</figcaption></figure>

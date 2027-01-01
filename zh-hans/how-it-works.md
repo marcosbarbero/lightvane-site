@@ -19,7 +19,7 @@ Lightvane 还没有在应用商店上架。本页介绍它现在能做什么。�
 
 一个地点可能出现的现象，一开始全部打开：雾、金色的云、霞光、晴夜、极光、雪和风暴之光，海边还有潮汐与海浪。打开地点，关掉不打算拍的。那里不可能出现的，不会提供。
 
-{% include lightvane/screens.html a="add-iphone" b="choose-android" %}
+{% include lightvane/screens.html a="add-iphone" b="choose-android" hero=true %}
 
 ## 3. 看懂可能性
 

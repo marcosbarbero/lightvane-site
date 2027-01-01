@@ -19,7 +19,7 @@ Tippe auf **Meinen Standort verwenden** oder suche nach einer Stadt, einem See o
 
 Alles, was es an einem Ort geben kann, ist zuerst eingeschaltet: Nebel, goldene Wolken, Dämmerungsrot, klare Nächte, Polarlicht, Schnee und Gewitterlicht, an der Küste auch Gezeiten und Wellen. Öffne den Ort und schalte ab, wofür du nicht kommst. Was es dort nicht geben kann, wird gar nicht angeboten.
 
-{% include lightvane/screens.html a="add-iphone" b="choose-android" %}
+{% include lightvane/screens.html a="add-iphone" b="choose-android" hero=true %}
 
 ## 3. Lies die Chancen
 

@@ -19,7 +19,7 @@ Toca **Usar mi ubicación** o busca una ciudad, un lago o una montaña. Los prim
 
 Todo lo que puede ocurrir en un lugar empieza activado: niebla, nubes doradas, arrebol, noches despejadas, aurora, nieve y luz de tormenta, y en la costa también marea y olas. Abre el lugar y desactiva lo que no vas a buscar. Lo que no puede ocurrir allí no se ofrece.
 
-{% include lightvane/screens.html a="add-iphone" b="choose-android" %}
+{% include lightvane/screens.html a="add-iphone" b="choose-android" hero=true %}
 
 ## 3. Lee las probabilidades
 

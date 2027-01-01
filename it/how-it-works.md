@@ -19,7 +19,7 @@ Tocca **Usa la mia posizione** oppure cerca una città, un lago o una montagna. 
 
 Tutto quello che in un luogo può succedere all’inizio è attivo: nebbia, nuvole dorate, cielo infuocato, notti serene, aurora, neve e luce di temporale, e sulla costa anche marea e onde. Apri il luogo e disattiva quello che non ti interessa. Quello che lì non può succedere non viene proposto.
 
-{% include lightvane/screens.html a="add-iphone" b="choose-android" %}
+{% include lightvane/screens.html a="add-iphone" b="choose-android" hero=true %}
 
 ## 3. Leggi le probabilità
 

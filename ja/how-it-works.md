@@ -19,7 +19,7 @@ Lightvaneはまだストアで公開していません。このページでは�
 
 その場所で起こりうるものは、はじめはすべてオンです。霧、金色の雲、朝焼け・夕焼け、澄んだ夜空、オーロラ、雪、嵐の光、海辺では潮と波も。場所を開き、狙わないものをオフにします。そこで起こりえないものは表示されません。
 
-{% include lightvane/screens.html a="add-iphone" b="choose-android" %}
+{% include lightvane/screens.html a="add-iphone" b="choose-android" hero=true %}
 
 ## 3. 可能性を読む
 

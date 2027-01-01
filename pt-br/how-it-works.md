@@ -19,7 +19,7 @@ Toque em **Usar minha localização** ou busque uma cidade, um lago ou uma monta
 
 Tudo o que pode acontecer em um lugar começa ativado: neblina, nuvens douradas, céu avermelhado, noites limpas, aurora, neve e luz de tempestade, e no litoral também maré e ondas. Abra o lugar e desative o que não interessa. O que não pode acontecer ali não é oferecido.
 
-{% include lightvane/screens.html a="add-iphone" b="choose-android" %}
+{% include lightvane/screens.html a="add-iphone" b="choose-android" hero=true %}
 
 ## 3. Leia as chances
 
