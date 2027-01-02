@@ -2,29 +2,31 @@
 layout: lightvane
 lang: de
 title: "So benutzt du Lightvane: Orte, Chancen und Wecker"
-description: "Orte hinzufügen, auswählen, wofür du hinfährst, Chancen lesen und dich wecken lassen. Was Lightvane heute kann und woran noch gebaut wird."
-updated: "2027-01-01T23:38:00+00:00"
+description: "Orte hinzufügen, auswählen, wofür du hinfährst, Chancen lesen und dich wecken lassen: eine Anleitung mit Bildern, vom ersten Ort bis zum Wecker."
+updated: "2027-01-02T09:25:42+00:00"
 permalink: /de/how-it-works/
 key: how
 ---
 
 # So funktioniert Lightvane
 
-Lightvane gibt es noch nicht in den Stores. Diese Seite beschreibt, was die App heute kann. Am Ende steht, woran noch gebaut wird.
+Lightvane gibt es noch nicht in den Stores. Diese Seite beschreibt, was die App heute kann.
 
 ## Sieh dich erst um
 
 Wenn Lightvane in die Stores kommt, öffnet es mit Beispielorten. Ihr Wetter ist erfunden und als Beispiel gekennzeichnet. Um einen eigenen Ort hinzuzufügen, startest du die kostenlose Testphase von 7 Tagen.
 
+Danach fragt Lightvane nach deinem ersten Ort, wo du sonst noch fotografierst und wofür du aufstehst. Die letzten beiden Fragen kannst du überspringen.
+
 ## 1. Füge deine Orte hinzu
 
-Tippe auf **Meinen Standort verwenden** oder suche nach einer Stadt, einem See oder einem Berg. Der Ort steht sofort in deiner Liste. Den falschen erwischt? **Rückgängig** nimmt ihn wieder weg. Später öffnet das Plus neben **Deine Orte** die Suche nach dem nächsten. Unter Android braucht die Suche die Google-Dienste.
+Tippe auf die Lupe neben **Deine Orte** oder suche auf der **Karte** nach einer Stadt, einem See oder einem Berg. Die Seite des Ortes öffnet sich, und du kannst dir erst die Vorhersage ansehen. **Zu deinen Orten hinzufügen** setzt ihn auf deine Liste. Den falschen erwischt? **Rückgängig** nimmt ihn wieder weg. **Meinen Standort verwenden** fügt sofort den Ort hinzu, an dem du bist. Unter Android braucht die Suche die Google-Dienste.
+
+{% include lightvane/screens.html a="found" b="add" hero=true %}
 
 ## 2. Wähle, wofür du hinfährst
 
-Alles, was es an einem Ort geben kann, ist zuerst eingeschaltet: Nebel, goldene Wolken, Dämmerungsrot, klare Nächte, Polarlicht, Schnee und Gewitterlicht, an der Küste auch Gezeiten und Wellen. Öffne den Ort, tippe auf **Was hier zählt** und schalte ab, wofür du nicht kommst. Was es dort nicht geben kann, wird gar nicht angeboten.
-
-{% include lightvane/screens.html a="add" b="choose" hero=true %}
+Sobald du einen Ort hinzugefügt hast, fragt Lightvane, wofür du dorthin fährst. Alles, was es dort geben kann, ist zuerst eingeschaltet: Nebel, goldene Wolken, Dämmerungsrot, klare Nächte, Polarlicht, Schnee und Gewitterlicht, an der Küste auch Gezeiten und Wellen. Schalte ab, wofür du nicht kommst. Was es dort nicht geben kann, wird gar nicht angeboten. Später änderst du das auf der Seite des Ortes unter **Was hier zählt**.
 
 ## 3. Lies die Chancen
 
@@ -32,7 +34,7 @@ Oben auf dem Startbildschirm steht die beste Chance: wo, wann und wie sicher sie
 
 {% include lightvane/screens.html a="home" b="place" %}
 
-Tippe auf den Namen eines Ortes, um seine Seite zu öffnen. Sie zeigt immer einen Tag: was möglich ist, von wann bis wann, wie sicher es ist und warum. Dazu siehst du, wann die Sonne auf- und untergeht, und an der Küste auch Gezeiten und Wellen. Tippe oben auf einen anderen Tag, um durch die Woche zu gehen.
+Tippe auf den Namen eines Ortes, um seine Seite zu öffnen. Die Karte oben zeigt eine Bedingung, zum Beispiel das Polarlicht. Tippe auf **Abspielen** oder zieh durch die Stunden und sieh zu, wie es kommt und geht. Unter der Karte steht, wann es anfängt und aufhört und wie gut jede Stunde wird, von **Sehr schlecht** bis **Sehr gut**. Tippe auf einen anderen Tag, um durch die Woche zu gehen, oder oben auf eine andere Bedingung.
 
 | Du liest | Es bedeutet |
 |---|---|
@@ -41,19 +43,25 @@ Tippe auf den Namen eines Ortes, um seine Seite zu öffnen. Sie zeigt immer eine
 | Geringe Chance | Bei Nebel etwa 3 von 10 |
 | Ich kann den Himmel gerade nicht beurteilen | In der Vorhersage fehlen Werte, die nötig sind. Geraten wird nicht |
 
+**Die Gründe** zeigen, was dafür spricht und was stören könnte. Weiter unten findest du die anderen Chancen des Tages, an der Küste Gezeiten und Wellen und die **Route**. **Worauf du achten kannst** ist eine kurze Anleitung zu jeder Bedingung. Bei einer klaren Nacht zeigt **Die Nacht Stunde für Stunde** die Dunkelheit, die Wolken, den Mond und die Milchstraße.
+
+{% include lightvane/screens.html a="reasons" %}
+
+**Teilen** macht aus einer Chance ein Bild, das du verschicken kannst. Die genaue Stelle ist nie darauf zu sehen. Ist eine Chance vorbei, fragt Lightvane: **Ist es so gekommen?** Deine Antworten bleiben auf deinem Telefon, und die Seite des Ortes zählt mit.
+
 Die **Karte** zeigt, wo deine Orte liegen. Tippe auf einen, um zu sehen, was dort kommt.
 
 ## 4. Sortiere und entferne Orte
 
 Der Ort mit der besten Chance steht zuerst. Wenn du das ändern möchtest, tippe unter **Deine Orte** auf **Beste Chance zuerst**. Jetzt kannst du einen Ort am Griff verschieben oder den Griff antippen und die Tasten **Hoch** und **Runter** benutzen. So entsteht **Meine Reihenfolge**. Du kannst jederzeit zurückwechseln, und Lightvane merkt sich deine Reihenfolge. Das Minus entfernt einen Ort, fragt aber vorher nach. Tippe auf **Fertig**, wenn alles passt.
 
-Es geht auch ohne diesen Schritt: Halte auf dem Startbildschirm eine Zeile kurz gedrückt und zieh sie an ihren Platz. Lightvane öffnet in beiden Fällen mit der besten Chance.
+Es geht auch ohne diesen Schritt: Halte auf dem Startbildschirm eine Zeile kurz gedrückt und zieh sie an ihren Platz. Lightvane öffnet in beiden Fällen mit dem ersten Ort deiner Liste.
 
 {% include lightvane/screens.html a="order" %}
 
 ## 5. Lass dich wecken
 
-1. Tippe auf den Wecker neben den Stunden oder, auf der Seite eines Ortes, neben einer Chance.
+1. Tippe auf den Wecker auf dem Startbildschirm oder auf die große Taste auf der Seite eines Ortes.
 2. Gib an, wie lange du dorthin brauchst, von 10 Minuten bis 4 Stunden. Lightvane merkt sich das für jeden Ort.
 3. Tippe auf **Weck mich**. Vor 10:00 Uhr klingelt es wie ein Wecker. Später am Tag heißt die Taste **Erinnere mich**, und du bekommst eine Mitteilung.
 4. Schlaf. In den letzten drei Stunden vor dem Wecken sieht sich Lightvane die Vorhersage noch einmal an. Ist die Chance weg, bleibt es still. Bekommt es keine Vorhersage, klingelt es.
@@ -64,7 +72,21 @@ Auf dem iPhone braucht der Wecker iOS 26 oder neuer. Davor heißt die Taste **Sa
 
 Kein Wecker gestellt? Ist die Glocke neben dem Namen eines Ortes an, sagt dir Lightvane am Abend vorher Bescheid, wenn dort etwas kommt. Unter **Hinweise** wählst du die Orte, die Uhrzeit und die Ruhezeiten.
 
-## 6. Leg es auf deinen Home-Bildschirm
+## 6. Beobachte eine ganze Fläche
+
+Du kennst die genaue Stelle noch nicht? Tippe auf der **Karte** auf **Fläche beobachten** oder halte einen Punkt gedrückt. Zeichne einen Kreis mit 2 bis 25 km Radius ein, gib ihm einen Namen und wähle, was dort zählt. Lightvane prüft Punkte, die darüber verteilt sind, und sagt zum Beispiel „Wahrscheinlich an 5 von 12 Stellen“. Für einen Kreis um einen Ort, den du schon hast, tippe auf seiner Seite auf **Die Umgebung beobachten**.
+
+Du kannst bis zu drei Flächen beobachten. Vorher brauchst du mindestens einen Ort, und zu Flächen kommen keine Mitteilungen.
+
+## 7. Lass es neue Orte bemerken
+
+Wenn du reist, schalte unter **Hinweise** die Funktion **Neue Orte bemerken** ein. Zuerst ist sie aus. Bist du seit etwa 45 Minuten mehr als 50 km von allen deinen Orten entfernt, fragt Lightvane, ob es dort den Himmel beobachten soll. Tippe auf **Hier beobachten**, um die Vorhersage zu bekommen. Etwa zwei Tage nach deiner Abreise verschwindet der Ort von selbst, wenn du nicht auf **Behalten** tippst.
+
+Dafür nutzt Lightvane deinen Standort im Hintergrund, auch wenn die App geschlossen ist. Die Prüfung läuft auf deinem Telefon. Alles Weitere steht in der [Datenschutzerklärung]({{ site.baseurl }}/de/privacy-policy/#background-location).
+
+{% include lightvane/screens.html a="alerts" %}
+
+## 8. Leg es auf deinen Home-Bildschirm
 
 Widgets zeigen die nächste Chance und die kommenden Tage an deinen Orten, auf dem iPhone und unter Android. Auf dem iPhone gibt es auch welche für den Sperrbildschirm. Sie gehen auch ohne Verbindung mit der Uhr mit. Ist die Vorhersage älter als sechs Stunden, steht ihr Alter dabei.
 
@@ -81,10 +103,5 @@ Du kündigst im App Store oder bei Google Play. Wenn du nicht zahlen willst, kü
 ## Was du brauchst
 
 Ein iPhone mit iOS 18 oder neuer oder ein Telefon mit Android 13 oder neuer. Kein Konto. Lightvane spricht Deutsch, Englisch, Spanisch, Französisch, Italienisch, Japanisch, Niederländisch, Portugiesisch und Chinesisch.
-
-## Daran wird noch gebaut
-
-- **Eine Fläche auf der Karte einzeichnen**, die Lightvane als Ganzes beobachtet
-- **Eine Frage, wenn du an einem neuen Ort ankommst**: Soll Lightvane auch hier aufpassen?
 
 {% include lightvane/get.html %}

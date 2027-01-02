@@ -1,14 +1,14 @@
 # The app, drawn by its own code, lightvane-<screen>-<width>.webp. Widgets are captures, with the phone in the name. The weather in them is made up, so the caption says so.
 caption:
-  en: The app in English, with an example forecast.
-  de: Die App auf Englisch, mit einer Beispielvorhersage.
-  es: La aplicación en inglés, con un pronóstico de ejemplo.
-  fr: L’app en anglais, avec une prévision d’exemple.
-  it: L’app in inglese, con una previsione di esempio.
-  nl: De app in het Engels, met een voorbeeldverwachting.
-  pt-BR: O app em inglês, com uma previsão de exemplo.
-  ja: 英語表示のアプリ。予報は見本です。
-  zh-Hans: App 为英文界面，预报仅为示例。
+  en: 'The app in English, with example weather on an example map.'
+  de: 'Die App auf Englisch, mit Beispielwetter auf einer Beispielkarte.'
+  es: 'La aplicación en inglés, con un tiempo de ejemplo sobre un mapa de ejemplo.'
+  fr: 'L’app en anglais, avec une météo d’exemple sur une carte d’exemple.'
+  it: 'L’app in inglese, con un meteo di esempio su una mappa di esempio.'
+  nl: 'De app in het Engels, met voorbeeldweer op een voorbeeldkaart.'
+  pt-BR: 'O app em inglês, com um tempo de exemplo sobre um mapa de exemplo.'
+  ja: '英語表示のアプリ。天気も地図も見本です。'
+  zh-Hans: 'App 为英文界面，天气和地图仅为示例。'
 home:
   en: 'Lightvane’s home screen: aurora is likely at Reine tomorrow from 20:00, above a list of six places with icons for the next five days'
   de: 'Startbildschirm von Lightvane: In Reine ist morgen ab 20:00 Uhr Polarlicht wahrscheinlich, darunter sechs Orte mit Symbolen für die nächsten fünf Tage'
@@ -29,16 +29,6 @@ add:
   pt-BR: 'Tromsø acabou de ser adicionado: Desfazer ao lado, tudo o que pode acontecer ali ativado e a chave das notificações'
   ja: '追加したばかりのトロムソ。横に「元に戻す」があり、そこで期待できるものがすべてオンになっていて、その下に通知のスイッチがある'
   zh-Hans: '刚添加的特罗姆瑟：旁边是“撤销”，那里可能出现的景象全部开启，下方是通知开关'
-choose:
-  en: 'Choosing what matters at a place: storm light is switched off, everything else that can happen there is on'
-  de: 'Auswählen, was an einem Ort zählt: Gewitterlicht ist ausgeschaltet, alles andere, was es dort geben kann, ist an'
-  es: 'Elegir lo que importa en un lugar: la luz de tormenta está desactivada, todo lo demás que puede ocurrir allí está activado'
-  fr: 'Choisir ce qui compte dans un lieu : la lumière d’orage est désactivée, tout le reste de ce qui peut s’y produire est activé'
-  it: 'Scegliere che cosa conta in un luogo: la luce di temporale è disattivata, tutto il resto che lì può succedere è attivo'
-  nl: 'Kiezen wat op een plek telt: onweerslicht staat uit, al het andere dat er kan gebeuren staat aan'
-  pt-BR: 'Escolher o que importa em um lugar: a luz de tempestade está desativada, todo o resto que pode acontecer ali está ativado'
-  ja: 場所で大切なものを選ぶ画面。嵐の光だけがオフで、そこで起こりうるほかのものはすべてオン
-  zh-Hans: 选择一个地点看重什么：风暴之光已关闭，那里可能出现的其他现象都已打开
 widget:
   en: A Lightvane widget with the next chance at a saved place
   de: Ein Widget von Lightvane mit der nächsten Chance an einem gespeicherten Ort
@@ -50,15 +40,15 @@ widget:
   ja: 保存した場所の次のチャンスを示すLightvaneのウィジェット
   zh-Hans: Lightvane 小组件，显示已保存地点的下一次机会
 place:
-  en: 'The page of Reine for tomorrow: aurora likely from 20:00 to 06:00, clear night likely from 21:00 to 05:00, then the times of high and low water'
-  de: 'Die Seite von Reine für morgen: Polarlicht wahrscheinlich von 20:00 bis 06:00 Uhr, klare Nacht wahrscheinlich von 21:00 bis 05:00 Uhr, darunter die Zeiten für Hoch- und Niedrigwasser'
-  es: 'La página de Reine para mañana: aurora probable de 20:00 a 06:00, noche despejada probable de 21:00 a 05:00 y debajo las horas de pleamar y bajamar'
-  fr: 'La page de Reine pour demain : aurore probable de 20:00 à 06:00, nuit claire probable de 21:00 à 05:00, puis les heures de pleine et de basse mer'
-  it: 'La pagina di Reine per domani: aurora probabile dalle 20:00 alle 06:00, notte serena probabile dalle 21:00 alle 05:00, poi gli orari di alta e bassa marea'
-  nl: 'De pagina van Reine voor morgen: poollicht waarschijnlijk van 20:00 tot 06:00 uur, heldere nacht waarschijnlijk van 21:00 tot 05:00 uur, daaronder de tijden van hoog en laag water'
-  pt-BR: 'A página de Reine para amanhã: aurora provável das 20:00 às 06:00, noite limpa provável das 21:00 às 05:00 e, abaixo, os horários da maré alta e da maré baixa'
-  ja: レーヌの明日のページ。オーロラは20:00から06:00、澄んだ夜空は21:00から05:00に可能性が高く、その下に満潮と干潮の時刻が並ぶ
-  zh-Hans: 雷讷明天的页面：极光很可能在 20:00 至 06:00 出现，晴夜很可能在 21:00 至 05:00 出现，下方是高潮和低潮的时间
+  en: 'The page of Reine: aurora over the map at the top, likely on Saturday from 20:00 to 06:00, with a bar for every hour and a reminder for 19:20'
+  de: 'Die Seite von Reine: oben Polarlicht über der Karte, wahrscheinlich am Samstag von 20:00 bis 06:00 Uhr, mit einem Balken für jede Stunde und einer Erinnerung um 19:20 Uhr'
+  es: 'La página de Reine: la aurora sobre el mapa de arriba, probable el sábado de 20:00 a 06:00, con una barra para cada hora y un recordatorio a las 19:20'
+  fr: 'La page de Reine : l’aurore au-dessus de la carte, probable samedi de 20:00 à 06:00, avec une barre pour chaque heure et un rappel à 19:20'
+  it: 'La pagina di Reine: in alto l’aurora sopra la mappa, probabile sabato dalle 20:00 alle 06:00, con una barra per ogni ora e un promemoria alle 19:20'
+  nl: 'De pagina van Reine: bovenaan poollicht over de kaart, waarschijnlijk op zaterdag van 20:00 tot 06:00 uur, met een balk voor elk uur en een herinnering om 19:20 uur'
+  pt-BR: 'A página de Reine: no topo, a aurora sobre o mapa, provável no sábado das 20:00 às 06:00, com uma barra para cada hora e um lembrete às 19:20'
+  ja: 'レーヌのページ。上の地図にオーロラが広がり、土曜日の20:00から06:00に可能性が高い。時間ごとの棒グラフと19:20のリマインドのボタンがある'
+  zh-Hans: '雷讷的页面：上方地图上是极光，周六 20:00 到 06:00 很可能出现，每个时段都有一根柱形，还有 19:20 的提醒按钮'
 order:
   en: 'Sorting the list on the home screen: a choice between Best chance first and My order, and a minus and a handle beside each place'
   de: 'Die Liste auf dem Startbildschirm sortieren: oben die Wahl zwischen bester Chance und eigener Reihenfolge, neben jedem Ort ein Minus und ein Griff'
@@ -69,3 +59,33 @@ order:
   pt-BR: 'Ordenar a lista na tela inicial: no alto, a escolha entre a melhor chance e a ordem própria; ao lado de cada lugar, um sinal de menos e uma alça'
   ja: 'ホーム画面でリストを並べ替えるところ。上でチャンス順と自分の順番を選べ、各場所の横にマイナスとつまみがある'
   zh-Hans: '在主屏幕上给列表排序：上方可选择按机会排列或按自己的顺序排列，每个地点旁有减号和手柄'
+found:
+  en: 'Looking at Tromsø before adding it: snow likely on Monday from 07:00 to 13:00, with the button Add to your places'
+  de: 'Tromsø vor dem Hinzufügen: Schnee am Montag von 07:00 bis 13:00 Uhr wahrscheinlich, darunter die Taste zum Hinzufügen'
+  es: 'Tromsø antes de añadirlo: nieve probable el lunes de 07:00 a 13:00, con el botón para añadirlo a tus lugares'
+  fr: 'Tromsø avant de l’ajouter : neige probable lundi de 07:00 à 13:00, avec le bouton pour l’ajouter à vos lieux'
+  it: 'Tromsø prima di aggiungerla: neve probabile lunedì dalle 07:00 alle 13:00, con il pulsante per aggiungerla ai tuoi luoghi'
+  nl: 'Tromsø voordat je het toevoegt: sneeuw waarschijnlijk op maandag van 07:00 tot 13:00 uur, met de knop om het aan je plekken toe te voegen'
+  pt-BR: 'Tromsø antes de adicionar: neve provável na segunda das 07:00 às 13:00, com o botão para adicionar aos seus lugares'
+  ja: '追加する前に見るトロムソのページ。月曜日の07:00から13:00に雪の可能性が高く、下に「あなたの場所に追加」のボタンがある'
+  zh-Hans: '添加前先查看特罗姆瑟：周一 07:00 到 13:00 很可能下雪，下方是“添加到你的地点”按钮'
+reasons:
+  en: 'The reasons for the aurora at Reine: an activity of Kp 8 and hardly any cloud all help'
+  de: 'Die Gründe für das Polarlicht in Reine: eine Aktivität von Kp 8 und kaum Wolken sprechen dafür'
+  es: 'Las razones de la aurora en Reine: una actividad de Kp 8 y casi ninguna nube están a favor'
+  fr: 'Les raisons de l’aurore à Reine : une activité de Kp 8 et presque aucun nuage jouent en sa faveur'
+  it: 'I motivi dell’aurora a Reine: un’attività di Kp 8 e pochissime nuvole sono a favore'
+  nl: 'De redenen voor het poollicht in Reine: een activiteit van Kp 8 en nauwelijks wolken pleiten ervoor'
+  pt-BR: 'Os motivos da aurora em Reine: uma atividade de Kp 8 e quase nenhuma nuvem estão a favor'
+  ja: 'レーヌのオーロラの理由。Kp 8の活動と、ほとんど雲のない空が有利に働いている'
+  zh-Hans: '雷讷出现极光的原因：Kp 8 的活动强度和几乎无云的天空都很有利'
+alerts:
+  en: 'The Alerts tab: six places with a switch each, the evening time, quiet hours, a pause and Notice new places, which is off'
+  de: 'Der Bereich Hinweise: sechs Orte mit je einem Schalter, die Uhrzeit am Abend, Ruhezeiten, eine Pause und Neue Orte bemerken, das ausgeschaltet ist'
+  es: 'La sección Avisos: seis lugares con un interruptor cada uno, la hora de la tarde, las horas de silencio, una pausa y Notar lugares nuevos, desactivado'
+  fr: 'L’onglet Alertes : six lieux avec chacun un interrupteur, l’heure du soir, les heures calmes, une pause et Remarquer les nouveaux lieux, désactivé'
+  it: 'La scheda Avvisi: sei luoghi, ognuno con un interruttore, l’ora della sera, le ore di silenzio, una pausa e Nota i luoghi nuovi, disattivato'
+  nl: 'Het tabblad Meldingen: zes plekken met elk een schakelaar, het tijdstip in de avond, stille uren, een pauze en Nieuwe plekken opmerken, dat uit staat'
+  pt-BR: 'A aba Avisos: seis lugares, cada um com uma chave, o horário da noite, as horas de silêncio, uma pausa e Perceber lugares novos, desativado'
+  ja: 'お知らせのタブ。6つの場所それぞれのスイッチ、夜の通知時刻、通知しない時間帯、一時停止、オフになっている「新しい場所に気づく」が並ぶ'
+  zh-Hans: '“提醒”标签页：六个地点各有一个开关，还有晚间通知时间、免打扰时段、暂停，以及处于关闭状态的“发现新地点”'
