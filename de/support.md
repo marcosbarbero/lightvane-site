@@ -5,7 +5,7 @@ title: "Hilfe zu Lightvane: Wecker, Chancen und Mitteilungen"
 description: "Hilfe zu Lightvane: warum ein Wecker klingelte oder still blieb, was die Chancen bedeuten, fehlende Mitteilungen, und wohin du schreiben kannst."
 permalink: /de/support/
 key: support
-updated: "2027-01-01T23:38:00+00:00"
+updated: "2027-01-02T08:53:12+00:00"
 ---
 
 # Hilfe zu Lightvane
@@ -58,17 +58,23 @@ Nein. Gewitterlicht, Gezeiten und Wellen helfen dir beim Planen eines Fotos. Sie
 
 Prüfe zuerst deine Verbindung. Wenn andere Apps funktionieren, ist der Vorhersagedienst vielleicht eine Weile nicht erreichbar. Die letzte Vorhersage bleibt sichtbar, mit ihrem Alter.
 
+### Warum zeigt mein Widget eine alte Vorhersage?
+
+Dein Telefon entscheidet, wann eine App im Hintergrund etwas laden darf. Lightvane fragt etwa alle drei Stunden. Nach sechs Stunden zeigt das Widget, wie alt seine Vorhersage ist, und nach einem Tag zeigt es keine Chance mehr. Öffne die App, um eine neue zu bekommen.
+
 ## Orte
 
 ### Wie füge ich einen hinzu oder entferne ihn?
 
-Tippe auf dem Startbildschirm auf das Plus neben **Deine Orte** und suche nach einer Stadt, einem See oder einem Berg, oder nimm deinen jetzigen Standort. Unter Android braucht die Suche die Google-Dienste.
+Tippe auf dem Startbildschirm auf die Lupe neben **Deine Orte** und suche nach einer Stadt, einem See oder einem Berg. Seine Seite öffnet sich, und **Zu deinen Orten hinzufügen** setzt ihn auf deine Liste. Oder tippe auf **Meinen Standort verwenden**. Unter Android braucht die Suche die Google-Dienste.
 
 Um einen Ort zu entfernen, tippe unter **Deine Orte** auf **Beste Chance zuerst** oder **Meine Reihenfolge** und dann auf das Minus neben dem Ort. Ein Ort bleibt immer.
 
 ### Verfolgt Lightvane meinen Standort?
 
-Nein. Es fragt deinen ungefähren Standort nur ab, wenn du auf **Meinen Standort verwenden** tippst oder auf die Taste der Karte, die zeigt, wo du bist.
+Nur wenn du unter **Hinweise** die Funktion **Neue Orte bemerken** einschaltest. Dann nutzt Lightvane deinen Standort im Hintergrund, auch wenn die App geschlossen ist, um zu bemerken, wenn du mehr als 50 km von allen deinen Orten entfernt ankommst. Die Prüfung läuft auf deinem Telefon, und einen Verlauf gibt es nicht. Ohne diesen Schalter sieht die App nur nach, während sie geöffnet ist.
+
+Zum Ausschalten stellst du **Neue Orte bemerken** ab oder erlaubst den Standort in den Einstellungen deines Telefons nur, während du die App benutzt. Alles Weitere steht in der [Datenschutzerklärung]({{ site.baseurl }}/de/privacy-policy/#background-location).
 
 ## Mitteilungen
 
@@ -92,11 +98,15 @@ In dem Store, der abbucht: [Anleitung von Apple](https://support.apple.com/11842
 
 ### Was passiert danach mit meinen Orten?
 
-Sie bleiben auf deinem Telefon. Lightvane behält sie nicht mehr im Auge, es gibt also keine Vorhersagen, Wecker oder Mitteilungen. Mit einem neuen Abo geht es weiter.
+Sie bleiben auf deinem Telefon. Lightvane behält sie nicht mehr im Auge, es gibt also keine Vorhersagen, Wecker oder Mitteilungen, und neue Orte bemerkt es auch nicht mehr. Mit einem neuen Abo geht es weiter.
 
 ### Ich habe bezahlt. Warum sagt die App, dass ich kein Abo habe?
 
 Tippe auf dem Bildschirm mit den Preisen auf **Kauf wiederherstellen** und benutze denselben Apple Account oder dasselbe Google-Konto wie beim Bezahlen. Ein Abo vom iPhone gilt nicht unter Android und umgekehrt.
+
+### Meine Zahlung hat nicht geklappt. Was nun?
+
+Die App zeigt dir, bis wann alles offen bleibt. Tippe auf **Zahlung prüfen** und bring es vorher im Store in Ordnung.
 
 ### Wie bekomme ich mein Geld zurück?
 

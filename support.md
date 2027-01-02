@@ -4,7 +4,7 @@ title: "Lightvane support: alarms, odds and notifications"
 description: Get help with Lightvane. Why an alarm rang or stayed silent, what the odds mean, missing notifications, and how to reach the developer by email.
 permalink: /support/
 key: support
-updated: "2027-01-01T23:38:00+00:00"
+updated: "2027-01-02T08:53:12+00:00"
 ---
 
 # Lightvane support
@@ -57,17 +57,23 @@ No. Storm light, tide and waves are there for planning a photo. They are no warn
 
 Check your connection first. If other apps work, the forecast service may be down for a while. The last forecast stays on screen with its age.
 
+### Why does my widget show an old forecast?
+
+Your phone decides when an app may fetch something in the background. Lightvane asks about every three hours. After six hours the widget shows how old its forecast is, and after a day it no longer shows a chance. Open the app to get a new one.
+
 ## Places
 
 ### How do I add or remove one?
 
-Tap the plus beside **Your places** on the home screen, then search for a town, lake or mountain, or use where you are now. On Android the search needs Google's services.
+Tap the magnifying glass beside **Your places** on the home screen and search for a town, lake or mountain. Its page opens, and **Add to your places** puts it in your list. Or tap **Use my location**. On Android the search needs Google's services.
 
 To remove a place, tap **Best chance first** or **My order** below **Your places**, then the minus beside the place. One place always stays.
 
 ### Does Lightvane follow my location?
 
-No. It looks up your approximate location only when you tap **Use my location** or the button on the map that shows where you are.
+Only if you turn on **Notice new places** under **Alerts**. Then Lightvane uses your location in the background, even when the app is closed, to notice when you arrive more than 50 km from all your places. It checks this on your phone and keeps no history. Without that switch it only looks while the app is open.
+
+To turn it off, switch off **Notice new places**, or allow your location only while you use the app in your phone's settings. The details are in the [privacy policy]({{ site.baseurl }}/privacy-policy/#background-location).
 
 ## Notifications
 
@@ -91,11 +97,15 @@ In the store that charges you: [Apple's instructions](https://support.apple.com/
 
 ### What happens to my places when it ends?
 
-They stay on your phone. Lightvane stops watching them, so there are no forecasts, alarms or notifications. Subscribe again and it carries on.
+They stay on your phone. Lightvane stops watching them, so there are no forecasts, alarms or notifications, and it no longer notices new places. Subscribe again and it carries on.
 
 ### I have paid. Why does the app say I haven't?
 
 Tap **Restore purchase** on the screen with the prices, and use the same Apple Account or Google account you paid with. A subscription from iPhone doesn't work on Android, or the other way round.
+
+### My payment didn't go through. What now?
+
+The app shows until when everything stays open. Tap **Check payment** and correct it in the store before then.
 
 ### How do I get my money back?
 

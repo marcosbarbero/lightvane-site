@@ -5,7 +5,7 @@ title: "Ayuda de Lightvane: alarmas, probabilidades y notificaciones"
 description: "Ayuda con Lightvane: por qué sonó o no sonó una alarma, qué significan las probabilidades, notificaciones que no llegan y dónde escribirnos."
 permalink: /es/support/
 key: support
-updated: "2027-01-01T23:38:00+00:00"
+updated: "2027-01-02T08:53:12+00:00"
 ---
 
 # Ayuda de Lightvane
@@ -58,17 +58,23 @@ No. La luz de tormenta, la marea y las olas están para planificar una foto. No 
 
 Comprueba primero tu conexión. Si otras aplicaciones funcionan, puede que el servicio de pronósticos esté caído un rato. El último pronóstico sigue en pantalla, con su antigüedad.
 
+### ¿Por qué mi widget muestra un pronóstico antiguo?
+
+Tu teléfono decide cuándo puede una aplicación descargar algo en segundo plano. Lightvane lo pide más o menos cada tres horas. Pasadas seis horas, el widget muestra la antigüedad de su pronóstico, y pasado un día ya no muestra ninguna oportunidad. Abre la aplicación para obtener uno nuevo.
+
 ## Lugares
 
 ### ¿Cómo añado o quito uno?
 
-Toca el signo más junto a **Tus lugares** en la pantalla de inicio y busca una ciudad, un lago o una montaña, o usa el sitio en el que estás. En Android, la búsqueda necesita los servicios de Google.
+Toca la lupa junto a **Tus lugares** en la pantalla de inicio y busca una ciudad, un lago o una montaña. Se abre su página, y **Añadir a tus lugares** lo pone en tu lista. O toca **Usar mi ubicación**. En Android, la búsqueda necesita los servicios de Google.
 
 Para quitar un lugar, toca **Primero lo mejor** o **Mi orden** debajo de **Tus lugares** y después el signo menos junto al lugar. Siempre queda al menos uno.
 
 ### ¿Lightvane sigue mi ubicación?
 
-No. Solo consulta tu ubicación aproximada cuando tocas **Usar mi ubicación** o el botón del mapa que muestra dónde estás.
+Solo si activas **Notar lugares nuevos** en **Avisos**. Entonces Lightvane usa tu ubicación en segundo plano, incluso con la aplicación cerrada, para notar cuándo llegas a más de 50 km de todos tus lugares. Lo comprueba en tu teléfono y no guarda ningún historial. Sin ese interruptor, solo mira mientras la aplicación está abierta.
+
+Para desactivarlo, apaga **Notar lugares nuevos** o, en los ajustes de tu teléfono, permite la ubicación solo mientras usas la aplicación. Los detalles están en la [política de privacidad]({{ site.baseurl }}/es/privacy-policy/#background-location).
 
 ## Notificaciones
 
@@ -92,11 +98,15 @@ En la tienda que te cobra: [instrucciones de Apple](https://support.apple.com/11
 
 ### ¿Qué pasa con mis lugares cuando termina?
 
-Siguen en tu teléfono. Lightvane deja de vigilarlos, así que no hay pronósticos, alarmas ni notificaciones. Si vuelves a suscribirte, continúa.
+Siguen en tu teléfono. Lightvane deja de vigilarlos, así que no hay pronósticos, alarmas ni notificaciones, y ya no nota lugares nuevos. Si vuelves a suscribirte, continúa.
 
 ### He pagado. ¿Por qué la aplicación dice que no?
 
 Toca **Restaurar compra** en la pantalla de los precios y usa la misma cuenta de Apple o de Google con la que pagaste. Una suscripción de iPhone no vale en Android, ni al revés.
+
+### Mi pago no se ha realizado. ¿Y ahora?
+
+La aplicación muestra hasta cuándo sigue todo abierto. Toca **Revisar el pago** y corrígelo en la tienda antes de esa fecha.
 
 ### ¿Cómo recupero mi dinero?
 

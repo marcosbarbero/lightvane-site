@@ -5,7 +5,7 @@ title: "Hulp bij Lightvane: wekkers, kansen en meldingen"
 description: "Hulp bij Lightvane: waarom een wekker ging of stil bleef, wat de kansen betekenen, meldingen die niet komen, en hoe je de ontwikkelaar bereikt."
 permalink: /nl/support/
 key: support
-updated: "2027-01-01T23:38:00+00:00"
+updated: "2027-01-02T08:53:12+00:00"
 ---
 
 # Hulp bij Lightvane
@@ -58,17 +58,23 @@ Nee. Onweerslicht, getij en golven zijn er om een foto te plannen. Ze zijn geen 
 
 Controleer eerst je verbinding. Werken andere apps wel, dan ligt de dienst met de verwachtingen misschien even plat. De laatste verwachting blijft in beeld, met hoe oud hij is.
 
+### Waarom toont mijn widget een oude verwachting?
+
+Je telefoon bepaalt wanneer een app op de achtergrond iets mag ophalen. Lightvane vraagt dat ongeveer elke drie uur. Na zes uur laat de widget zien hoe oud de verwachting is, en na een dag toont hij geen kans meer. Open de app om een nieuwe te krijgen.
+
 ## Plekken
 
 ### Hoe voeg ik er een toe of haal ik er een weg?
 
-Tik op het beginscherm op de plus naast **Jouw plekken** en zoek een stad, meer of berg, of gebruik waar je nu bent. Op Android heeft het zoeken de diensten van Google nodig.
+Tik op het beginscherm op het vergrootglas naast **Jouw plekken** en zoek een stad, meer of berg. De pagina ervan gaat open, en **Toevoegen aan je plekken** zet hem in je lijst. Of tik op **Mijn locatie gebruiken**. Op Android heeft het zoeken de diensten van Google nodig.
 
 Om een plek te verwijderen, tik je onder **Jouw plekken** op **Beste kans eerst** of **Mijn volgorde** en daarna op de min naast de plek. Eén plek blijft altijd staan.
 
 ### Volgt Lightvane mijn locatie?
 
-Nee. Het vraagt je globale locatie alleen op als je op **Mijn locatie gebruiken** tikt of op de knop van de kaart die laat zien waar je bent.
+Alleen als je onder **Meldingen** de schakelaar **Nieuwe plekken opmerken** aanzet. Dan gebruikt Lightvane je locatie op de achtergrond, ook als de app gesloten is, om op te merken dat je meer dan 50 km van al je plekken aankomt. Dat gebeurt op je telefoon, en er wordt geen geschiedenis bewaard. Zonder die schakelaar kijkt de app alleen terwijl hij open is.
+
+Je zet het uit met **Nieuwe plekken opmerken**, of door in de instellingen van je telefoon de locatie alleen toe te staan terwijl je de app gebruikt. De details staan in het [privacybeleid]({{ site.baseurl }}/nl/privacy-policy/#background-location).
 
 ## Meldingen
 
@@ -92,11 +98,15 @@ In de store die afschrijft: [uitleg van Apple](https://support.apple.com/118428)
 
 ### Wat gebeurt er daarna met mijn plekken?
 
-Die blijven op je telefoon. Lightvane let er niet meer op, dus er zijn geen verwachtingen, wekkers of meldingen. Neem je weer een abonnement, dan gaat het verder.
+Die blijven op je telefoon. Lightvane let er niet meer op, dus er zijn geen verwachtingen, wekkers of meldingen, en nieuwe plekken merkt het ook niet meer op. Neem je weer een abonnement, dan gaat het verder.
 
 ### Ik heb betaald. Waarom zegt de app van niet?
 
 Tik op het scherm met de prijzen op **Aankoop herstellen** en gebruik hetzelfde Apple Account of Google-account als bij het betalen. Een abonnement van de iPhone werkt niet op Android, en andersom ook niet.
+
+### Mijn betaling is niet gelukt. Wat nu?
+
+De app laat zien tot wanneer alles open blijft. Tik op **Betaling bekijken** en breng het vóór die dag in de store in orde.
 
 ### Hoe krijg ik mijn geld terug?
 
