@@ -44,7 +44,9 @@ a{color:var(--link);text-underline-offset:.18em}
 .lead{font-size:clamp(1.2rem,1.7vw,1.5rem);line-height:1.45;max-width:32rem;margin:1.75rem 0}
 .soon{font-weight:650}
 .get{display:flex;flex-wrap:wrap;gap:.75rem}
-.get a{background:#fff;color:#161d24;font-weight:600;text-decoration:none;padding:.85rem 1.5rem;border-radius:10px}
+.get a{display:block}
+.hero .get img,.get img{position:static;width:auto;height:48px;max-width:none}
+.hero .get+p,.get+p{margin-top:.75rem}
 
 .conditions{padding:var(--gap) var(--edge) 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);gap:2.5rem clamp(2rem,6vw,6rem)}
 .intro p{margin-top:1.25rem;color:var(--quiet)}

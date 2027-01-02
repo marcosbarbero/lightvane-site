@@ -3,18 +3,18 @@ layout: lightvane
 lang: fr
 title: "Utiliser Lightvane : lieux, chances et alarmes"
 description: "Ajoutez vos lieux, choisissez ce que vous y cherchez, lisez les chances et laissez Lightvane vous réveiller. Un guide en images, du premier lieu à l’alarme."
-updated: "2027-01-02T09:25:42+00:00"
+updated: "2027-01-02T18:35:16+00:00"
 permalink: /fr/how-it-works/
 key: how
 ---
 
 # Comment fonctionne Lightvane
 
-Lightvane n’est pas encore dans les stores. Cette page décrit ce que l’app fait aujourd’hui.
+{% include lightvane/in-stores.html %} Cette page décrit ce que l’app fait aujourd’hui.
 
 ## Regardez d’abord
 
-Quand Lightvane arrivera dans les stores, elle s’ouvrira avec des lieux d’exemple. Leur météo est inventée et signalée comme exemple. Pour ajouter votre propre lieu, vous commencerez l’essai gratuit de 7 jours.
+Quand vous ouvrez Lightvane pour la première fois, elle affiche des lieux d’exemple. Leur météo est inventée et signalée comme exemple. Pour ajouter votre propre lieu, vous commencerez l’essai gratuit de 7 jours.
 
 Lightvane vous demande ensuite votre premier lieu, où vous photographiez ailleurs et ce qui vous fait sortir du lit. Vous pouvez passer les deux dernières questions.
 
@@ -92,7 +92,7 @@ Les widgets montrent la prochaine chance et les jours à venir pour vos lieux, s
 
 {% include lightvane/screens.html a="widget-iphone" b="widget-android" %}
 
-## Ce que l’app coûtera
+## Ce que l’app coûte
 
 Les 7 premiers jours sont gratuits. Ensuite, Lightvane coûte **24,99 € par an** ou **2,99 € par mois**. Le prix varie selon le pays ou la région, et l’app affiche le vôtre avant que vous confirmiez. Dans les deux cas, tout est compris.
 

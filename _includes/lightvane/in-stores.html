@@ -1,0 +1,4 @@
+{%- comment -%} Says in which stores the app is. {%- endcomment -%}
+{%- assign lang = page.lang | default: "en" -%}{%- assign s = site.data.lightvane_site -%}{%- assign w = s.stores[lang] -%}
+{%- assign gap = " " -%}{%- if lang == "ja" or lang == "zh-Hans" -%}{%- assign gap = "" -%}{%- endif -%}
+{%- if s.app_store != "" and s.google_play != "" -%}{{ w.both }}{%- elsif s.app_store != "" -%}{{ w.apple }}{{ gap }}{{ w.android_follows }}{%- else -%}{{ w.google }}{{ gap }}{{ w.iphone_follows }}{%- endif -%}

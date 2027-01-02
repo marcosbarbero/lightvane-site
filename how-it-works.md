@@ -2,18 +2,18 @@
 layout: lightvane
 title: "How to use Lightvane: places, chances and alarms"
 description: "Add your places, choose what you go there for, read the chances and let Lightvane wake you. A guide with pictures, from your first place to the alarm."
-updated: "2027-01-02T09:25:42+00:00"
+updated: "2027-01-02T18:35:16+00:00"
 permalink: /how-it-works/
 key: how
 ---
 
 # How Lightvane works
 
-Lightvane isn’t in the stores yet. This page describes what it does today.
+{% include lightvane/in-stores.html %} This page describes what it does today.
 
 ## Look around first
 
-When Lightvane comes to the stores, it opens with example places. Their weather is made up and marked as an example. To add a place of your own, you start the free trial of 7 days.
+When you first open Lightvane, it shows example places. Their weather is made up and marked as an example. To add a place of your own, you start the free trial of 7 days.
 
 Lightvane then asks for your first place, where else you shoot and what gets you out of bed. You can skip the last two.
 
@@ -91,7 +91,7 @@ Widgets show the next chance and the days ahead for your places, on iPhone and o
 
 {% include lightvane/screens.html a="widget-iphone" b="widget-android" %}
 
-## What it will cost
+## What it costs
 
 The first 7 days are free. After that Lightvane costs **€24.99 a year** or **€2.99 a month**. The price varies by country or region, and the app shows yours before you confirm. You get everything either way.
 

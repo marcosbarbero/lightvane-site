@@ -2,7 +2,7 @@
 email: support@lightvane.app
 # Empty until the app is in that store. Its link then appears on every page.
 app_store: ""
-google_play: ""
+google_play: "https://play.google.com/store/apps/details?id=com.marcosbarbero.lightvane"
 # The link to the photo credits.
 photos:
   en: Photo credits
@@ -69,3 +69,59 @@ price:
   nl: "7 dagen gratis. Daarna € 24,99 per jaar of € 2,99 per maand. De prijs verschilt per land of regio."
   pt-BR: "7 dias grátis. Depois, € 24,99 por ano ou € 2,99 por mês. O preço varia conforme o país ou a região."
   zh-Hans: "免费试用 7 天，之后每年 24.99 欧元，或每月 2.99 欧元。价格因国家或地区而异。"
+# Where the app is, in the how-to page and under the store buttons. The pages pick the lines that fit the two links above.
+stores:
+  en:
+    both: "Lightvane is on the App Store and on Google Play."
+    apple: "Lightvane is on the App Store."
+    google: "Lightvane is on Google Play."
+    android_follows: "The Android version will follow."
+    iphone_follows: "The iPhone version will follow."
+  de:
+    both: "Lightvane gibt es im App Store und bei Google Play."
+    apple: "Lightvane gibt es im App Store."
+    google: "Lightvane gibt es bei Google Play."
+    android_follows: "Die Android-Version folgt."
+    iphone_follows: "Die iPhone-Version folgt."
+  es:
+    both: "Lightvane está en el App Store y en Google Play."
+    apple: "Lightvane está en el App Store."
+    google: "Lightvane está en Google Play."
+    android_follows: "La versión para Android llegará más adelante."
+    iphone_follows: "La versión para iPhone llegará más adelante."
+  fr:
+    both: "Lightvane est disponible dans l’App Store et sur Google Play."
+    apple: "Lightvane est disponible dans l’App Store."
+    google: "Lightvane est disponible sur Google Play."
+    android_follows: "La version Android suivra."
+    iphone_follows: "La version iPhone suivra."
+  it:
+    both: "Lightvane è disponibile su App Store e Google Play."
+    apple: "Lightvane è disponibile su App Store."
+    google: "Lightvane è disponibile su Google Play."
+    android_follows: "La versione per Android arriverà più avanti."
+    iphone_follows: "La versione per iPhone arriverà più avanti."
+  nl:
+    both: "Lightvane staat in de App Store en op Google Play."
+    apple: "Lightvane staat in de App Store."
+    google: "Lightvane staat op Google Play."
+    android_follows: "De Android-versie volgt."
+    iphone_follows: "De iPhone-versie volgt."
+  pt-BR:
+    both: "O Lightvane está na App Store e no Google Play."
+    apple: "O Lightvane está na App Store."
+    google: "O Lightvane está no Google Play."
+    android_follows: "A versão para Android vem depois."
+    iphone_follows: "A versão para iPhone vem depois."
+  ja:
+    both: "LightvaneはApp StoreとGoogle Playで公開中です。"
+    apple: "LightvaneはApp Storeで公開中です。"
+    google: "LightvaneはGoogle Playで公開中です。"
+    android_follows: "Android版も近日公開します。"
+    iphone_follows: "iPhone版も近日公開します。"
+  zh-Hans:
+    both: "Lightvane 已在 App Store 和 Google Play 上架。"
+    apple: "Lightvane 已在 App Store 上架。"
+    google: "Lightvane 已在 Google Play 上架。"
+    android_follows: "Android 版即将推出。"
+    iphone_follows: "iPhone 版即将推出。"

@@ -3,18 +3,18 @@ layout: lightvane
 lang: pt-BR
 title: "Como usar o Lightvane: lugares, chances e alarmes"
 description: "Adicione seus lugares, escolha o que você busca, leia as chances e deixe o Lightvane acordar você. Um guia com imagens, do primeiro lugar ao alarme."
-updated: "2027-01-02T09:25:42+00:00"
+updated: "2027-01-02T18:35:16+00:00"
 permalink: /pt-br/how-it-works/
 key: how
 ---
 
 # Como funciona o Lightvane
 
-O Lightvane ainda não está nas lojas. Esta página descreve o que ele já faz hoje.
+{% include lightvane/in-stores.html %} Esta página descreve o que ele já faz hoje.
 
 ## Explore primeiro
 
-Quando o Lightvane chegar às lojas, ele vai abrir com lugares de exemplo. O tempo deles é inventado e marcado como exemplo. Para adicionar um lugar seu, você começa o teste grátis de 7 dias.
+Na primeira vez que você abre o Lightvane, ele mostra lugares de exemplo. O tempo deles é inventado e marcado como exemplo. Para adicionar um lugar seu, você começa o teste grátis de 7 dias.
 
 Depois, o Lightvane pergunta qual é o seu primeiro lugar, onde mais você fotografa e o que tira você da cama. As duas últimas perguntas você pode pular.
 
@@ -92,7 +92,7 @@ Os widgets mostram a próxima chance e os próximos dias nos seus lugares, no iP
 
 {% include lightvane/screens.html a="widget-iphone" b="widget-android" %}
 
-## Quanto vai custar
+## Quanto custa
 
 Os primeiros 7 dias são grátis. Depois, o Lightvane custa **€ 24,99 por ano** ou **€ 2,99 por mês**. O preço varia conforme o país ou a região, e o app mostra o seu antes de você confirmar. Nos dois casos, você tem tudo.
 

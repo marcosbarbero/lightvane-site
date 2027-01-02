@@ -1,4 +1,8 @@
+{%- comment -%} The stores' own badges, in the language of the page. Both are 48 pixels high. {%- endcomment -%}
 {%- assign lang = page.lang | default: "en" -%}{%- assign t = site.data.lightvane[lang] -%}
-{%- assign s = site.data.lightvane_site -%}
+{%- assign s = site.data.lightvane_site -%}{%- assign bl = lang | downcase -%}
+{%- assign badge = site.baseurl | append: "/assets/lightvane/img/badges/" -%}
+{%- assign aw = 144 -%}{%- if lang == "fr" -%}{%- assign aw = 152 -%}{%- elsif lang == "ja" or lang == "zh-Hans" -%}{%- assign aw = 131 -%}{%- endif -%}
 {%- if s.app_store == "" and s.google_play == "" -%}<p class="soon">{{ t.hero.soon }}</p>
-{%- else -%}<p class="get">{% if s.app_store != "" %}<a href="{{ s.app_store }}">{{ t.hero.app_store }}</a>{% endif %}{% if s.google_play != "" %}<a href="{{ s.google_play }}">{{ t.hero.google_play }}</a>{% endif %}</p>{%- endif -%}
+{%- else -%}<p class="get">{% if s.app_store != "" %}<a href="{{ s.app_store }}"><img src="{{ badge }}app-store-{{ bl }}.svg" alt="{{ t.hero.app_store }}" width="{{ aw }}" height="48"></a>{% endif %}{% if s.google_play != "" %}<a href="{{ s.google_play }}"><img src="{{ badge }}google-play-{{ bl }}.png" alt="{{ t.hero.google_play }}" width="161" height="48"></a>{% endif %}</p>
+{%- if s.google_play == "" %}<p class="soon">{{ s.stores[lang].android_follows }}</p>{% elsif s.app_store == "" %}<p class="soon">{{ s.stores[lang].iphone_follows }}</p>{% endif -%}{%- endif -%}

@@ -3,18 +3,18 @@ layout: lightvane
 lang: nl
 title: "Lightvane gebruiken: plekken, kansen en wekkers"
 description: "Voeg je plekken toe, kies waarvoor je er komt, lees de kansen en laat je wekken door Lightvane. Een uitleg met beelden, van je eerste plek tot de wekker."
-updated: "2027-01-02T09:25:42+00:00"
+updated: "2027-01-02T18:35:16+00:00"
 permalink: /nl/how-it-works/
 key: how
 ---
 
 # Zo werkt Lightvane
 
-Lightvane staat nog niet in de appwinkels. Op deze pagina lees je wat het nu al doet.
+{% include lightvane/in-stores.html %} Op deze pagina lees je wat het nu al doet.
 
 ## Kijk eerst rond
 
-Als Lightvane in de appwinkels komt, opent het met voorbeeldplekken. Hun weer is verzonnen en als voorbeeld aangegeven. Om een eigen plek toe te voegen, start je de gratis proefperiode van 7 dagen.
+Als je Lightvane voor het eerst opent, zie je voorbeeldplekken. Hun weer is verzonnen en als voorbeeld aangegeven. Om een eigen plek toe te voegen, start je de gratis proefperiode van 7 dagen.
 
 Daarna vraagt Lightvane naar je eerste plek, waar je nog meer fotografeert en waar je je bed voor uit komt. De laatste twee vragen kun je overslaan.
 
@@ -92,7 +92,7 @@ Widgets laten de volgende kans en de komende dagen op je plekken zien, op iPhone
 
 {% include lightvane/screens.html a="widget-iphone" b="widget-android" %}
 
-## Wat het gaat kosten
+## Wat het kost
 
 De eerste 7 dagen zijn gratis. Daarna kost Lightvane **€ 24,99 per jaar** of **€ 2,99 per maand**. De prijs verschilt per land of regio, en de app toont de jouwe voordat je bevestigt. Je krijgt in beide gevallen alles.
 

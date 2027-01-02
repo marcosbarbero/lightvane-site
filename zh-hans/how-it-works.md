@@ -3,18 +3,18 @@ layout: lightvane
 lang: zh-Hans
 title: "Lightvane 使用方法：地点、可能性与闹钟"
 description: "添加地点，选择想拍什么，看懂可能性，再让 Lightvane 叫醒你。这份图文指南从添加第一个地点开始，一直讲到设置闹钟、留意区域和旅行时的使用方法。"
-updated: "2027-01-02T09:25:42+00:00"
+updated: "2027-01-02T18:35:16+00:00"
 permalink: /zh-hans/how-it-works/
 key: how
 ---
 
 # Lightvane 使用方法
 
-Lightvane 还没有在应用商店上架。本页介绍它现在能做什么。
+{% include lightvane/in-stores.html %}本页介绍它现在能做什么。
 
 ## 先看一看
 
-Lightvane 上架后，打开时会显示示例地点。那里的天气是虚构的，并标明是示例。要添加自己的地点，就开始 7 天免费试用。
+第一次打开 Lightvane 时，会显示示例地点。那里的天气是虚构的，并标明是示例。要添加自己的地点，就开始 7 天免费试用。
 
 接着，Lightvane 会询问第一个地点、还会去哪里拍摄，以及什么能让你早起。后两个问题可以跳过。
 
